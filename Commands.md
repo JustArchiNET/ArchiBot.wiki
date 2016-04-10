@@ -37,5 +37,6 @@ Commands that can be executed by anyone, also through private chat with the bot.
 
 | Command | Description |
 | ------- | ----------- |
-| !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/).** |
+| !radio | Prints current status of **[Archi's Radio](https://radio.justarchi.net/).** |
 | !rate X | Rates currently played song on **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. **X** is a number with valid range of <-5, 5>. Rate of **0** is default, and if executed, removes user rating for the song. |
+| !rps | Returns random result of **[Rock-paper-scissors](https://en.wikipedia.org/wiki/Rock-paper-scissors)** game. Can be used by two different players to simulate RPS game. |
