@@ -1,1 +1,35 @@
-TODO
+# Commands
+
+ArchiBoT commands are divided into several categories.
+
+---
+
+### Archi
+
+Commands that can be executed only by **[Archi](https://steamcommunity.com/profiles/76561198006963719)**.
+
+| Command | Description |
+| ------- | ----------- |
+| !debug  | Executes action specified at compilation time. Used for tests and one-time fixes. Inactive most of the time. |
+
+---
+
+### Touhou Giveaways Admins
+
+Commands that can be executed only by staff members (moderators+) of **[Touhou Giveaways](https://steamcommunity.com/groups/touhou-ga#members)**
+
+---
+
+### Group Admins
+
+Commands that can be executed only by staff members (moderators+) of the group that owns given channel.
+
+---
+
+### Users
+
+Commands that can be executed by anyone, also through private chat with the bot.
+
+| Command | Description |
+| ------- | ----------- |
+| !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/)** |
