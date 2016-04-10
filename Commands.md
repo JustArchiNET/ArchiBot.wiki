@@ -8,9 +8,10 @@ ArchiBoT commands are divided into several categories.
 
 Commands that can be executed only by **[Archi](https://steamcommunity.com/profiles/76561198006963719)**.
 
-| Command | Description |
-| ------- | ----------- |
-| !debug  | Executes action specified at compilation time. Used for tests and one-time fixes. Inactive most of the time. |
+| Command  | Description |
+| -------- | ----------- |
+| !debug   | Executes action specified at compilation time. Used for tests and one-time fixes. Inactive most of the time. |
+| !restart | Completely restarts ArchiBoT. |
 
 ---
 
@@ -33,3 +34,4 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | Command | Description |
 | ------- | ----------- |
 | !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/)** |
+| !rate X | Rates currently played song on **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. **X** is a number with valid range of <-5, 5>. Rate of **0** is default, and if executed, removes user rating for the song. |
