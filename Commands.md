@@ -21,7 +21,7 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 
 | Command  | Description |
 | -------- | ----------- |
-| !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways repo](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest website code. |
+| !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways website](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest code on the server. |
 
 ---
 
