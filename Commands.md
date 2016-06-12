@@ -59,8 +59,8 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | !coin   | Returns random result of a coin flip. |
 | !emoticons | Prints ArchiBoT's list of Steam emoticons. |
 | !next   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the next track. |
-| !praise | Prints ༼つ ◕_◕ ༽つ PRAISE THE GOLD HELM ༼つ ◕_◕ ༽つ |
-| !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/).** |
+| !praise | Prints `༼つ ◕_◕ ༽つ PRAISE THE GOLD HELM ༼つ ◕_◕ ༽つ` |
+| !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/)**. |
 | !rate X | Rates currently played song on **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. **X** is a number with valid range of <-5, 5>. Rate of **0** is default, and if executed, removes user rating for the song. |
 | !reset  | Resets **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. |
 | !roll   | Returns random result of a six-sided die roll. |
