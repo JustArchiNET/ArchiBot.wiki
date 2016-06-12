@@ -12,6 +12,7 @@ Commands that can be executed only by **[Archi](https://steamcommunity.com/profi
 | -------- | ----------- |
 | !debug   | Executes action specified at compilation time. Used for tests and one-time fixes. Inactive most of the time. |
 | !exit    | Disconnects ArchiBoT. |
+| !leave   | Makes ArchiBoT leave the group chat he received the message in. |
 | !restart | Completely restarts ArchiBoT. |
 
 ---
@@ -55,11 +56,20 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | Command | Description |
 | ------- | ----------- |
 | !2hu X  | Prints the Touhou status of user **X**. If nothing is added in **X**'s place, prints the Touhou status of the user who typed the command. If **X** is an incomplete name, you may add `*` where part of the name is missing. The resulting status will be from the member with the closest nickname. |
+| !coin   | Returns random result of a coin flip. |
+| !emoticons | Prints ArchiBoT's list of Steam emoticons. |
+| !next   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the next track. |
+| !praise | Prints ༼つ ◕_◕ ༽つ PRAISE THE GOLD HELM ༼つ ◕_◕ ༽つ |
+| !prev   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the previously played track. |
 | !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/).** |
 | !rate X | Rates currently played song on **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. **X** is a number with valid range of <-5, 5>. Rate of **0** is default, and if executed, removes user rating for the song. |
+| !reset  | Resets **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. |
 | !roll   | Returns random result of a six-sided die roll. |
 | !rps    | Returns random result of **[Rock-paper-scissors](https://en.wikipedia.org/wiki/Rock-paper-scissors)** game. Can be used by two different players to simulate RPS game. |
 | !roll   | Returns random result of a six-sided die roll. |
+| !stats  | Prints the radio's statistics, containing total number of different artists, albums, songs, duration of playtime and date of last database update. |
+| !status | Prints the radio's currently played track, progression on the current play-list and track, along with the radio settings.|
+| !translate X | Translates **X** to English. If nothing is added in **X**'s place, translates the most recent Steam message posted in chat. |
 
 ---
 
@@ -67,7 +77,5 @@ Commands that can be executed by anyone, also through private chat with the bot.
 
 :frog: TO-DO : ask your local baka fairy about these
 
-| Command |
-| ------- |
-| !stats  |
-| !status |
+| Command | Description |
+| ------- | ----------- |
