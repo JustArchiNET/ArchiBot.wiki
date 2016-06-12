@@ -12,7 +12,7 @@ Commands that can be executed only by **[Archi](https://steamcommunity.com/profi
 | -------- | ----------- |
 | !debug   | Executes action specified at compilation time. Used for tests and one-time fixes. Inactive most of the time. |
 | !exit    | Disconnects ArchiBoT. |
-| !leave   | Makes ArchiBoT leave the group chat he received the message in. |
+| !leave   | Makes ArchiBoT leave the group chat he received the command in. |
 | !restart | Completely restarts ArchiBoT. |
 
 ---
@@ -29,7 +29,7 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 | !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways website](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest code on the server. |
 | !lock    | Locks chat, allowing only staff members (moderators+) to send messages on group chat. |
 | !unlock  | Unlocks chat, allowing everyone present on group chat to send messages. |
-| !prev    | Makes the radio play the track that was previously played. |
+| !prev    | Makes **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** play the track that was previously played. |
 
 ---
 
@@ -60,7 +60,6 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | !emoticons | Prints ArchiBoT's list of Steam emoticons. |
 | !next   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the next track. |
 | !praise | Prints ༼つ ◕_◕ ༽つ PRAISE THE GOLD HELM ༼つ ◕_◕ ༽つ |
-| !prev   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the previously played track. |
 | !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/).** |
 | !rate X | Rates currently played song on **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. **X** is a number with valid range of <-5, 5>. Rate of **0** is default, and if executed, removes user rating for the song. |
 | !reset  | Resets **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. |
