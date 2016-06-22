@@ -55,7 +55,7 @@ Commands that can be executed by anyone, also through private chat with the bot.
 
 | Command | Description |
 | ------- | ----------- |
-| !2hu X  | Prints the Touhou status of user **X**. If nothing is added in **X**'s place, prints the Touhou status of the user who typed the command. If **X** is an incomplete name, you may add `*` where part of the name is missing. The resulting status will be from the member with the closest nickname. |
+| !2hu X  | Prints the Touhou status of user **X**. If nothing is added in **X**'s place, prints the Touhou status of the user who typed the command. If **X** is an incomplete name, the resulting status will be from the member with the closest nickname. |
 | !coin   | Returns random result of a coin flip. |
 | !emoticons | Prints ArchiBoT's list of Steam emoticons. |
 | !next   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the next track. |
