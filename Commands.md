@@ -24,6 +24,7 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 | Command  | Description |
 | -------- | ----------- |
 | !2huafk  | Searches for currently AFK-listed Touhou Giveaways members. |
+| !2huafknext  | Searches for next AFK-listed Touhou Giveaways members. |
 | !2hukick X Y | Kicks the Touhou Giveaways user corresponding to SteamID **X** from the group, according to reason **Y**. |
 | !2huleechers | Searches for currently leecher-listed Touhou Giveaways members. |
 | !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways website](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest code on the server. |
@@ -78,3 +79,4 @@ Commands that can be executed by anyone, also through private chat with the bot.
 
 | Command | Description |
 | ------- | ----------- |
+| !chat 2hu | Opens / closes a relay between ArchiBoT and Touhou Giveaways chat. Once opened, relays messages from Touhou Giveaways chat to ArchiBoT which sends them to you, and relays messages sent to ArchiBoT to the Touhou Giveaways chat. Commands |
