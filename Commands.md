@@ -19,7 +19,7 @@ Commands that can be executed only by **[Archi](https://steamcommunity.com/profi
 
 ### Touhou Giveaways Admins
 
-Commands that can be executed only by staff members (moderators+) of **[Touhou Giveaways](https://steamcommunity.com/groups/touhou-ga#members)**
+Commands that can be executed only by staff members (moderators+) of **[Touhou Giveaways](https://steamcommunity.com/groups/touhou-ga#members)**.
 
 | Command  | Description |
 | -------- | ----------- |
@@ -27,6 +27,7 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 | !2huafknext  | Searches for next AFK-listed Touhou Giveaways members. |
 | !2hukick X Y | Kicks the Touhou Giveaways user corresponding to SteamID **X** from the group, according to reason **Y**. |
 | !2huleechers | Searches for currently leecher-listed Touhou Giveaways members. |
+| !chat    | Checks if any user is currently using a relay. |
 | !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways website](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest code on the server. |
 | !lock    | Locks chat, allowing only staff members (moderators+) to send messages on group chat. |
 | !unlock  | Unlocks chat, allowing everyone present on group chat to send messages. |
@@ -36,7 +37,7 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 
 ### Touhou Giveaways Users
 
-Commands that can be executed only by users of [Touhou Giveaways](https://steamcommunity.com/groups/touhou-ga#members).
+Commands that can be executed only by users of **[Touhou Giveaways](https://steamcommunity.com/groups/touhou-ga#members)**.
 
 | Command  | Description |
 | -------- | ----------- |
@@ -77,6 +78,6 @@ Commands that can be executed by anyone, also through private chat with the bot.
 
 :frog: TO-DO : ask your local baka fairy about these
 
-| Command | Description |
-| ------- | ----------- |
-| !chat 2hu | Opens / closes a relay between ArchiBoT and Touhou Giveaways chat. Once opened, relays messages from Touhou Giveaways chat to ArchiBoT which sends them to you, and relays messages sent to ArchiBoT to the Touhou Giveaways chat. Commands |
+| Command  | Description |
+| -------  | ----------- |
+| !chat 2hu | Opens / closes a relay between ArchiBoT and Touhou Giveaways chat. Once opened, relays messages from Touhou Giveaways chat to ArchiBoT which sends them to you, and relays messages sent to ArchiBoT to the Touhou Giveaways chat. Commands sent to ArchiBoT, be it from private chat or Touhou Giveaways chat, and their results will not be relayed. |
