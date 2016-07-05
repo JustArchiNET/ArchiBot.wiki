@@ -58,6 +58,7 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | Command | Description |
 | ------- | ----------- |
 | !2hu X  | Prints the Touhou status of user **X**. If nothing is added in **X**'s place, prints the Touhou status of the user who typed the command. If **X** is an incomplete name, the resulting status will be from the member with the closest nickname. |
+| !2hugib X | Prints informations about the steamID corresponding to **X**, including name, how many Touhou Giveaways members wishlisted it and how many members own it. If the corresponding steamID is a package, the statistics will instead display how many members wishlisted / own part of the package. |
 | !coin   | Returns random result of a coin flip. |
 | !emoticons | Prints ArchiBoT's list of Steam emoticons. |
 | !next   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the next track. |
@@ -81,3 +82,5 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | Command  | Description |
 | -------  | ----------- |
 | !chat 2hu | Opens / closes a relay between ArchiBoT and Touhou Giveaways chat. Once opened, relays messages from Touhou Giveaways chat to ArchiBoT which sends them to you, and relays messages sent to ArchiBoT to the Touhou Giveaways chat. Commands sent to ArchiBoT, be it from private chat or Touhou Giveaways chat, and their results will not be relayed. |
+| !nsfw    | :frog: |
+| !tags X  | :frog: |
