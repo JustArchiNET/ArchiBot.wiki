@@ -25,8 +25,11 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 | -------- | ----------- |
 | !2huafk  | Searches for currently AFK-listed Touhou Giveaways members. |
 | !2huafknext  | Searches for next AFK-listed Touhou Giveaways members. |
+| !2huawesome X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "Neko Miko Reimu, we love you!" achievement. |
 | !2hukick X Y | Kicks the Touhou Giveaways user corresponding to SteamID **X** from the group, according to reason **Y**. |
 | !2huleechers | Searches for currently leecher-listed Touhou Giveaways members. |
+| !2huoj X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "GET REKT" achievement. |
+| !2hutalisman X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "Oh no not this again!" achievement. |
 | !chat    | Checks if any user is currently using a relay. |
 | !chatban X | Ban the Steam user corresponding to SteamID **X** from using the !chat command for 24 hours. For this command to work, the corresponding Steam user must be using a relay at the time of use. |
 | !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways website](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest code on the server. |
