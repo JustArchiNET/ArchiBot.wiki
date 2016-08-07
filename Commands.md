@@ -36,12 +36,7 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 | !2huoj X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "GET REKT" achievement. |
 | !2husuggestion X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "Oh yeah, that's cool!" achievement. |
 | !2hutalisman X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "Oh no not this again!" achievement. |
-| !ascii X | Prints ASCII art of **X**. |
-| !chat    | Checks if any user is currently using a relay. |
-| !chatban X | Ban the Steam user corresponding to SteamID **X** from using the !chat command for 24 hours. For this command to work, the corresponding Steam user must be using a relay at the time of use. |
 | !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways website](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest code on the server. |
-| !lock    | Locks chat, allowing only staff members (moderators+) to send messages on group chat. |
-| !unlock  | Unlocks chat, allowing everyone present on group chat to send messages. |
 | !prev    | Makes **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** play the track that was previously played. |
 
 ---
@@ -59,6 +54,14 @@ Commands that can be executed only by users of **[Touhou Giveaways](https://stea
 ### Group Admins
 
 Commands that can be executed only by staff members (moderators+) of the group that owns given channel.
+
+| Command  | Description |
+| -------- | ----------- |
+| !ascii X | Prints ASCII art of **X**. |
+| !chat    | Checks if any user is currently using a relay. |
+| !chatban X | Ban the Steam user corresponding to SteamID **X** from using the !chat command for 24 hours. For this command to work, the corresponding Steam user must be using a relay at the time of use. |
+| !lock    | Locks chat, allowing only staff members (moderators+) to send messages on the channel. |
+| !unlock  | Unlocks chat, allowing everyone present on group chat to send messages on the channel. |
 
 ---
 
