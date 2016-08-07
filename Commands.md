@@ -25,6 +25,7 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 | -------- | ----------- |
 | !2huafk  | Searches for currently AFK-listed Touhou Giveaways members. |
 | !2huafknext  | Searches for next AFK-listed Touhou Giveaways members. |
+| !2huannounce X | ArchiBoT will relay the message **X** to every Touhou Giveaways members in its friend list. |
 | !2huawesome X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "Neko Miko Reimu, we love you!" achievement. |
 | !2hubug X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "IRQL_NOT_LESS_OR_EQUAL" achievement. |
 | !2huevent X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "La día es el Cirno de Mayo" achievement. |
@@ -81,7 +82,7 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | !rate X | Rates currently played song on **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. **X** is a number with valid range of <-5, 5>. Rate of **0** is default, and if executed, removes user rating for the song. |
 | !reset  | Resets **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. |
 | !roll   | Returns random result of a six-sided die roll. |
-| !roullette   | Simulates a revolver gun with 6 chambers. Used to simulate a game of Russian Roulette. Upon taking the bullet, the looser will be kicked from the Touhou Giveaways chat. |
+| !roulette   | Simulates a revolver gun with 6 chambers. Used to simulate a game of Russian Roulette. Upon taking the bullet, the looser will be kicked from the Touhou Giveaways chat. |
 | !rps    | Returns random result of **[Rock-paper-scissors](https://en.wikipedia.org/wiki/Rock-paper-scissors)** game. Can be used by two different players to simulate RPS game. |
 | !say X  | Prints **X**. |
 | !stats  | Prints the radio's statistics, containing total number of different artists, albums, songs, duration of playtime and date of last database update. |
