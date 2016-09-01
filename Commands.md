@@ -77,6 +77,7 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | !ai X   | Says **X** to ArchiBoT. |
 | !coin   | Returns random result of a coin flip. |
 | !define X | Returns definition from Urban Dictionary corresponding to **X**. |
+| !dlrate X | Returns a .zip file containing the command user's radio tracks they rated X and above. |
 | !emoticons | Prints ArchiBoT's list of Steam emoticons. |
 | !love X | Prints a random percentage ranging from 0 to 100 of love between the user and **X**. |
 | !next   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the next track. |
