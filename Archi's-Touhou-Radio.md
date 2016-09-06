@@ -20,12 +20,14 @@ Those commands can be executed by all users, but only on Touhou Giveaways chat.
 
 | Command | Description |
 | ------- | ----------- |
+| !addtheme <theme> | Adds specific Touhou theme to already existing themes of currently played song. <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. This command is used only for adding new themes to already existing ones, therefore it's required to ```!theme <theme>``` song first.
 | !next   | Skips currently played song and plays next one in currently loaded playlist.
-| !playtheme <theme> | Clears current playlist and loads it only with Touhou songs that match given theme. <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki. **[Substrings](https://en.wikipedia.org/wiki/Substring)** are accepted, in this case ArchiBoT will choose best match. If no valid theme is found that matches <theme> argument, current playlist is preserved.
+| !playtheme <theme> | Clears current playlist and loads it only with Touhou songs that match given theme. <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. If no valid theme is found that matches <theme> argument, current playlist is preserved.
 | !prev   | Skips currently played song and plays previous one in currently loaded playlist.
 | !rate <rate> | Rates currently played with <rate> score. <rate> argument accepts only integer values from -5 to 5 (inclusive). Rate of 0 is default one and causes rate removal. This command should be used only if you're currently listening to the radio, in order to rate songs according to your taste. Voting allows ArchiBoT to do various actions, local ones - such as allowing you to play your favourite songs or download them, as well as global ones - such as allowing ArchiBoT to sort playlist based on general taste of listeners, improving overall quality of the radio.
 | !reset  | Resets current playlist - clears it, loads it with all currently available songs, and starts playing.
 | !single | Switches single mode in the radio - when active, currently played song will be put on repeat and played until single mode is turned off again.
+| !theme <theme> | Sets theme of currently played song, with removal of old data (if any). <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. This command is used only for adding first theme (and theme resets) - if song includes more themes than 1, ```!addtheme <theme>``` should be used for subsequent themes.
 
 ---
 
@@ -36,7 +38,11 @@ Those commands can be executed by all users, anywhere.
 | Command | Description |
 | ------- | ----------- |
 | !dl     | Prints direct download link for currently played song.
+| !dlartist <artist> | Packs all songs of given <artist> to a ZIP file, and prints resulting download link after doing so - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. This command can be very heavy depending on selected artist, therefore please bear that in mind. Resulting file is considered temporary and will be kept for no more than 24 hours.
+| !dlrate <rate> | Packs all songs of rate <rate> and above, rated by you, to a ZIP file, and prints resulting download link after doing so. This command can be very heavy depending on your rates, therefore please bear that in mind. Resulting file is considered temporary and will be kept for no more than 24 hours.
 | !radio  | Prints radio stats, such as stream links as well as current number of listeners.
 | !rate   | Prints rate of currently played song - both global one as well as your own.
-| !song   | Prints information about currently played song. Information includes things such as 
+| !song   | Prints information about currently played song. Information includes things such as song title, album, artist, theme, as well as link to the album and lyrics on Touhou Wiki. Not all information might be available - it depends on particular song being played.
 | !stats  | Prints database stats, such as number of artists, albums and songs in the database.
+| !status | Prints radio status, such as current track number, total songs number in currently loaded playlist, as well as active modes.
+| !theme  | Prints (only) theme of currently played song. This information is also available as part of ```!song```.
