@@ -49,4 +49,4 @@ Those commands can be executed by all users, anywhere.
 | ```!song```   | Prints information about currently played song. Information includes things such as song title, album, artist, theme, as well as link to the album and lyrics on Touhou Wiki. Not all information might be available - it depends on particular song being played.
 | ```!stats```  | Prints database stats, such as number of artists, albums and songs in the database.
 | ```!status``` | Prints radio status, such as current track number, total songs number in currently loaded playlist, as well as active modes.
-| ```!theme```  | Prints (only) theme of currently played song. This information is also available as part of ```!song```.
+| ```!theme```  | Prints theme (only) of currently played song. This information is also available as part of ```!song```.
