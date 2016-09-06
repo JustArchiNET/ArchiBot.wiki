@@ -37,12 +37,12 @@ Those commands can be executed by all users, anywhere.
 
 | Command | Description |
 | ------- | ----------- |
-| !dl     | Prints direct download link for currently played song.
-| !dlartist <artist> | Packs all songs of given <artist> to a ZIP file, and prints resulting download link after doing so - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. This command can be very heavy depending on selected artist, therefore please bear that in mind. Resulting file is considered temporary and will be kept for no more than 24 hours.
-| !dlrate <rate> | Packs all songs of rate <rate> and above, rated by you, to a ZIP file, and prints resulting download link after doing so. This command can be very heavy depending on your rates, therefore please bear that in mind. Resulting file is considered temporary and will be kept for no more than 24 hours.
-| !radio  | Prints radio stats, such as stream links as well as current number of listeners.
-| !rate   | Prints rate of currently played song - both global one as well as your own.
-| !song   | Prints information about currently played song. Information includes things such as song title, album, artist, theme, as well as link to the album and lyrics on Touhou Wiki. Not all information might be available - it depends on particular song being played.
-| !stats  | Prints database stats, such as number of artists, albums and songs in the database.
-| !status | Prints radio status, such as current track number, total songs number in currently loaded playlist, as well as active modes.
-| !theme  | Prints (only) theme of currently played song. This information is also available as part of ```!song```.
+| ```!dl```     | Prints direct download link for currently played song.
+| ```!dlartist <artist>``` | Packs all songs of given ```<artist>``` to a ZIP file, and prints resulting download link after doing so - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. This command can be very heavy depending on selected artist, therefore please bear that in mind. Resulting file is considered temporary and will be kept for no more than 24 hours.
+| ```!dlrate <rate>``` | Packs all songs of rate ```<rate>``` and above, rated by you, to a ZIP file, and prints resulting download link after doing so. This command can be very heavy depending on your rates, therefore please bear that in mind. Resulting file is considered temporary and will be kept for no more than 24 hours.
+| ```!radio```  | Prints radio stats, such as stream links as well as current number of listeners.
+| ```!rate```   | Prints rate of currently played song - both global one as well as your own.
+| ```!song```   | Prints information about currently played song. Information includes things such as song title, album, artist, theme, as well as link to the album and lyrics on Touhou Wiki. Not all information might be available - it depends on particular song being played.
+| ```!stats```  | Prints database stats, such as number of artists, albums and songs in the database.
+| ```!status``` | Prints radio status, such as current track number, total songs number in currently loaded playlist, as well as active modes.
+| ```!theme```  | Prints (only) theme of currently played song. This information is also available as part of ```!song```.
