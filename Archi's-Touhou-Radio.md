@@ -19,7 +19,7 @@ Those commands can be executed by all users, but only on Touhou Giveaways chat.
 **Abuse of any Touhou Fair Use command will lead to losing that priviledge permanently, as well as further consequences - it's named fair use for a reason. You're not alone on the radio, so think about others when executing those.**
 
 | Command | Description |
-| ------- | ----------: |
+| ------- | :---------: |
 | !next   | Skips currently played song and plays next one in currently loaded playlist.
 | !playtheme <theme> | Clears current playlist and loads it only with Touhou songs that match given theme. <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki. **[Substrings](https://en.wikipedia.org/wiki/Substring)** are accepted, in this case ArchiBoT will choose best match. If no valid theme is found that matches <theme> argument, current playlist is preserved.
 | !prev   | Skips currently played song and plays previous one in currently loaded playlist.
@@ -34,7 +34,7 @@ Those commands can be executed by all users, but only on Touhou Giveaways chat.
 Those commands can be executed by all users, anywhere.
 
 | Command | Description |
-| ------- | ----------: |
+| ------- | :---------: |
 | !dl     | Prints direct download link for currently played song.
 | !radio  | Prints radio stats, such as stream links as well as current number of listeners.
 | !rate   | Prints rate of currently played song - both global one as well as your own.
