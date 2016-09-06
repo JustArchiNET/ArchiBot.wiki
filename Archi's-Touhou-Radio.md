@@ -20,7 +20,7 @@ Those commands can be executed by all users, but only on Touhou Giveaways chat.
 
 | Command | Description |
 | ------- | ----------- |
-| !addtheme <theme> | Adds specific Touhou theme to already existing themes of currently played song. <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. This command is used only for adding new themes to already existing ones, therefore it's required to ```!theme <theme>``` song first.
+| ```!addtheme <theme>``` | Adds specific Touhou theme to already existing themes of currently played song. <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. This command is used only for adding new themes to already existing ones, therefore it's required to ```!theme <theme>``` song first.
 | !next   | Skips currently played song and plays next one in currently loaded playlist.
 | !playtheme [theme] | Clears current playlist and loads it only with Touhou songs that match given theme. <theme> argument is mandatory and must specify valid english Touhou theme, as matched on Touhou Wiki - **[substring](https://en.wikipedia.org/wiki/Substring)** is accepted, in this case ArchiBoT will choose best match. If no valid theme is found that matches <theme> argument, current playlist is preserved.
 | !prev   | Skips currently played song and plays previous one in currently loaded playlist.
