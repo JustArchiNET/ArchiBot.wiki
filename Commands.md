@@ -37,7 +37,6 @@ Commands that can be executed only by staff members (moderators+) of **[Touhou G
 | !2husuggestion X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "Oh yeah, that's cool!" achievement. |
 | !2hutalisman X | Grants the Touhou Giveaways user corresponding to SteamID **X** the "Oh no not this again!" achievement. |
 | !git     | Pulls latest changes from private BitBucket repo for **[Touhou Giveaways website](https://touhou.justarchi.net/)**. Used mainly by **[Mole](https://steamcommunity.com/profiles/76561198042302314)** for deploying latest code on the server. |
-| !prev    | Makes **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** play the track that was previously played. |
 
 ---
 
@@ -47,7 +46,7 @@ Commands that can be executed only by users of **[Touhou Giveaways](https://stea
 
 | Command  | Description |
 | -------- | ----------- |
-| !theme X | Sets the current track's theme to the theme matching **X** the most. If nothing is added in **X**'s place, prints the current track's theme. |
+|  |  |
 
 ---
 
@@ -77,20 +76,13 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | !ai X   | Says **X** to ArchiBoT. |
 | !coin   | Returns random result of a coin flip. |
 | !define X | Returns definition from Urban Dictionary corresponding to **X**. |
-| !dlrate X | Returns a .zip file containing the command user's radio tracks they rated X and above. |
 | !emoticons | Prints ArchiBoT's list of Steam emoticons. |
 | !love X | Prints a random percentage ranging from 0 to 100 of love between the user and **X**. |
-| !next   | **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)** plays the next track. |
 | !praise | Prints `༼つ ◕_◕ ༽つ PRAISE THE GOLD HELM ༼つ ◕_◕ ༽つ` |
-| !radio  | Prints current status of **[Archi's Radio](https://radio.justarchi.net/)**. |
-| !rate X | Rates currently played song on **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. **X** is a number with valid range of <-5, 5>. Rate of **0** is default, and if executed, removes user rating for the song. |
-| !reset  | Resets **[Archi's Touhou Radio](https://radio.justarchi.net/touhou.ogg)**. |
 | !roll   | Returns random result of a six-sided die roll. |
 | !roulette   | Simulates a revolver gun with 6 chambers. Used to simulate a game of Russian Roulette. Upon taking the bullet, the looser will be kicked from the Touhou Giveaways chat. |
 | !rps    | Returns random result of **[Rock-paper-scissors](https://en.wikipedia.org/wiki/Rock-paper-scissors)** game. Can be used by two different players to simulate RPS game. |
 | !say X  | Prints **X**. |
-| !stats  | Prints the radio's statistics, containing total number of different artists, albums, songs, duration of playtime and date of last database update. |
-| !status | Prints the radio's currently played track, progression on the current play-list and track, along with the radio settings.|
 | !translate X | Translates **X** to English. If nothing is added in **X**'s place, translates the most recent Steam message posted in chat. |
 
 ---
