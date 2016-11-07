@@ -92,10 +92,12 @@ Commands that can be executed by anyone, also through private chat with the bot.
 | Command  | Description |
 | -------  | ----------- |
 | !2huannounce X | :frog: |
+| !2hufl   | :frog: |
 | !2hufuckup X | :frog: |
 | !chat 2hu | Opens / closes a relay between ArchiBoT and Touhou Giveaways chat. Once opened, relays messages from Touhou Giveaways chat to ArchiBoT which sends them to you, and relays messages sent to ArchiBoT to the Touhou Giveaways chat. Commands sent to ArchiBoT, be it from private chat or Touhou Giveaways chat, and their results will not be relayed. |
 | !nsfw X  | :frog: |
 | !sfw X   | :frog: |
+| !sub     | Switches the user's subscription state between the 4 available states, None, OnLogOn, Normal and Agressive. By default, the state is None. Using it will switch the states like so: None ► OnLogOn ► Normal ► Agressive ► None ► OnLogOn (etc). Requires the user to have ArchiBoT in their Steam friend list. |
 | !tags X  | :frog: |
 | !train X | :frog: |
 | !traind X | :frog: |
