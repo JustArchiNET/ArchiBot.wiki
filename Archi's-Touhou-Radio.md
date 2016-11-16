@@ -78,7 +78,7 @@ By default, the radio includes only music included in **[Touhou Lossless Music C
 
 ### CD/DVD releases
 
-In case of releases available physically on CDs/DVDs, only entire disc rips are accepted. Disc rip should contain 2 files: **metadata** and **audio stream**.
+In case of releases available physically on CDs/DVDs, you should search for **entire disc rips**. Disc rip should contain 2 files: **metadata** and **audio stream**.
 
 - Metadata is accepted only in one format: **[CUE](https://en.wikipedia.org/wiki/Cue_sheet_(computing))**.
 - Audio stream is accepted in many lossless formats, such as: **[TTA](https://en.wikipedia.org/wiki/TTA_(codec))** (most common), **[FLAC](https://en.wikipedia.org/wiki/FLAC)** (also very popular) and **[WAV](https://en.wikipedia.org/wiki/WAV)** (quite rare).
