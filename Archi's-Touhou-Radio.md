@@ -80,8 +80,8 @@ By default, the radio includes only music included in **[Touhou Lossless Music C
 
 In case of releases available physically on CDs/DVDs, only entire disc rips are accepted. Disc rip should contain 2 files: **metadata** and **audio stream**.
 
-Metadata is accepted only in one format: **[CUE](https://en.wikipedia.org/wiki/Cue_sheet_(computing))**.
-Audio stream is accepted in many lossless formats, such as: **[TTA](https://en.wikipedia.org/wiki/TTA_(codec))** (most common), **[FLAC](https://en.wikipedia.org/wiki/FLAC)** (also very popular) and **[WAV](https://en.wikipedia.org/wiki/WAV)** (quite rare).
+- Metadata is accepted only in one format: **[CUE](https://en.wikipedia.org/wiki/Cue_sheet_(computing))**.
+- Audio stream is accepted in many lossless formats, such as: **[TTA](https://en.wikipedia.org/wiki/TTA_(codec))** (most common), **[FLAC](https://en.wikipedia.org/wiki/FLAC)** (also very popular) and **[WAV](https://en.wikipedia.org/wiki/WAV)** (quite rare).
 
 It'd be also super cool if your RIP contained high-quality scans of original artwork, as that can be used in order to create high-quality cover art later. If not, it's fine, just find the best (in terms of resolution) cover art for your album on google.
 
