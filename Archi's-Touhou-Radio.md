@@ -67,3 +67,32 @@ Those commands can be executed by all users, anywhere.
 | ```!stats```  | Prints database stats, such as number of artists, albums and songs in the database.
 | ```!status``` | Prints radio status, such as current track number, total songs number in currently loaded playlist, as well as active modes.
 | ```!theme```  | Prints theme (only) of currently played song. This information is also available as part of ```!song```.
+
+---
+
+## Missing content
+
+By default, the radio includes only music included in **[Touhou Lossless Music Collection](http://www.tlmc.eu/)**, but due to being quite outdated, it's missing many recent (and not only) albums. It's entirely possible to add missing artists, albums and songs, as long as it's done **properly**.
+
+---
+
+### CD/DVD releases
+
+In case of releases available physically on CDs/DVDs, only entire disc rips are accepted. Disc rip should contain 2 files: **metadata** and **audio stream**.
+
+Metadata is accepted only in one format: **[CUE](https://en.wikipedia.org/wiki/Cue_sheet_(computing))**.
+Audio stream is accepted in many lossless formats, such as: **[TTA](https://en.wikipedia.org/wiki/TTA_(codec))** (most common), **[FLAC](https://en.wikipedia.org/wiki/FLAC)** (also very popular) and **[WAV](https://en.wikipedia.org/wiki/WAV)** (quite rare).
+
+It'd be also super cool if your RIP contained high-quality scans of original artwork, as that can be used in order to create high-quality cover art later. If not, it's fine, just find the best (in terms of resolution) cover art for your album on google.
+
+---
+
+### Online releases
+
+If your artist/album/song didn't have any physical release, just grab lossless FLACs of all your songs, if possible. This is especially true for some artists (such as Frozen Starfall) that make it possible to download their tracks on e.g. bandcamp. If you can't find any (truly) lossless rips, as a **last resort**, after several minutes spent on searching, you can include high-quality (320K preferred) MP3 or any other lossy crap that I'll need to deal with.
+
+If your files don't contain cover art inside, also make sure to include it. Files from bandcamp should contain all metadata, together with cover art, so nothing else is needed.
+
+---
+
+Once you prepared your RIP, upload it somewhere (MEGA preferred) and send me a link, I'll verify it and get back to you.
