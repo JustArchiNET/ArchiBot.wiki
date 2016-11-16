@@ -91,10 +91,12 @@ In short, you're searching for CUE + TTA / CUE + FLAC album rips, with optional 
 
 ### Online releases
 
-If your artist/album/song didn't have any physical release, just grab lossless FLACs of all your songs, if possible. This is especially true for some artists (such as Frozen Starfall) that make it possible to download their tracks on e.g. bandcamp. If you can't find any (truly) lossless rips, as a **last resort**, after several minutes spent on searching, you can include high-quality (320K preferred) MP3 or any other lossy crap that I'll need to deal with.
+If your artist/album/song didn't have any physical release, just grab lossless FLACs of all your songs, if possible. This is especially true for some artists (such as Frozen Starfall) that make it possible to download their tracks on e.g. bandcamp.
 
 If your files don't contain cover art inside, also make sure to include it. Files from bandcamp should contain all metadata, together with cover art, so nothing else is needed.
 
 ---
+
+If you can't find any (truly) lossless rips, as a **last resort**, after several minutes spent on searching, you can include high-quality (320K preferred) MP3 or any other lossy crap that I'll need to deal with. But please avoid it at all cost.
 
 Once you prepared your RIP, upload it somewhere (MEGA preferred) and send me a link, I'll verify it and get back to you.
