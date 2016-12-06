@@ -87,6 +87,8 @@ It'd be also super cool if your RIP contained high-quality scans of original art
 
 In short, you're searching for CUE + TTA / CUE + FLAC album rips, with optional album scans.
 
+Sometimes it's very hard to find actual true CD/DVD rips, in this case already splitted FLAC song rips are acceptable too, as those are far more common (even though CD/DVD rips are better).
+
 ---
 
 ### Online releases
