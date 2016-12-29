@@ -101,4 +101,6 @@ If your files don't contain cover art inside, also make sure to include it. File
 
 If you can't find any (truly) lossless rips, as a **last resort**, after several minutes spent on searching, you can include high-quality (320K preferred) MP3 or any other lossy crap that I'll need to deal with. But please avoid it at all cost.
 
+**[Those are really easy to find, so no excuses...](http://lmgtfy.com/?q=demetori+site%3Agensokyovn.net)**
+
 Once you prepared your RIP, upload it somewhere (MEGA preferred) and send me a link, I'll verify it and get back to you.
