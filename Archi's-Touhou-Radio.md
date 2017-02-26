@@ -4,7 +4,7 @@
 
 ### Touhou Giveaways Staff
 
-Those commands can be executed only by Touhou Giveaways Staff
+Those commands can be executed only by Touhou Giveaways Staff.
 
 | Command | Description |
 | ------- | ----------- |
