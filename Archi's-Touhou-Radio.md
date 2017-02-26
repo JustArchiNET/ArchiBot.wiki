@@ -8,7 +8,7 @@ Those commands can be executed only by Touhou Giveaways Staff.
 
 | Command | Description |
 | ------- | ----------- |
-| ```!del```    | Deletes currently playing song from the database as well as all song-related information such as rates.
+| ```!del```    | Deletes currently playing song from the database as well as all song-related information such as rates. Used only for non-song tracks, and with extreme caution.
 
 ---
 
