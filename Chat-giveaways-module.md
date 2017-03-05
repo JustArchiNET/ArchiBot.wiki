@@ -91,7 +91,7 @@ Example: `!chatgiveaway GetEligibleUsers ABCDE`
 
 ---
 
-## More examples
+## Complete example
 
 Adding (and announcing) giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages (including non-group members):
 
