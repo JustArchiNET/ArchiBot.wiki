@@ -24,7 +24,9 @@ ChatMessagesCount <count> | Member must write in total `<count>` messages on the
 Examples:
 
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 110338190878500667 ChatMessagesCount 20` - We share the same giveaway with two chats, those members will need to write 20 messages in total.
+
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 10` - Touhou chat members will need to write 10 messages in total.
+
 `!chatgiveaway GroupMembersOnly ABCDE 2hu` - But we restrict 2hu chat to group-members only
 
 ### `EnableGiveaway <giveawayID>`
