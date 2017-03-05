@@ -41,6 +41,6 @@ Complete 3 commands for adding giveaway `ABCDE` for all chat users of Touhou Giv
 
 ```
 !chatgiveaway AddGiveaway ABCDE
-!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 10
+!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 2
 !chatgiveaway EnableGiveaway ABCDE
 ```
