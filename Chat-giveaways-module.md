@@ -29,7 +29,7 @@ Examples:
 
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 10` - Touhou chat members will need to write 10 messages in total.
 
-`!chatgiveaway GroupMembersOnly ABCDE 2hu` - But we restrict 2hu chat to group-members only
+`!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly` - But we restrict 2hu chat to group-members only
 
 ### `EnableGiveaway <giveawayID>`
 
