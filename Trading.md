@@ -24,6 +24,4 @@ Tired of adding items in the trade window yourself? **[There is a nice STM users
 
 **[Free coupons](http://steamcommunity.com/id/ArchiBoT/inventory/#753_3)**
 
-**[SteamTradeMatcher (ArchiBoT)](http://www.steamtradematcher.com/quickmatch/ArchiBoT)**
-
-**[SteamTradeMatcher (Me)](http://www.steamtradematcher.com/quickmatch/archi)**
+**[SteamTradeMatcher](http://www.steamtradematcher.com/quickmatch/ArchiBoT)**
