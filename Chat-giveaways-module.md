@@ -14,7 +14,7 @@ Example: `!chatgiveaway AddGiveaway ABCDE`
 
 Connects `giveawayID` to `chatID` on `ruleType` rule. `chatID` can be 64-bit steamID or known chat name, like for chat relay.
 
-**One rule per command**, you can execute this multiple times for multiple rules.
+**One chat/rule per command**, you can execute this multiple times for multiple chats/rules if needed.
 
 #### Rules
 
