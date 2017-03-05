@@ -21,9 +21,9 @@ Chat giveaways module, as name suggests, is a module responsible for delivering 
 
 The general command syntax is:
 
-`!chatgiveaway <action> <giveawayID> (ExtraArgs)` sent privately to ArchiBoT.
+`!chatgiveaway <action> (ExtraArgs)` sent privately to ArchiBoT.
 
-Available `action`s are defined below, `giveawayID` is 5-char ID of a giveaway on **[SteamGifts](https://www.steamgifts.com/)**. `ExtraArgs` are required in some specific `action`s.
+Available `action`s are defined below, `ExtraArgs` are required in some specific `action`s.
 
 Typically making chat giveaway consists of three things:
 - Creating giveaway with `AddGiveaway` action.
@@ -80,6 +80,14 @@ Basic | Basic notification on all included chat IDs - contains only generic mess
 WithGiveawayInfo | Like `Basic`, but also includes name of the game included in the giveaway, and when the giveaway ends.
 
 Example: `!chatgiveaway EnableGiveaway ABCDE None`
+
+---
+
+### `GetEligibleGiveaways`
+
+Prints a list of (still running) giveaways that you're eligible for. Useful if you missed ArchiBoT notification or in other way lost your giveaways.
+
+Example: `!chatgiveaway GetEligibleGiveaways`
 
 ---
 
