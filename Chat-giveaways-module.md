@@ -39,7 +39,7 @@ Example: `!chatgiveaway EnableGiveaway ABCDE`
 
 ## More examples
 
-Complete 3 commands for adding giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages:
+Complete 3 commands for adding giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages (including non-group members):
 
 ```
 !chatgiveaway AddGiveaway ABCDE
