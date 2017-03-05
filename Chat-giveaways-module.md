@@ -31,18 +31,32 @@ Examples:
 
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly` - But we restrict 2hu chat to group-members only
 
-### `EnableGiveaway <giveawayID>`
+### `EnableGiveaway <giveawayID> <announcementType>`
 
 Enables given giveaway as available for claiming, starts tracking messages and everything else.
 
-Example: `!chatgiveaway EnableGiveaway ABCDE`
+#### Announcement types
+
+Type | Description
+| --- | --- |
+None | Lack of any notification, only you know that giveaway is active now.
+Basic | Basic notification on all included chat IDs - contains only generic message about you creating a chat giveaway.
+WithGiveawayInfo | Like `Basic`, but also includes name of the game included in the giveaway, and when the giveaway ends
+
+Example: `!chatgiveaway EnableGiveaway ABCDE None`
+
+### `GetEligibleUsers <giveawayID>`
+
+Gets list of users (from all chats) that are eligible for given giveaway, meaning that ArchiBoT gave them link to join it. Useful as anti-leakers test similar to SGT.
+
+Example: `!chatgiveaway GetEligibleUsers ABCDE`
 
 ## More examples
 
-Complete 3 commands for adding giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages (including non-group members):
+Adding (and announcing) giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages (including non-group members):
 
 ```
 !chatgiveaway AddGiveaway ABCDE
 !chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 2
-!chatgiveaway EnableGiveaway ABCDE
+!chatgiveaway EnableGiveaway ABCDE Basic
 ```
