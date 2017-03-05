@@ -1,4 +1,4 @@
-ArchiBoT commands are divided into several categories. _Commands will be listed in alphabetical order._
+# Dirty, outdated and unfinished
 
 ---
 
