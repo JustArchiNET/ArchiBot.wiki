@@ -19,7 +19,7 @@ Connects `giveawayID` to `chatID` on `ruleType` rule. `chatID` can be 64-bit ste
 Rule | Description
 | --- | --- |
 GroupMembersOnly | Once set, only group members are eligible for giveaway.
-ChatMessagesCount <count> | Member must write in total `<count>` messages on the chat.
+ChatMessagesCount `<count>` | Member must write in total `<count>` messages on the chat.
 
 Examples:
 
