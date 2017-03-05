@@ -47,7 +47,7 @@ Type | Description
 | --- | --- |
 None | Lack of any notification, only you know that giveaway is active now.
 Basic | Basic notification on all included chat IDs - contains only generic message about you creating a chat giveaway.
-WithGiveawayInfo | Like `Basic`, but also includes name of the game included in the giveaway, and when the giveaway ends
+WithGiveawayInfo | Like `Basic`, but also includes name of the game included in the giveaway, and when the giveaway ends.
 
 Example: `!chatgiveaway EnableGiveaway ABCDE None`
 
