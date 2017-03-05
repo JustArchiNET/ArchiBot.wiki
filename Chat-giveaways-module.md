@@ -1,6 +1,6 @@
 # Chat giveaways module
 
-Chat giveaways module, as name suggests, is a module responsible for delivering SteamGifts giveaway URLs to Steam chat users. It's extremely useful for small SG communities that are enjoying using Steam group chat feature, and would like to create giveaways specially for that small group of people (optionally including non-members), and not for the entire group.
+Chat giveaways module, as name suggests, is a module responsible for delivering **[SteamGifts](https://www.steamgifts.com/)** giveaway URLs to Steam chat users. It's extremely useful for small SG communities that are enjoying using Steam group chat feature, and would like to create giveaways specially for that small group of people (optionally including non-members), and not for the entire group.
 
 ---
 
@@ -21,9 +21,9 @@ Chat giveaways module, as name suggests, is a module responsible for delivering 
 
 The general command syntax is:
 
-`!chatgiveaway <action> <giveawayID> (ExtraArgs)`
+`!chatgiveaway <action> <giveawayID> (ExtraArgs)` sent privately to ArchiBoT.
 
-Available `action`s are defined below, `giveawayID` is 5-char ID of a giveaway on SteamGifts. `ExtraArgs` are required in some specific `action`s.
+Available `action`s are defined below, `giveawayID` is 5-char ID of a giveaway on **[SteamGifts](https://www.steamgifts.com/)**. `ExtraArgs` are required in some specific `action`s.
 
 Typically making chat giveaway consists of three things:
 - Creating giveaway with `AddGiveaway` action.
