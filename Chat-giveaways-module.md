@@ -2,6 +2,8 @@
 
 `!chatgiveaway <action> <giveawayID> (ExtraArgs)`
 
+---
+
 ## Actions
 
 ### `AddGiveaway <giveawayID>`
@@ -9,6 +11,8 @@
 Adds giveaway to ArchiBoT's database, giveaway must be invite-only, running, with you being the creator.
 
 Example: `!chatgiveaway AddGiveaway ABCDE`
+
+---
 
 ### `ConnectGiveawayWithChat <giveawayID> <chatID> <ruleType> (ExtraRuleArgs)`
 
@@ -31,6 +35,8 @@ Examples:
 
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly` - But we restrict 2hu chat to group-members only
 
+---
+
 ### `EnableGiveaway <giveawayID> <announcementType>`
 
 Enables given giveaway as available for claiming, starts tracking messages and everything else.
@@ -45,11 +51,15 @@ WithGiveawayInfo | Like `Basic`, but also includes name of the game included in 
 
 Example: `!chatgiveaway EnableGiveaway ABCDE None`
 
+---
+
 ### `GetEligibleUsers <giveawayID>`
 
 Gets list of users (from all chats) that are eligible for given giveaway, meaning that ArchiBoT gave them link to join it. Useful as anti-leakers test similar to SGT.
 
 Example: `!chatgiveaway GetEligibleUsers ABCDE`
+
+---
 
 ## More examples
 
