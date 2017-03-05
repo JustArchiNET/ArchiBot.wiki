@@ -1,4 +1,4 @@
-# Chat giveaways module
+# Chat giveaways
 
 Chat giveaways module, as name suggests, is a module responsible for delivering **[SteamGifts](https://www.steamgifts.com/)** giveaway URLs to Steam chat users. It's extremely useful for small SG communities that are enjoying using Steam group chat feature, and would like to create giveaways specially for that small group of people (optionally including non-members), and not for the entire group.
 
