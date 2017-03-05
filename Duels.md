@@ -1,4 +1,4 @@
-:frog: TO-DO : this is just a copy paste from a previous description ᵏᵉʳᵒ wrote, it'll probably need adaptation.
+# Dirty, outdated and unfinished
 
 ###!duel
 
