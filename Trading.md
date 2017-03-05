@@ -2,7 +2,7 @@
 
 ArchiBoT is my own personal bot that is programmed to help me as well as entire Steam community. My general objective is to make it accessible for everyone, working on liberal rules, while limiting possible abuse. There are already thousands of happy users that made me content with very positive feedback, so I'm sure that he can help you as well.
 
-Detailed up-to-date documentation is available in Trading module section on **[bot's profile](http://steamcommunity.com/profiles/76561198069026042)**. Please review it if you're looking for details, as I only included core info in this thread.
+Detailed up-to-date documentation is available in Trading module section on **[bot's profile](http://steamcommunity.com/profiles/76561198069026042)**. Please review it if you're looking for details, as I only included core info here.
 
 ## Coupons
 
