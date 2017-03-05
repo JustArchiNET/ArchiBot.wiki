@@ -46,7 +46,7 @@ Example: `!chatgiveaway AddGiveaway ABCDE`
 
 ### `ConnectGiveawayWithChat <giveawayID> <chatID> <ruleType> (ExtraRuleArgs)`
 
-Connects `giveawayID` to `chatID` on `ruleType` rule. `chatID` can be 64-bit steamID or known chat name, like for chat relay.
+Connects `giveawayID` to `chatID` on `ruleType` rule. `chatID` can be 64-bit steamID or known chat name, like for chat relay. You can use `!chatinfo` command on group chat to get its `chatID`.
 
 **One chat/rule per command**, you can execute this multiple times for multiple chats/rules if needed.
 
