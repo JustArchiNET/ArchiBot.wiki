@@ -69,7 +69,7 @@ Examples:
 
 ### `EnableGiveaway <giveawayID> <announcementType>`
 
-Enables given giveaway as available for claiming, starts tracking messages and everything else.
+Enables given giveaway as available for claiming, starting all tracking sub-modules. Also posts small announcement on chats (optional).
 
 #### Announcement types
 
