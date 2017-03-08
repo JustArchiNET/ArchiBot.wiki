@@ -6,6 +6,7 @@ Chat giveaways module, as name suggests, is a module responsible for delivering 
 
 ### TODO
 - Find out optimal solution for people that don't have ArchiBoT on their friendlist (reverse-engineer chat invitation?)
+- Implement support for varying giveaway state, such as gibs being removed and gibs starting in future
 - ~~Misc MySQL optimizations to ensure that this can work with gigantic amount of users concurrently (currently tested 10k+)~~
 
 ---
