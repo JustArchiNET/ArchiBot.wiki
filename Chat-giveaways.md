@@ -8,6 +8,8 @@ Chat giveaways module, as name suggests, is a module responsible for delivering 
 - Find out optimal solution for people that don't have ArchiBoT on their friendlist (reverse-engineer chat invitation?)
 - Implement support for varying giveaway state, such as gibs being removed and gibs starting in future
 - Add aliases, like !cg for chatgiveaway, and !cg ag for adding giveaway
+- New rule: say something specific on chat
+- New rule: be eligible for giveaway XXX
 
 > 1. !chatgiveaways ListGiveaways (Should list ones that current user has created that are active)
 > 2. !chatgiveaways Active(orsomething) For Mods and Admins to use to see what has been created for a various chatroom
