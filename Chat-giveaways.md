@@ -4,7 +4,7 @@ Chat giveaways module, as name suggests, is a module responsible for delivering 
 
 ---
 
-### **[TODO list](https://todo.justarchi.net/index.php?project=2&do=index&cat%5B%5D=51)**
+### **[TODO list](https://todo.justarchi.net/index.php?project=2&cat%5B%5D=51)**
 
 ---
 
