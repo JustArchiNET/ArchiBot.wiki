@@ -74,7 +74,7 @@ Examples:
 
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly` - But we restrict 2hu chat to group-members only
 
-Result: User can get link either by being a member of Touhou Giveaways, joining Touhou Giveaways chat and writing 10 messages, or by joining 110338190878500667 `chatID` and writing 20 messages on that one instead.
+Result: User can get link either by being a member of Touhou Giveaways, joining Touhou Giveaways chat and writing 10 messages, or by joining 110338190878500667 `chatID` and writing 20 messages on that one instead (no requirement of being a member).
 
 ---
 
