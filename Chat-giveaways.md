@@ -57,7 +57,7 @@ Example: `!chatgiveaway AddGiveaway ABCDE`
 
 Connects `giveawayID` to `chatID` on `ruleType` rule. `chatID` can be 64-bit steamID or known chat name, like for chat relay. You can use `!chatinfo` command on group chat to get its `chatID`.
 
-**One chat/rule per command**, you can execute this multiple times for multiple chats/rules if needed.
+**One chat/rule per command**, you can execute this multiple times for multiple chats/rules if needed. In order for chat user to get giveaway link, he must pass **all** rules **specified for that chat**.
 
 #### Rules
 
@@ -73,6 +73,8 @@ Examples:
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 10` - Touhou chat members will need to write 10 messages in total.
 
 `!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly` - But we restrict 2hu chat to group-members only
+
+Result: User can get link either by being a member of Touhou Giveaways, joining Touhou Giveaways chat and writing 10 messages, or by joining 110338190878500667 `chatID` and writing 20 messages on that one instead.
 
 ---
 
