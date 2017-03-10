@@ -110,10 +110,11 @@ Example: `!chatgiveaway GetEligibleUsers ABCDE`
 
 ## Complete example
 
-Adding (and announcing) giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages (including non-group members):
+Adding (and announcing) giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages (only group members):
 
 ```
 !chatgiveaway AddGiveaway ABCDE
 !chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 2
+!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly
 !chatgiveaway EnableGiveaway ABCDE Basic
 ```
