@@ -4,18 +4,7 @@ Chat giveaways module, as name suggests, is a module responsible for delivering 
 
 ---
 
-### TODO
-- Find out optimal solution for people that don't have ArchiBoT on their friendlist (reverse-engineer chat invitation?)
-- Implement support for varying giveaway state, such as gibs being removed and gibs starting in future
-- Add aliases, like !cg for chatgiveaway, and !cg ag for adding giveaway
-- New rule: say something specific on chat
-- New rule: be eligible for giveaway XXX
-
-> 1. !chatgiveaways ListGiveaways (Should list ones that current user has created that are active)
-> 2. !chatgiveaways Active(orsomething) For Mods and Admins to use to see what has been created for a various chatroom
-> 3. !chatgiveaways ???? Something to see how far people are along toward a GA? This is probably the one with the least priority but would be interesting to see I know it could get spammy but yeah
-
-- ~~Misc MySQL optimizations to ensure that this can work with gigantic amount of users concurrently (currently tested 10k+)~~
+### **[TODO list](https://todo.justarchi.net/index.php?project=2&do=index&cat%5B%5D=51)**
 
 ---
 
