@@ -1,5 +1,17 @@
 # Archi's Touhou Radio
 
+## What is Touhou music?
+
+[![What is Touhou music? | Introduction video](https://img.youtube.com/vi/M0sqbzMWcmg/0.jpg)](https://www.youtube.com/watch?v=M0sqbzMWcmg)
+
+---
+
+## What is Archi's Touhou Radio?
+
+Simply put - a 24/7 online radio station thats play Touhou music (only). Due to a really huge database (over 13000 of songs), it's a great place to find out about your favourite circles, albums and songs. The radio itself is highly curated, which results in a really good songs selection, depending on currently loaded playlist (such as `!playbest 4`).
+
+---
+
 ## Commands
 
 ### Touhou Giveaways Staff
