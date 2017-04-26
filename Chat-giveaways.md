@@ -19,7 +19,7 @@ Chat giveaways module, as name suggests, is a module responsible for delivering 
 
 The general command syntax is:
 
-`!chatgiveaway <action> (ExtraArgs)` sent privately to ArchiBoT.
+`!c(hat)g(iveaway) <action> (ExtraArgs)` sent privately to ArchiBoT.
 
 Available `action`s are defined below, `ExtraArgs` are required in some specific `action`s.
 
@@ -104,8 +104,8 @@ Example: `!chatgiveaway GetEligibleUsers ABCDE`
 Adding (and announcing) giveaway `ABCDE` for all chat users of Touhou Giveaways that posted at least 2 messages (only group members):
 
 ```
-!chatgiveaway AddGiveaway ABCDE
-!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 2
-!chatgiveaway ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly
-!chatgiveaway EnableGiveaway ABCDE Basic
+!cg AddGiveaway ABCDE
+!cg ConnectGiveawayWithChat ABCDE 2hu ChatMessagesCount 2
+!cg ConnectGiveawayWithChat ABCDE 2hu GroupMembersOnly
+!cg EnableGiveaway ABCDE Basic
 ```
