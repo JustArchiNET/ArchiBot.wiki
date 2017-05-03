@@ -32,6 +32,12 @@ When giveaway is active, ArchiBoT will automatically send giveaway link to eligi
 
 ---
 
+## Value types
+
+`unsigned byte` - integer value with range of 0-255.
+
+---
+
 ## Actions
 
 ### `AddGiveaway <giveawayID>`
@@ -53,7 +59,7 @@ Connects `giveawayID` to `chatID` on `ruleType` rule. `chatID` can be 64-bit ste
 Rule | Description
 | --- | --- |
 GroupMembersOnly | Once set, only group members are eligible for giveaway.
-ChatMessagesCount `<count>` | Member must write in total `<count>` messages on the chat since giveaway became active.
+ChatMessagesCount `<count>` | Member must write in total `<count>` (`unsigned byte` greater than `0`) messages on the chat since giveaway became active.
 
 Examples:
 
