@@ -28,7 +28,7 @@ Those commands can be executed only by Touhou Giveaways Staff.
 
 Those commands can be executed by all users, but only on Touhou Giveaways chat.
 
-**Abuse of any Touhou Fair Use command will lead to losing that priviledge permanently, as well as further consequences - it's named fair use for a reason. You're not alone on the radio, so think about others when executing those.**
+**Abuse of any Touhou Fair Use command will lead to losing that privilege permanently, as well as further consequences - it's named fair use for a reason. You're not alone on the radio, so think about others when executing those.**
 
 | Command | Description |
 | ------- | ----------- |
