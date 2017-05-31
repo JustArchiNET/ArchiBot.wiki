@@ -4,7 +4,7 @@ When writing SIML for our **[AI brain](https://github.com/JustArchi/ArchiBoT/tre
 
 ---
 
-- If given `<Pattern>` is **not** expected to be called by user, it should be prefixed with `{Name}_` of the `<Concept>`.
+### If given `<Pattern>` is **not** expected to be called by user, it should be prefixed with `{Name}_` of the `<Concept>`.
 
 For example, instead of:
 
@@ -30,7 +30,7 @@ Thanks to that we won't need to fight with potential conflicts if the same patte
 
 ---
 
-- Make use of pattern-matching in `<Pattern>` when only a few words differ between invocations.
+### Make use of pattern-matching in `<Pattern>` when only a few words differ between invocations.
 
 For example, instead of:
 
