@@ -37,8 +37,6 @@ For example, instead of:
 ```xml
 <Concept Name="_bob">
   <Model>
-    <Pattern>WHAT IS KALEITH</Pattern>
-    <Pattern>WHAT IS THIELAK</Pattern>
     <Pattern>WHO IS KALEITH</Pattern>
     <Pattern>WHO IS THIELAK</Pattern>
   </Model>
@@ -50,7 +48,7 @@ You can write:
 ```xml
 <Concept Name="_bob">
   <Model>
-    <Pattern>(WHAT|WHO) IS (KALEITH|THIELAK)</Pattern>
+    <Pattern>WHO IS (KALEITH|THIELAK)</Pattern>
   </Model>
 </Concept>
 ```
