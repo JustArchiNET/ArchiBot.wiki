@@ -1,6 +1,6 @@
 ## SIML guidelines
 
-When writing SIML for our **[AI brain](https://github.com/JustArchi/ArchiBoT/tree/master/Brain)**, it's a good idea to stick with some common guidelines and best practices to write clean, efficient and properly working code. Those guidelines are general tips what you should take into account when writing SIML.
+When writing SIML for our **[AI brain](https://github.com/JustArchi/ArchiBoT/tree/master/Brain)**, it's a good idea to stick with some common guidelines and best practices to write clean, efficient and properly working code. Those guidelines are general tips that you should take into account when writing SIML.
 
 ---
 
