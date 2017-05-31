@@ -55,4 +55,4 @@ You can write:
 </Concept>
 ```
 
-At the same time you should still stick with multiple patterns when they're entirely different and they do not differ only by a few words.
+At the same time you should still stick with multiple patterns if they're entirely different or they do not differ only by a few words. This approach makes it easier for us, humans, to read the code.
