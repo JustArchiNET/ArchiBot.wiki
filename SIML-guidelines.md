@@ -54,3 +54,29 @@ You can write:
 ```
 
 At the same time you should still stick with multiple patterns if they're entirely different or they do not differ only by a few words. This approach makes it easier for us, humans, to read the code.
+
+---
+
+### If you're targgeting a Steam emoticon in `<Pattern>`, target proper colon.
+
+A pattern such as:
+
+```xml
+<Concept Name="_bob">
+  <Model>
+    <Pattern>:awoo:</Pattern>
+  </Model>
+</Concept>
+```
+
+Will work only with literal :awoo: text, as in - user who isn't permitted to use the emoticon.
+
+When actual emoticon is used, Steam network encodes standard `:` into `ː`. If you want to target emoticon usage, you should instead write:
+
+```xml
+<Concept Name="_bob">
+  <Model>
+    <Pattern>ːawooː</Pattern>
+  </Model>
+</Concept>
+```
