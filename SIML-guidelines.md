@@ -80,3 +80,18 @@ When actual emoticon is used, Steam network encodes standard `:` into `ː`. If y
   </Model>
 </Concept>
 ```
+
+This can also be used to tell when given emoticon is actually executed by user, and not faked with text.
+
+```xml
+<Concept Name="_bob">
+  <Model>
+    <Pattern>:awoo:</Pattern>
+    <Response>You don't own that emoticon, why you're trying to use it?</Response>
+  </Model>
+  <Model>
+    <Pattern>ːawooː</Pattern>
+    <Response>Wow, you actually bought that expensive emote? You're crazy!</Response>
+  </Model>
+</Concept>
+```
