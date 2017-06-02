@@ -89,6 +89,7 @@ This can also be used to tell when given emoticon is actually executed by user, 
     <Pattern>:awoo:</Pattern>
     <Response>You don't own that emoticon, why you're trying to use it?</Response>
   </Model>
+
   <Model>
     <Pattern>ːawooː</Pattern>
     <Response>Wow, you actually bought that expensive emote? You're crazy!</Response>
