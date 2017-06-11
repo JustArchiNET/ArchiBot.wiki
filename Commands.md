@@ -55,8 +55,8 @@ Commands that can be executed only by staff members (moderators+) of the group t
 | Command  | Description |
 | -------- | ----------- |
 | !ascii X | Prints ASCII art of **X**. |
-| !chat    | Checks if any user is currently using a relay. |
 | !chatban X | Ban the Steam user corresponding to SteamID **X** from using the !chat command for 24 hours. For this command to work, the corresponding Steam user must be using a relay at the time of use. |
+| !chatusers | Checks if any user is currently using a relay. |
 | !lock    | Locks chat, allowing only staff members (moderators+) to send messages on the channel. |
 | !unlock  | Unlocks chat, allowing everyone present on group chat to send messages on the channel. |
 
