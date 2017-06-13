@@ -4,7 +4,7 @@ It accepts a channel id and returns a random user from the chat. It's expected t
 
 Usage example:
 
->\<ArchiChannelRandomUserNickname\>steam-110338190878500888\</ArchiChannelRandomUserNickname\>
+    <ArchiChannelRandomUserNickname>steam-110338190878500888</ArchiChannelRandomUserNickname>
 
 Result:
 >Archi
@@ -14,7 +14,7 @@ It accepts a city as the input and returns information about the weather
 
 Usage example:
 
->\<ArchiWeather\>Warsaw\</ArchiWeather\>
+    <ArchiWeather>Warsaw</ArchiWeather>
 
 Result:
 >Warsaw, Masovian, Poland \| 17°C/62°F \| Mostly Cloudy |
