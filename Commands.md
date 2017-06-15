@@ -7,16 +7,16 @@
 | `!9ball <question>` | Need help with a decision? Ask the all-knowing ❾. |
 | `!accept` | Accepts a challenge to a duel or poker game. |
 | `!addlicense <subID>` | Similar to the ASF command, it adds the subID to ArchiBoT. Archi only. |
-| `!addme` | Makes ArchiBoT send you a friend invite so you can use certain commands that requires you to be on Bot's friendlist. Automatically performs !makeroom if necessary |
+| `!addme` | Makes ArchiBoT send you a friend invite so you can use certain commands that requires you to be on Bot's friendlist. Automatically performs !makeroom if necessary. |
 | `!ai <message>` | Have a chat with ArchiBoT. Some commands trigger specific responses. |
-| `!aigit` | Loads newest !ai commands into ArchiBoT's brain. Kaleith + Archi (?) |
-| `!ascii <message>` | Turns your message into ASCII. Mod+ |
-| `!botgit` | Loads newest code changes into ArchiBoT's brain. Archi only |
+| `!aigit` | Loads newest !ai commands into ArchiBoT's brain. Mod+ and Kaleith. |
+| `!ascii <message>` | Turns your message into ASCII. Mod+. |
+| `!botgit` | Loads newest code changes into ArchiBoT's brain. Archi and Kaleith. |
 | `!card <cardNumber>` | selecting a card when they were enabled for a !duel. |
 | `!chatban <steamName>` | Bans a user from the relay (!chat). |
 | `!cg` `!chatgiveaway` | Makes a giveaway for a chat. for further information check the wiki page: https://github.com/JustArchi/ArchiBoT/wiki/Chat-giveaways. |
 | `!chat <chatID>` | Workaround for the lack of group chats on mobile. Requires you to be friends with ArchiBoT and him being in said chat. Must eb send to ArchiBoT directly, he will send you the messages from the chat and your messages to the chat.|
-| `!chatinfo` | Shows information about the chat like chatID, groupID and your steamID |
+| `!chatinfo` | Shows information about the chat like chatID, groupID and your steamID. |
 | `!chatusers` | Shows users that are using the relay (!chat). |
 | `!coin` | Flips a coin. |
 | `!convert <value> <sourceCurrency> <targetCurrency>` | Converts currency. Value requres decimals having a "." instead of a ",". SourceCurrency and targetCurrency must be the 3-lettered currency code like EUR, USD and yadayada. |
@@ -28,20 +28,20 @@
 | `!emoticons` | Shows all emoticons owned by ArchiBoT. WARNING: SPAM, WILL BREAK CHAT. |
 | `!exit` | Archi's command when fixing ArchiBoT. Archi only |
 | `!feed <steamKey>` | Feeds ArchiBoT a steam key and makes him fat. |
-| `!git <archiMagic>` |  |
+| `!git` |  |
 | `!inv` `!invite` |  |
 | `!leave` | Makes ArchiBoT leave the chat. |
 | `!lock`| Locks chat to members only. Requires ArchiBoT to be a mod+. |
-| `!loot` | Similar to the ASF command, loots ArchiBoT. Archi only |
+| `!loot` | Similar to the ASF command, loots ArchiBoT. Archi only. |
 | `!lootme` | |
 | `!love <message>` | Displays a RNG between the command issuer and inputted message. |
 | `!makeroom <number?>` | Kicks a few unfortunate souls from ArchiBot's friendlist. |
-| `!newtheme <themeName>` | Adds a new theme to the theme pool for the radio. Mod+ |
+| `!newtheme <themeName>` | Adds a new theme to the theme pool for the radio. Mod+. |
 | `!nsfw <tag1, tag2, ...>` | Searches ibsearch for naughty pictures based on tags. |
-| `!playgame <nameForNonSteam/appID>` | Makes ArchiBot "play" a given game. Mod+ (?) |
+| `!playgame <nameForNonSteam/appID>` | Makes ArchiBot "play" a given game. Mod+ (?). |
 | `!poker <steamName>` | Challenges a user to a ~~GAME OF DICE~~ a dice poker game. |
 | `!restart` | Softreset for ArchiBoT. Archi only. |
-| `!roll <numberOfDice>` | Rolls a given number of dice. Might break chat (the max number is 256, I tested it). |
+| `!roll <numberOfDice>` | Rolls a given number of dice. Might break chat (the max number is 255, I tested it). |
 | `!roulette` | Play russian roulette with Bot. Requires Bot to be mod+, doesn't work on equal or higher ranks. |
 | `!rps` | Rock Paper Scissors |
 | `!run` | "Declines" a challenge to !duel or !poker |
@@ -52,7 +52,7 @@
 | `!tags <tag>` | Searches for tags related to given tag. |
 | `!train <giveawayID>` | |
 | `!traind <giveawayID?>` | |
-| `!translate <message>` | Translates message into English. |
+| `!translate <message>` | Translates message into English. Without argument it translate the previous chat message, |
 | `!unlock` | Reverses !lock |
 | `!version` | Shows current ArchiBoT version |
 | `!weather <location>` | Shows weather on given location. If the location is set on the steam profile, ArchiBoT can read that and doesn't require an argument, except some cases (bloody umlauts). |
