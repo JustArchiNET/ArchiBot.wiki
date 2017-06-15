@@ -2,5 +2,6 @@
 
 
 #Global
-
+| Command | Description |
+| ------- | ----------- |
 | !2hu (x) | |
