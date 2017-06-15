@@ -1,7 +1,8 @@
 # Madu's cleaning train coming through
 
 
-#Global
+# Global
+
 | Command | Description |
 | ------- | ----------- |
 | !2hu (x) | |
