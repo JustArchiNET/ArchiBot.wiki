@@ -4,40 +4,41 @@
 
 | Command | Description |
 | ------- | ----------- |
-| `!9ball <question>` | |
-| `!accept` | |
-| `!addlicense <subID>` | |
-| `!addme` | |
-| `!ai <message>` | |
-| `!aigit` | |
-| `!ascii <message>` | |
-| `!botgit` | |
-| `!card <cardNumber>` | |
-| `!cg` `!chatgiveaway` | https://github.com/JustArchi/ArchiBoT/wiki/Chat-giveaways |
-| `!chat <chatID>` | |
-| `!chatinfo` | |
-| `!chatusers` | |
-| `!coin` | |
-| `!convert <value> <sourceCurrency> <targetCurrency>` | |
-| `!date` `!time` `!now` | |
-| `!debug <whateverArchiAddedHere>` | |
-| `!define <term>` | |
-| `!duel <steamName>` | |
-| `!duelchars` | |
-| `!emoticons` | |
-| `!exit` | |
-| `!feed <steamKey>` | |
-| `!git <archiMagic>` | |
-| `!inv` `!invite` | |
-| `!leave` | |
-| `!lock`| |
-| `!loot` | |
-| `!lootme` | || `!chatban <steamName>` | |
-| `!love <message>` | |
-| `!makeroom <???>` | |
-| `!newtheme <themeName>` | |
-| `!nsfw <tag1, tag2, ...>` | |
-| `!playgame <nameForNonSteam/appID>` | |
+| `!9ball <question>` | Need help with a decision? Ask the all-knowing ❾ |
+| `!accept` | Accepts a challenge to a duel or poker game |
+| `!addlicense <subID>` | Similar to the ASF command, it adds the subID to ArchiBoT. Archi only (?) |
+| `!addme` | Makes ArchiBoT send you a friend invite so you can use certain commands that requires you to be on Bot's friendlist. Automatically performs !makeroom if necessary |
+| `!ai <message>` | Have a chat with ArchiBoT. Some commands trigger specific responses. |
+| `!aigit` | Loads newest !ai commands into ArchiBoT's brain. Kaleith + Archi (?) |
+| `!ascii <message>` | Turns your message into ASCII. Mod+ |
+| `!botgit` | Loads newest code changes into ArchiBoT's brain. Archi only |
+| `!card <cardNumber>` | selecting a card when they were enabled for a !duel. |
+| `!chatban <steamName>` | Bans a user from the relay (!chat). |
+| `!cg` `!chatgiveaway` | Makes a giveaway for a chat. for further information check the wiki page: https://github.com/JustArchi/ArchiBoT/wiki/Chat-giveaways. |
+| `!chat <chatID>` | Workaround for the lack of group chats on mobile. Requires you to be friends with ArchiBoT and him being in said chat. Must eb send to ArchiBoT directly, he will send you the messages from the chat and your messages to the chat.|
+| `!chatinfo` | Shows information about the chat like chatID, groupID and your steamID |
+| `!chatusers` | Shows users that are using the relay (!chat). |
+| `!coin` | Flips a coin. |
+| `!convert <value> <sourceCurrency> <targetCurrency>` | Converts currency. Value requres decimals having a "." instead of a ",". SourceCurrency and targetCurrency must be the 3-lettered currency code like EUR, USD and yadayada. |
+| `!date` `!time` `!now` | Shows the date and time in UTC. |
+| `!debug <whateverArchiAddedHere>` | Archi's debug tool. Archi only. |
+| `!define <term>` | Defines a term using UrbanDictionary. |
+| `!duel <steamName>` | Challenges another user in chat to a ~~GAME OF DICE~~ duel in 100% Orange Juice style.  |
+| `!duelchars` | Shows all possible characters that can be used in !duel. |
+| `!emoticons` | Shows all emoticons owned by ArchiBoT. WARNING: SPAM, WILL BREAK CHAT. |
+| `!exit` | Archi's command when fixing ArchiBoT. Archi only |
+| `!feed <steamKey>` | Feeds ArchiBoT a steam key and makes him fat. |
+| `!git <archiMagic>` |  |
+| `!inv` `!invite` |  |
+| `!leave` | Makes ArchiBoT leave the chat. |
+| `!lock`| Locks chat to members only. Requires ArchiBoT to be a mod+. |
+| `!loot` | Similar to the ASF command, loots ArchiBoT. Archi only |
+| `!lootme` | |
+| `!love <message>` | Displays a RNG between the command issuer and inputted message. |
+| `!makeroom <number?>` | Kicks a few unfortunate souls from ArchiBot's friendlist. |
+| `!newtheme <themeName>` | Adds a new theme to the theme pool for the radio. Mod+ |
+| `!nsfw <tag1, tag2, ...>` | Searches ibsearch for naughty pictures by given tags. |
+| `!playgame <nameForNonSteam/appID>` | Makes ArchiBot "play" a given game. Mod+ (?) |
 | `!poker <steamName>` | |
 | `!restart` | |
 | `!roll <numberOfDice>` | |
