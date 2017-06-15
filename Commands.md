@@ -37,25 +37,25 @@
 | `!love <message>` | Displays a RNG between the command issuer and inputted message. |
 | `!makeroom <number?>` | Kicks a few unfortunate souls from ArchiBot's friendlist. |
 | `!newtheme <themeName>` | Adds a new theme to the theme pool for the radio. Mod+ |
-| `!nsfw <tag1, tag2, ...>` | Searches ibsearch for naughty pictures by given tags. |
+| `!nsfw <tag1, tag2, ...>` | Searches ibsearch for naughty pictures based on tags. |
 | `!playgame <nameForNonSteam/appID>` | Makes ArchiBot "play" a given game. Mod+ (?) |
-| `!poker <steamName>` | |
-| `!restart` | |
-| `!roll <numberOfDice>` | |
-| `!roulette` | |
-| `!rps` | |
-| `!run` | |
-| `!say <message>` | |
-| `!sayto <moreArchiMagic>` | |
-| `!sfw <tag1, tag2, ...>` | |
+| `!poker <steamName>` | Challenges a user to a ~~GAME OF DICE~~ a dice poker game. |
+| `!restart` | Softreset for ArchiBoT. Archi only. |
+| `!roll <numberOfDice>` | Rolls a given number of dice. Might break chat (the max number is 256, I tested it). |
+| `!roulette` | Play russian roulette with Bot. Requires Bot to be mod+, doesn't work on equal or higher ranks. |
+| `!rps` | Rock Paper Scissors |
+| `!run` | "Declines" a challenge to !duel or !poker |
+| `!say <message>` | Makes ArchiBoT say a message |
+| `!sayto <moreArchiMagic>` | ??? |
+| `!sfw <tag1, tag2, ...>` | searches ibsearch for not-so-naughty pictures based on tags. |
 | `!sub` | |
-| `!tags <tag>` | |
+| `!tags <tag>` | Searches for tags related to given tag. |
 | `!train <giveawayID>` | |
 | `!traind <giveawayID?>` | |
-| `!translate <message>` | |
-| `!unlock` | |
-| `!version` | |
-| `!weather <location>` | |
+| `!translate <message>` | Translates message into English. |
+| `!unlock` | Reverses !lock |
+| `!version` | Shows current ArchiBoT version |
+| `!weather <location>` | Shows weather on given location. If the location is set on the steam profile, ArchiBoT can read that and doesn't require an argument, except some cases (bloody umlauts). |
 
 # Touhou Giveaway Commands
 
