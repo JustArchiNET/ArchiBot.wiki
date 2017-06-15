@@ -18,11 +18,54 @@
 | `!2hugib <appID/subID>` | |
 | `!2huinvite <steamID>` | |
 | `!2hukick <steamID> <reasonForKick>` | |
+| `!2huafknow` | |
+| `!2huafknext` | |
+| `!2hufl` | |
+| `!2huleechers` | |
 | `!9ball <question>` | |
 | `!addlicense <subID>` | |
 | `!ai <message>` | |
+| `!aigit` | |
 | `!ascii <message>` | |
+| `!botgit` | |
+| `!coin` | |
 | `!convert <value> <sourceCurrency> <targetCurrency>` | |
+| `!creategib <arg1> <arg2> <string>` | |
+| `!debug <whateverArchiAddedHere>` | |
+| `!define <term>` | |
+| `!duel <steamName>` | |
+| `!emoticons` | |
+| `!exit` | |
+| `!feed <steamKey>` | |
+| `!git <archiMagic>` | |
+| `!loot` | |
+| `!love <message>` | |
+| `!makeroom <???>` | |
+| `!newtheme <themeName>` | |
+| `!nsfw <tag1, tag2, ...>` | |
+| `!playgame <nameForNonSteam/appID>` | |
+| `!poker <steamName>` | |
+| `!restart` | |
+| `!rps` | |
+| `!roll <numberOfDice>` | |
+| `!say <message>` | |
+| `!sfw <tag1, tag2, ...>` | |
+| `!tags <tag>` | |
+| `!train <giveawayID>` | |
+| `!traind <giveawayID?>` | |
+| `!translate <message>` | |
+| `!version` | |
+| `!weather <location>` | |
+| `!date` `!time` `!now` | |
+
+# Steam-Only
+
+| Command | Description |
+| ------- | ----------- |
+| `!2huafk <steamName>` | |
+
+
+
 
 
 
