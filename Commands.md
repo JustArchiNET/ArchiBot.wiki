@@ -4,8 +4,8 @@
 
 | Command | Description |
 | ------- | ----------- |
-| `!9ball <question>` | Need help with a decision? Ask the all-knowing ❾ |
-| `!accept` | Accepts a challenge to a duel or poker game |
+| `!9ball <question>` | Need help with a decision? Ask the all-knowing ❾. |
+| `!accept` | Accepts a challenge to a duel or poker game. |
 | `!addlicense <subID>` | Similar to the ASF command, it adds the subID to ArchiBoT. Archi only. |
 | `!addme` | Makes ArchiBoT send you a friend invite so you can use certain commands that requires you to be on Bot's friendlist. Automatically performs !makeroom if necessary |
 | `!ai <message>` | Have a chat with ArchiBoT. Some commands trigger specific responses. |
