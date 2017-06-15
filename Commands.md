@@ -63,6 +63,32 @@
 | Command | Description |
 | ------- | ----------- |
 | `!2huafk <steamName>` | |
+| `!card <cardNumber>` | |
+| `!chat <chatID>` | |
+| `!cg <thefuckIknow` `!chatgiveaway <thefuckIknow>` | |
+| `!sayto <moreArchiMagic>` | |
+| `!addme` | |
+| `!inv` `!invite` | |
+| `!lootme` | |
+
+
+
+# Steam-Group-Chat-Only
+
+| Command | Description |
+| ------- | ----------- |
+| `!chatban <steamName>` | |
+| `!chatinfo` | |
+| `!chatusers` | |
+| `!lock`| |
+| `!unlock` | |
+| `!sub` | |
+| `!roulette` | |
+| `!leave` | |
+| `!duelchars` | |
+| `!accept` | |
+| `!run` | |
+
 
 
 
