@@ -158,7 +158,7 @@
 | `!2huoj <steamID> ` | |
 | `!2husuggestion <steamID>` | |
 | `!2hutalisman <steamID>` | |
-| `!2hu <steamName>` | |
+| `!2hu <steamName/steamID>` | |
 | `!2huannounce <announcement>` | |
 | `!2hufuckup <giveawayID>` | |
 | `!2hugib <appID/subID>` | |
