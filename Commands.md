@@ -13,7 +13,7 @@
 | `!ascii <message>` | |
 | `!botgit` | |
 | `!card <cardNumber>` | |
-| `!cg <thefuckIknow` `!chatgiveaway <thefuckIknow>` | |
+| `!cg` `!chatgiveaway` | https://github.com/JustArchi/ArchiBoT/wiki/Chat-giveaways |
 | `!chat <chatID>` | |
 | `!chatinfo` | |
 | `!chatusers` | |
