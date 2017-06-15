@@ -89,7 +89,7 @@
 | `!accept` | |
 | `!run` | |
 
-#Chat Commands
+# Chat Commands
 
 | Command | Description |
 | ------- | ----------- |
