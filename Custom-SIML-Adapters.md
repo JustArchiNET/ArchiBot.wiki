@@ -62,14 +62,14 @@ It accepts a location as input, for example a city or a country; it returns the 
 
 Usage example 1:
 
-    <ArchiDateTime>Poland</ArchiDateTime>
+    <ArchiTime>Poland</ArchiTime>
 
 Result:
 >14:20:53
 
 Usage example 2:
 
-    <ArchiDateTime>Rome</ArchiDateTime>
+    <ArchiTime>Rome</ArchiTime>
 
 Result:
 >14:20:53
