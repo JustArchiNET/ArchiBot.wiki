@@ -57,6 +57,23 @@ Usage example 2:
 Result:
 >:dice2:
 
+### ArchiTime
+It accepts a location as input, for example a city or a country; it returns the current local time in that location.
+
+Usage example 1:
+
+    <ArchiDateTime>Poland</ArchiDateTime>
+
+Result:
+>14:20:53
+
+Usage example 2:
+
+    <ArchiDateTime>Rome</ArchiDateTime>
+
+Result:
+>14:20:53
+
 ### ArchiWeather
 It accepts a city as the input and returns information about the weather
 
