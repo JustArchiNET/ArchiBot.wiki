@@ -10,7 +10,7 @@ Result:
 >Archi
 
 ### ArchiPatreonCampaignPledge
-It accepts a campaign id and returns the amount of dollars said campaign is currently getting from its patrons, as well as the campaign's type (monthly or per-creation).
+It accepts a campaign id and returns the amount of dollars currently pledged to it by its patrons, as well as the campaign's type (monthly or per-creation).
 
 To find the campaign id you can check the project main page's source and look for it, for example by searching for `"pledge_url"`
 
