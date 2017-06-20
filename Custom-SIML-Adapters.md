@@ -9,6 +9,23 @@ Usage example:
 Result:
 >Archi
 
+### ArchiDate
+It accepts a location as input, for example a city or a country; it returns the current local date in that location.
+
+Usage example 1:
+
+    <ArchiDate>Poland</ArchiDate>
+
+Result:
+>20/06/2017
+
+Usage example 2:
+
+    <ArchiDate>Rome</ArchiDate>
+
+Result:
+>20/06/2017
+
 ### ArchiDateTime
 It accepts a location as input, for example a city or a country; it returns the interpreted input and the current local date and time in that location.
 
