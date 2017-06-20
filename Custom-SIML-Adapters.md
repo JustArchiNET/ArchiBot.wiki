@@ -9,8 +9,8 @@ Usage example:
 Result:
 >Archi
 
-### ArchiPatreonTotalCampaignPledge
-It accepts a campaign id and returns the current amount of dollars said campaign is currently getting from its patrons, as well as the campaign's type (monthly or per-creation).
+### ArchiPatreonCampaignPledge
+It accepts a campaign id and returns the amount of dollars said campaign is currently getting from its patrons, as well as the campaign's type (monthly or per-creation).
 
 To find the campaign id you can check the project main page's source and look for it, for example by searching for `"pledge_url"`
 
@@ -18,7 +18,7 @@ To find the campaign id you can check the project main page's source and look fo
 
 Usage example:
 
-    <ArchiPatreonTotalCampaignPledge>316025</ArchiPatreonTotalCampaignPledge>
+    <ArchiPatreonCampaignPledge>316025</ArchiPatreonCampaignPledge>
 
 Result:
 >$57 per month
