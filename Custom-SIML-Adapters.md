@@ -10,21 +10,21 @@ Result:
 >Archi
 
 ### ArchiDateTime
-It accepts a location as input, be it a city or a country; it returns the interpreted input and the current local date and time in that location.
+It accepts a location as input, for example a city or a country; it returns the interpreted input and the current local date and time in that location.
 
 Usage example 1:
 
     <ArchiDateTime>Poland</ArchiDateTime>
 
 Result:
->Poland | 20/06/2017 13:53:15
+>Poland | 20/06/2017 14:20:53
 
 Usage example 2:
 
-    <ArchiDateTime>Warsaw</ArchiDateTime>
+    <ArchiDateTime>Rome</ArchiDateTime>
 
 Result:
->
+>Italy | 20/06/2017 14:20:53
 
 ### ArchiPatreonCampaignPledge
 It accepts a campaign id and returns the amount of dollars currently pledged to it by its patrons, as well as the campaign's type (monthly or per-creation).
