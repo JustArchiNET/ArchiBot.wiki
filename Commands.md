@@ -4,7 +4,7 @@
 
 | Command | Description | Restrictions |
 | ------- | ----------- | --- |
-| `!9ball <question>` | Need help with a decision? Ask the all-knowing ❾. | |
+| `!9ball [question]` | Need help with a decision? Ask the all-knowing ❾. | |
 | `!accept` | Accepts a challenge to a duel or poker game. | |
 | `!addlicense <subID>` | Similar to the ASF command, it adds the subID to ArchiBoT. | Archi only. |
 | `!addme` | Makes ArchiBoT send you a friend invite so you can use certain commands that requires you to be on Bot's friendlist. Automatically performs !makeroom if necessary. | |
@@ -12,15 +12,15 @@
 | `!aigit` | Loads newest !ai commands into ArchiBoT's brain. | AiMaster+ |
 | `!ascii <message>` | Turns your message into ASCII. | Mod+ |
 | `!botgit` | Loads newest code changes into ArchiBoT's brain. | Archi only |
-| `!card <cardNumber>` | selecting a card when they were enabled for a !duel. | |
+| `!card [cardNumber]` | selecting a card when they were enabled for a !duel. | |
 | `!chatban <steamName>` | Bans a user from the relay (!chat). | |
 | `!cg` `!chatgiveaway` | Makes a giveaway for a chat. for further information check the wiki page: https://github.com/JustArchi/ArchiBoT/wiki/Chat-giveaways. | |
 | `!chat <chatID>` | Workaround for the lack of group chats on mobile. Requires you to be friends with ArchiBoT and him being in said chat. Must be sent to ArchiBoT in private, he will send you the messages from the chat and your messages to the chat.| |
 | `!chatinfo` | Shows information about the chat like chatID, groupID and your steamID. | |
 | `!chatusers` | Shows users that are using the relay (!chat). | |
 | `!coin` | Flips a coin. | |
-| `!convert <value> <sourceCurrency> <targetCurrency>` | Converts currency. Value requres decimals having a "." instead of a ",". SourceCurrency and targetCurrency must be the 3-lettered currency code like EUR or USD. | |
-| `!date` or `!time` or `!now` | Shows the date and time in UTC. | |
+| `!convert [value] [sourceCurrency] [targetCurrency]` | Converts currency. Value requres decimals having a "." instead of a ",". SourceCurrency and targetCurrency must be the 3-lettered currency code like EUR or USD. | |
+| `!date <city>` or `!time <city>` or `!now <city>` | Shows the date and time in the input location. Used with no argument it will try getting the location set on the user's Steam profile | |
 | `!debug <whateverArchiAddedHere>` | Archi's debug tool. | Archi only |
 | `!define <term>` | Defines a term using UrbanDictionary. | |
 | `!duel <steamName>` | Challenges another user in chat to a ~~GAME OF DICE~~ duel in 100% Orange Juice style.  | |
