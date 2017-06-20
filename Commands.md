@@ -14,7 +14,7 @@
 | `!botgit` | Loads newest code changes into ArchiBoT's brain. | Archi only |
 | `!card [cardNumber]` | selecting a card when they were enabled for a !duel. | |
 | `!chatban [steamName]` | Bans a user from the relay (!chat). | |
-| `!cg` `!chatgiveaway` | Makes a giveaway for a chat. for further information check the wiki page: https://github.com/JustArchi/ArchiBoT/wiki/Chat-giveaways. | |
+| `!cg` or `!chatgiveaway` | Makes a giveaway for a chat. for further information check the wiki page: https://github.com/JustArchi/ArchiBoT/wiki/Chat-giveaways. | |
 | `!chat [chatID]` | Workaround for the lack of group chats on mobile. Requires you to be friends with ArchiBoT and him being in said chat. Must be sent to ArchiBoT in private, he will send you the messages from the chat and your messages to the chat.| |
 | `!chatinfo` | Shows information about the chat like chatID, groupID and your steamID. | |
 | `!chatusers` | Shows users that are using the relay (!chat). | |
