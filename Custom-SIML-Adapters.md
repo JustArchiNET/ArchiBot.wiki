@@ -99,4 +99,4 @@ Usage example:
     <ArchiWeather>Warsaw</ArchiWeather>
 
 Result:
->Warsaw, Masovian, Poland \| 17°C/62°F \| Mostly Cloudy |
+>Warsaw, Masovian, Poland \| 17°C/62°F \| Mostly Cloudy
