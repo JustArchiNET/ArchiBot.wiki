@@ -91,6 +91,16 @@ Usage example 2:
 Result:
 >14:20:53
 
+### ArchiTranslate
+It accepts any input and translates it to English after trying to detect the input's language
+
+Usage example:
+
+    <ArchiTranslate>Ogórek</ArchiTranslate>
+
+Result:
+>Cucumber
+
 ### ArchiWeather
 It accepts a city as the input and returns information about the weather
 
