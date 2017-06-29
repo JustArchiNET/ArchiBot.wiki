@@ -74,6 +74,16 @@ Usage example 2:
 Result:
 >:dice2:
 
+### ArchiSynBotLateTasksClear
+It removes any pending \<Late\> task that was created by the current user. It requires no argument and returns no output.
+
+Usage example:
+
+    I'll clear the late tasks for you! <ArchiSynBotLateTasksClear />
+
+Result:
+>I'll clear the late tasks for you! 
+
 ### ArchiTime
 It accepts a location as input, for example a city or a country; it returns the current local time in that location.
 
