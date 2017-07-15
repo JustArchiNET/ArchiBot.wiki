@@ -57,6 +57,16 @@ Usage example:
 Result:
 >$57 per month
 
+### ArchiSteamGroupRandomUserNickname
+It accepts a Steam group id and returns a random user from the group. Group refresh is done automatically if needed.
+
+Usage example:
+
+    <ArchiSteamGroupRandomUserNickname>103582791437445144</ArchiSteamGroupRandomUserNickname>
+
+Result:
+>Archi
+
 ### ArchiSteamRandomEmoticon
 It returns a random emoticon from a list. Used with no argument the list used is the entire list of ArchiBoT's available emoticons, otherwise it will pick a random emoticon from the list provided (ArchiBoT will ignore emotes that it doesn't own)
 
