@@ -101,7 +101,7 @@ In case of releases available physically on CDs/DVDs, you should search for **en
 
 It'd be also super cool if your RIP contained high-quality scans of original artwork, as that can be used in order to create high-quality cover art later. If not, it's fine, just find the best (in terms of resolution) cover art for your album on google.
 
-In short, you're searching for CUE + TTA / CUE + FLAC album rips, with optional album scans.
+In short, you're searching for CUE + TTA/FLAC/WAV album rips, with optional album scans.
 
 Sometimes it's very hard to find actual true CD/DVD rips, in this case already splitted FLAC song rips are acceptable too, as those are far more common (even though CD/DVD rips are better).
 
