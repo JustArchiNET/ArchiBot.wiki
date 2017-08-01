@@ -95,14 +95,17 @@ Result:
 >I'll clear the late tasks for you! 
 
 ### ArchiSynBotUserGet
-Given a User ID and User variable name, it returns the value of said variable. The delimiter between the 2 arguments can be any whitespace, although a non-breaking space `&nbsp;` is advised if working with tags in xml
+Given a User ID and User variable name, it returns the value of said variable or null in case of failure.
+Remember that Users are initialized when they first interact with the bot, so using an uninitialized User ID will always result in the Adapter returning null.
+
+The delimiter between the 2 arguments can be any whitespace, although a non-breaking space `&nbsp;` is advised if working with tags in xml.
 
 Usage example:
 
-    <ArchiSynBotUserGet>UserID SettingName</ArchiSynBotUserGet>
+    <ArchiSynBotUserGet>steam-76561198006963719 Name</ArchiSynBotUserGet>
 
 Result:
-> Archi
+> Łukasz
 
 ### ArchiTime
 It accepts a location as input, for example a city or a country; it returns the current local time in that location.
