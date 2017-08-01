@@ -94,6 +94,16 @@ Usage example:
 Result:
 >I'll clear the late tasks for you! 
 
+### ArchiSynBotUserGet
+Given a User ID and User variable name, it returns the value of said variable. The delimiter between the 2 arguments can be any whitespace, although a non-breaking space `&nbsp;` is advised if working with tags in xml
+
+Usage example:
+
+    <ArchiSynBotUserGet>UserID SettingName</ArchiSynBotUserGet>
+
+Result:
+> Archi
+
 ### ArchiTime
 It accepts a location as input, for example a city or a country; it returns the current local time in that location.
 
