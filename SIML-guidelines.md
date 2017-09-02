@@ -122,15 +122,15 @@ A more complete and practical example would be:
 
 ```xml
 <Concept Name="_2hulate">
-        <Model>
-            <Pattern>^REMIND ME IN _ TO _</Pattern>
-            <Response>
-                <Think>
-                    <Bind Key="{LateSource}"><User Get="SourceID" /></Bind>
-                </Think>
-                <Late Second="5"><Text>{LateSource}</Text> I'm proper late task, hooray!</Late>
-            </Response>
-        </Model>
+  <Model>
+    <Pattern>^REMIND ME IN _ TO _</Pattern>
+    <Response>
+      <Think>
+        <Bind Key="{LateSource}"><User Get="SourceID" /></Bind>
+      </Think>
+      <Late Second="5"><Text>{LateSource}</Text> I'm proper late task, hooray!</Late>
+    </Response>
+  </Model>
 </Concept>
 ```
 
