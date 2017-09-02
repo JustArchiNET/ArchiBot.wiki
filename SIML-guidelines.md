@@ -126,7 +126,7 @@ Another, perhaps more complete and practical example would be:
     <Pattern>SEND ME PROPER LATE TASK</Pattern>
     <Response>
       <Bind Key="{LateSource}"><User Get="SourceID" /></Bind>
-      <Text>I'll send that message to the Touhou Giveaways chat in 2 seconds!</Text>
+      <Text>I'll send you in 5 seconds a proper late task regardless of your last chat interaction!</Text>
       <Late Second="5"><Text>{LateSource}</Text> I'm proper late task, hooray!</Late>
     </Response>
   </Model>
