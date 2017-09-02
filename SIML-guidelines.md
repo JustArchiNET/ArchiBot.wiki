@@ -118,16 +118,15 @@ To help prevent this you can set a destination ID before the `<Late>` message in
 </Concept>
 ```
 
-A more complete and practical example would be:
+Another, perhaps more complete and practical example would be:
 
 ```xml
 <Concept Name="_2hulate">
   <Model>
-    <Pattern>^REMIND ME IN _ TO _</Pattern>
+    <Pattern>SEND ME PROPER LATE TASK</Pattern>
     <Response>
-      <Think>
-        <Bind Key="{LateSource}"><User Get="SourceID" /></Bind>
-      </Think>
+      <Bind Key="{LateSource}"><User Get="SourceID" /></Bind>
+      <Text>I'll send that message to the Touhou Giveaways chat in 2 seconds!</Text>
       <Late Second="5"><Text>{LateSource}</Text> I'm proper late task, hooray!</Late>
     </Response>
   </Model>
