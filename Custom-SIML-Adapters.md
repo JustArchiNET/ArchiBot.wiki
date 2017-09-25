@@ -134,6 +134,17 @@ Usage example:
 Result:
 >Cucumber
 
+### ArchiTranslateTo
+It accepts a target 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) followed by whitespace and any message.
+After trying to detect the input's language it returns a translation of it in the target language specified, or null in case of failure
+
+Usage example:
+
+    <ArchiTranslateTo>fr Ogórek</ArchiTranslate>
+
+Result:
+>Concombre
+
 ### ArchiWeather
 It accepts a city as the input and returns information about the weather
 
