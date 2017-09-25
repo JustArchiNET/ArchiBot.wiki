@@ -134,6 +134,28 @@ Usage example:
 Result:
 >Cucumber
 
+### ArchiTranslateFrom
+It accepts a source 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) followed by whitespace and any message.
+It returns a translation of the message from the source language specified to English, or null in case of failure
+
+Usage example:
+
+    <ArchiTranslateFrom>pl Ogórek</ArchiTranslate>
+
+Result:
+>Cucumber
+
+### ArchiTranslateFromTo
+It accepts a source and a target 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) separated and followed by whitespace and any message.
+It returns a translation of the message from the source language to the target language specified, or null in case of failure
+
+Usage example:
+
+    <ArchiTranslateFromTo>pl fr Ogórek</ArchiTranslate>
+
+Result:
+>Concombre
+
 ### ArchiTranslateTo
 It accepts a target 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) followed by whitespace and any message.
 After trying to detect the input's language it returns a translation of it in the target language specified, or null in case of failure
