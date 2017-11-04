@@ -133,4 +133,4 @@ Another, perhaps more complete and practical example would be:
 </Concept>
 ```
 
-Remember that to send a private message, the destination ID will be the targeted user's ID.
+This will properly set `{LateSource}` to user's `SourceID`, then include that original `{LateSource}` in the response itself.
