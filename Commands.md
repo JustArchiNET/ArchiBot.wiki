@@ -33,7 +33,7 @@
 | `!leave` | Makes ArchiBoT leave the chat. | |
 | `!lock`| Locks chat to members only. Requires ArchiBoT to be a mod+. | Mod+ |
 | `!loot` | Similar to the ASF command, loots ArchiBoT. | Archi only |
-| `!lootme` | | Archi only |
+| `!lootme` | | |
 | `!love [message]` | Performs a "love-test" between the command issuer and inputted message. | |
 | `!makeroom <number?>` | Kicks a few unfortunate souls from ArchiBot's friendlist. |  |
 | `!newtheme [themeName]` | Adds a new theme to the theme pool for the radio. | Mod+ |
