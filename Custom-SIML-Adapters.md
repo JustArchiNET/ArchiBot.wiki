@@ -263,7 +263,7 @@ Usage example:
 
 ```xml
 <Response>
-	<ArchiTranslateFrom>pl Ogórek</ArchiTranslate>
+	<ArchiTranslateFrom>pl Ogórek</ArchiTranslateFrom>
 </Response>
 ```
 
@@ -280,7 +280,7 @@ Usage example:
 
 ```xml
 <Response>
-	<ArchiTranslateFromTo>pl fr Ogórek</ArchiTranslate>
+	<ArchiTranslateFromTo>pl fr Ogórek</ArchiTranslateFromTo>
 </Response>
 ```
 
@@ -297,7 +297,7 @@ Usage example:
 
 ```xml
 <Response>
-	<ArchiTranslateTo>fr Ogórek</ArchiTranslate>
+	<ArchiTranslateTo>fr Ogórek</ArchiTranslateTo>
 </Response>
 ```
 
