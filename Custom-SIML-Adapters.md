@@ -8,7 +8,9 @@ It accepts a channel id and returns a random user from the chat. It's expected t
 Usage example:
 
 ```xml
-<ArchiChannelRandomUserNickname>steam-110338190878500888</ArchiChannelRandomUserNickname>
+<Response>
+	<ArchiChannelRandomUserNickname>steam-110338190878500888</ArchiChannelRandomUserNickname>
+</Response>
 ```
 
 Result:
@@ -22,7 +24,9 @@ It accepts a location as input, for example a city or a country; it returns the 
 Usage example 1:
 
 ```xml
-<ArchiDate>Poland</ArchiDate>
+<Response>
+	<ArchiDate>Poland</ArchiDate>
+</Response>
 ```
 
 Result:
@@ -31,7 +35,9 @@ Result:
 Usage example 2:
 
 ```xml
-<ArchiDate>Rome</ArchiDate>
+<Response>
+	<ArchiDate>Rome</ArchiDate>
+</Response>
 ```
 
 Result:
@@ -45,7 +51,9 @@ It accepts a location as input, for example a city or a country; it returns the 
 Usage example 1:
 
 ```xml
-<ArchiDateTime>Poland</ArchiDateTime>
+<Response>
+	<ArchiDateTime>Poland</ArchiDateTime>
+</Response>
 ```
 
 Result:
@@ -54,7 +62,9 @@ Result:
 Usage example 2:
 
 ```xml
-<ArchiDateTime>Rome</ArchiDateTime>
+<Response>
+	<ArchiDateTime>Rome</ArchiDateTime>
+</Response>
 ```
 
 Result:
@@ -72,7 +82,9 @@ To find the campaign id you can check the project main page's source and look fo
 Usage example:
 
 ```xml
-<ArchiPatreonCampaignPledge>316025</ArchiPatreonCampaignPledge>
+<Response>
+	<ArchiPatreonCampaignPledge>316025</ArchiPatreonCampaignPledge>
+</Response>
 ```
 
 Result:
@@ -86,7 +98,9 @@ It accepts a Steam group id and returns a random user from the group. Group refr
 Usage example:
 
 ```xml
-<ArchiSteamGroupRandomUserNickname>103582791437445144</ArchiSteamGroupRandomUserNickname>
+<Response>
+	<ArchiSteamGroupRandomUserNickname>103582791437445144</ArchiSteamGroupRandomUserNickname>
+</Response>
 ```
 
 Result:
@@ -100,7 +114,9 @@ It returns a random emoticon from a list. Used with no argument the list used is
 Usage example 1:
 
 ```xml
-<ArchiSteamRandomEmoticon />
+<Response>
+	<ArchiSteamRandomEmoticon />
+</Response>
 ```
 
 Result:
@@ -109,23 +125,31 @@ Result:
 Usage example 2:
 
 ```xml
-<ArchiSteamRandomEmoticon>:dice1: :dice2: :dice3:</ArchiSteamRandomEmoticon>
+<Response>
+	<ArchiSteamRandomEmoticon>:dice1: :dice2: :dice3:</ArchiSteamRandomEmoticon>
+</Response>
 ```
 
 Result:
 > :dice2:
 
+
 ### ArchiSynBotLateTasksClear
-It removes any pending \<Late\> task that was created by the current user. It requires no argument and returns no output.
+
+It removes any pending `<Late>` task that was created by the current user. It requires no argument and returns no output.
 
 Usage example:
 
-    I'll clear the late tasks for you! <ArchiSynBotLateTasksClear />
+```xml
+<Response>I'll clear the late tasks for you! <ArchiSynBotLateTasksClear /></Response>
+```
 
 Result:
->I'll clear the late tasks for you! 
+> I'll clear the late tasks for you!
+
 
 ### ArchiSynBotUserGet
+
 Given a User ID and User variable name, it returns the value of said variable or null in case of failure.
 Remember that Users are initialized when they first interact with the bot, so using an uninitialized User ID will always result in the Adapter returning null.
 
@@ -133,77 +157,120 @@ The delimiter between the 2 arguments can be any whitespace, although a non-brea
 
 Usage example:
 
-    <ArchiSynBotUserGet>steam-76561198006963719 Name</ArchiSynBotUserGet>
+```xml
+<Response>
+	<ArchiSynBotUserGet>steam-76561198006963719 Name</ArchiSynBotUserGet>
+</Response>
+```
 
 Result:
 > Łukasz
 
+
 ### ArchiTime
+
 It accepts a location as input, for example a city or a country; it returns the current local time in that location.
 
 Usage example 1:
 
-    <ArchiTime>Poland</ArchiTime>
+```xml
+<Response>
+	<ArchiTime>Poland</ArchiTime>
+</Response>
+```
 
 Result:
->14:20:53
+> 14:20:53
 
 Usage example 2:
 
-    <ArchiTime>Rome</ArchiTime>
+```xml
+<Response>
+	<ArchiTime>Rome</ArchiTime>
+</Response>
+```
 
 Result:
->14:20:53
+> 14:20:53
 
 ### ArchiTranslate
+
 It accepts any input and translates it to English after trying to detect the input's language
 
 Usage example:
 
-    <ArchiTranslate>Ogórek</ArchiTranslate>
+```xml
+<Response>
+	<ArchiTranslate>Ogórek</ArchiTranslate>
+</Response>
+```
 
 Result:
->Cucumber
+> Cucumber
+
 
 ### ArchiTranslateFrom
+
 It accepts a source 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) followed by whitespace and any message.
 It returns a translation of the message from the source language specified to English, or null in case of failure
 
 Usage example:
 
-    <ArchiTranslateFrom>pl Ogórek</ArchiTranslate>
+```xml
+<Response>
+	<ArchiTranslateFrom>pl Ogórek</ArchiTranslate>
+</Response>
+```
 
 Result:
->Cucumber
+> Cucumber
+
 
 ### ArchiTranslateFromTo
+
 It accepts a source and a target 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) separated and followed by whitespace and any message.
 It returns a translation of the message from the source language to the target language specified, or null in case of failure
 
 Usage example:
 
-    <ArchiTranslateFromTo>pl fr Ogórek</ArchiTranslate>
+```xml
+<Response>
+	<ArchiTranslateFromTo>pl fr Ogórek</ArchiTranslate>
+</Response>
+```
 
 Result:
->Concombre
+> Concombre
+
 
 ### ArchiTranslateTo
+
 It accepts a target 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) followed by whitespace and any message.
 After trying to detect the input's language it returns a translation of it in the target language specified, or null in case of failure
 
 Usage example:
 
-    <ArchiTranslateTo>fr Ogórek</ArchiTranslate>
+```xml
+<Response>
+	<ArchiTranslateTo>fr Ogórek</ArchiTranslate>
+</Response>
+```
 
 Result:
->Concombre
+> Concombre
+
 
 ### ArchiWeather
+
 It accepts a city as the input and returns information about the weather
 
 Usage example:
 
-    <ArchiWeather>Warsaw</ArchiWeather>
+```xml
+<Response>
+	<ArchiWeather>Warsaw</ArchiWeather>
+</Response>
+```
 
 Result:
->Warsaw, Masovian, Poland \| 17°C/62°F \| Mostly Cloudy
+> Warsaw, Masovian, Poland | 17°C/62°F | Mostly Cloudy
