@@ -159,9 +159,7 @@ It returns a random emoticon from a list. Used with no argument the list used is
 Usage example 1:
 
 ```xml
-<Response>
-	<ArchiSteamRandomEmoticon />
-</Response>
+<Response><ArchiSteamRandomEmoticon /></Response>
 ```
 
 Result:
@@ -186,7 +184,7 @@ It removes any pending `<Late>` task that was created by the current user. It re
 Usage example:
 
 ```xml
-<Response>I'll clear the late tasks for you! <ArchiSynBotLateTasksClear /></Response>
+<Response>I'll clear the late tasks for you!<ArchiSynBotLateTasksClear /></Response>
 ```
 
 Result:
