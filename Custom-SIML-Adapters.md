@@ -71,6 +71,51 @@ Result:
 > Italy | 20/06/2017 14:20:53
 
 
+### ArchiMantisSubmitIssue
+
+It accepts `EPriority`, `ESeverity`, summary and description, all separated from each other with tab (`\t`) character. After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category.
+
+Usage example:
+
+```xml
+<Response>
+	<ArchiMantisSubmitIssue>Default	Feature	Games picker idea	I think adding game picker could be nice, bot would return random Steam game for user</ArchiMantisSubmitIssue>
+</Response>
+```
+
+Result:
+> 51
+
+`EPriority` is defined as:
+
+```csharp
+internal enum EPriority : byte {
+	Default,
+	None = 10,
+	Low = 20,
+	Normal = 30,
+	High = 40,
+	Urgent = 50,
+	Immediate = 60
+}
+```
+
+`ESeverity` is defined as:
+
+```csharp
+internal enum ESeverity : byte {
+	Default,
+	Feature = 10,
+	Trivial = 20,
+	Text = 30,
+	Tweak = 40,
+	Minor = 50,
+	Major = 60,
+	Crash = 70,
+	Block = 80
+}
+```
+
 ### ArchiPatreonCampaignPledge
 
 It accepts a campaign id and returns the amount of dollars currently pledged to it by its patrons, as well as the campaign's type (monthly or per-creation).
