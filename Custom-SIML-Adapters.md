@@ -84,7 +84,7 @@ Usage example:
 ```
 
 Result:
-> 51
+> 29
 
 `EPriority` is defined as:
 
