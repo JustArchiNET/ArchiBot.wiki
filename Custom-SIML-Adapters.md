@@ -73,7 +73,7 @@ Result:
 
 ### ArchiMantisSubmitIssue
 
-It accepts `EPriority`, `ESeverity`, summary and description, all separated from each other with tab (`\t`) character. After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category. Returns `null` on failure and `issueID` on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
+It accepts `EPriority`, `ESeverity`, summary and description, all separated from each other with tab (`\t`) character. After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category. Returns `null` on failure and `issueID` (`ushort`) on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
 
 Usage example:
 
