@@ -19,7 +19,7 @@ Result:
 
 ### ArchiChannelUserID
 
-It accepts a channel id and a query based on user's nickname. Returns ID of the user considered best match according to **[Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)**, or `null` if no match was found.
+It accepts a channel id and a query based on user's nickname. Returns ID of the user on the chat that was considered best match according to **[Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)**, or `null` if no match was found.
 
 Usage example:
 
