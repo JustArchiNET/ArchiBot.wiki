@@ -17,6 +17,22 @@ Result:
 > Archi
 
 
+### ArchiChannelUserID
+
+It accepts a channel id and a query based on user's nickname. Returns ID of the user considered best match according to **[Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)**, or `null` if no match was found.
+
+Usage example:
+
+```xml
+<Response>
+	<ArchiChannelUserID>steam-110338190878500888 Arch</ArchiChannelUserID>
+</Response>
+```
+
+Result:
+> steam-76561198006963719
+
+
 ### ArchiDate
 
 It accepts a location as input, for example a city or a country; it returns the current local date in that location.
