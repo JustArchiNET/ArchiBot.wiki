@@ -1,5 +1,8 @@
-## This is a list of the custom SIML adapters available for use
+# Custom SIML Adapters
 
+This is a list of the custom SIML adapters available for use. A default delimiter for arguments in all available adapters is any **[whitespace character](https://en.wikipedia.org/wiki/Whitespace_character)**, such as a space, tab, or newline. In some specific adapters the default delimiter was limited to smaller subset of characters in order to allow wider choice of characters supplied as arguments. Extra out-of-bound arguments will be concatenated with last eligible argument, allowing you to use full range of whitespace characters in it.
+
+---
 
 ### ArchiChannelRandomUserNickname
 
@@ -16,6 +19,7 @@ Usage example:
 Result:
 > Archi
 
+---
 
 ### ArchiChannelUserID
 
@@ -32,6 +36,7 @@ Usage example:
 Result:
 > steam-76561198006963719
 
+---
 
 ### ArchiDate
 
@@ -59,6 +64,7 @@ Usage example 2:
 Result:
 > 20/06/2017
 
+---
 
 ### ArchiDateTime
 
@@ -86,10 +92,13 @@ Usage example 2:
 Result:
 > Italy | 20/06/2017 14:20:53
 
+---
 
 ### ArchiMantisSubmitIssue
 
-It accepts `EPriority`, `ESeverity`, summary and description, all separated from each other with tab (`\t`) character. After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category. Returns `null` on failure and `issueID` (`ushort`) on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
+It accepts `EPriority`, `ESeverity`, summary and description, all separated from each other with fixed tab (`\t`) character. This allows summary to include spaces or other whitespace characters (as description would use out-of-bound concatenation anyway).
+
+After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category. Returns `null` on failure and `issueID` (`ushort`) on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
 
 Usage example:
 
@@ -132,6 +141,8 @@ internal enum ESeverity : byte {
 }
 ```
 
+---
+
 ### ArchiPatreonCampaignPledge
 
 It accepts a campaign id and returns the amount of dollars currently pledged to it by its patrons, as well as the campaign's type (monthly or per-creation).
@@ -151,6 +162,7 @@ Usage example:
 Result:
 > $57 per month
 
+---
 
 ### ArchiSteamGroupRandomUserNickname
 
@@ -167,6 +179,7 @@ Usage example:
 Result:
 > Archi
 
+---
 
 ### ArchiSteamRandomEmoticon
 
@@ -192,6 +205,7 @@ Usage example 2:
 Result:
 > :dice2:
 
+---
 
 ### ArchiSynBotLateTasksClear
 
@@ -206,6 +220,7 @@ Usage example:
 Result:
 > I'll clear the late tasks for you!
 
+---
 
 ### ArchiSynBotUserGet
 
@@ -225,6 +240,7 @@ Usage example:
 Result:
 > Łukasz
 
+---
 
 ### ArchiTime
 
@@ -252,6 +268,8 @@ Usage example 2:
 Result:
 > 14:20:53
 
+---
+
 ### ArchiTranslate
 
 It accepts any input and translates it to English after trying to detect the input's language
@@ -267,6 +285,7 @@ Usage example:
 Result:
 > Cucumber
 
+---
 
 ### ArchiTranslateFrom
 
@@ -284,6 +303,7 @@ Usage example:
 Result:
 > Cucumber
 
+---
 
 ### ArchiTranslateFromTo
 
@@ -301,6 +321,7 @@ Usage example:
 Result:
 > Concombre
 
+---
 
 ### ArchiTranslateTo
 
@@ -318,6 +339,7 @@ Usage example:
 Result:
 > Concombre
 
+---
 
 ### ArchiWeather
 
