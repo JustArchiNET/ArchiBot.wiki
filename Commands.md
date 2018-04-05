@@ -1,6 +1,6 @@
-# Madu's cleaning train coming through
+# Not everything is up-to-date here
 
-# Chat Commands
+## Chat Commands
 
 | Command | Description | Restrictions |
 | ------- | ----------- | --- |
