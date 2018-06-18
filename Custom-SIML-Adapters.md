@@ -4,15 +4,15 @@ This is a list of the custom SIML adapters available for use. A default delimite
 
 ---
 
-### ArchiChannelRandomUserNickname
+### ArchiChatRandomUserNickname
 
-It accepts a channel id and returns a random user from the chat. It's expected to be used with SourceID or with an hardcoded channel ID
+It accepts a `ChatID` and returns a random user from the chat. It's expected to be used with `ChatID` user-provided variable or with a hardcoded one (like `steam-412` for Touhou Giveaways).
 
 Usage example:
 
 ```xml
 <Response>
-	<ArchiChannelRandomUserNickname>steam-110338190878500888</ArchiChannelRandomUserNickname>
+	<ArchiChatRandomUserNickname>steam-412</ArchiChatRandomUserNickname>
 </Response>
 ```
 
@@ -21,15 +21,15 @@ Result:
 
 ---
 
-### ArchiChannelUserID
+### ArchiChatUserID
 
-It accepts a channel id and a query based on user's nickname. Returns ID of the user on the chat that was considered best match according to **[Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)**, or `null` if no match was found.
+It accepts a `ChatID` and a query based on user's nickname. Returns `ID` of the user on the chat that was considered best match according to **[Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)**, or `null` if no match was found.
 
 Usage example:
 
 ```xml
 <Response>
-	<ArchiChannelUserID>steam-110338190878500888 Arch</ArchiChannelUserID>
+	<ArchiChatUserID>steam-412 Arch</ArchiChatUserID>
 </Response>
 ```
 
@@ -40,7 +40,7 @@ Result:
 
 ### ArchiDate
 
-It accepts a location as input, for example a city or a country; it returns the current local date in that location.
+It accepts a `Location` as input, for example a city or a country. It returns the current local date in that location.
 
 Usage example 1:
 
@@ -68,7 +68,7 @@ Result:
 
 ### ArchiDateTime
 
-It accepts a location as input, for example a city or a country; it returns the interpreted input and the current local date and time in that location.
+It accepts a `Location` as input, for example a city or a country. It returns the interpreted input and the current local date and time in that location.
 
 Usage example 1:
 
@@ -96,9 +96,9 @@ Result:
 
 ### ArchiMantisSubmitIssue
 
-It accepts `EPriority`, `ESeverity`, summary and description, all separated from each other with fixed tab (`\t`) character. This allows summary to include spaces or other whitespace characters (as description would use out-of-bound concatenation anyway).
+It accepts `EPriority`, `ESeverity`, summary (string) and description (string), all separated from each other with fixed tab (`\t`) character. This allows summary to include spaces or other whitespace characters (as description would use out-of-bound concatenation anyway).
 
-After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category. Returns `null` on failure and `issueID` (`ushort`) on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
+After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category. Returns `null` on failure and `IssueID` (`ushort`) on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
 
 Usage example:
 
@@ -113,7 +113,7 @@ Result:
 
 `EPriority` is defined as:
 
-```csharp
+```C#
 internal enum EPriority : byte {
 	Default,
 	None = 10,
@@ -127,7 +127,7 @@ internal enum EPriority : byte {
 
 `ESeverity` is defined as:
 
-```csharp
+```C#
 internal enum ESeverity : byte {
 	Default,
 	Feature = 10,
@@ -145,11 +145,11 @@ internal enum ESeverity : byte {
 
 ### ArchiPatreonCampaignPledge
 
-It accepts a campaign id and returns the amount of dollars currently pledged to it by its patrons, as well as the campaign's type (monthly or per-creation).
+It accepts a campaign ID and returns the amount of dollars currently pledged to it by its patrons, as well as the campaign's type (monthly or per-creation).
 
-To find the campaign id you can check the project main page's source and look for it, for example by searching for `"pledge_url"`
+To find the campaign ID you can check the project main page's source and look for it, for example by searching for `"pledge_url"`
 
-![campaign id location](http://i.imgur.com/6pHXJMK.png)
+![campaign ID location](http://i.imgur.com/6pHXJMK.png)
 
 Usage example:
 
@@ -166,7 +166,7 @@ Result:
 
 ### ArchiSteamGroupRandomUserNickname
 
-It accepts a Steam group id and returns a random user from the group. Group refresh is done automatically if needed.
+It accepts a Steam group ID and returns a random user from the group. Group refresh is done automatically if needed.
 
 Usage example:
 
@@ -183,7 +183,7 @@ Result:
 
 ### ArchiSteamRandomEmoticon
 
-It returns a random emoticon from a list. Used with no argument the list used is the entire list of ArchiBoT's available emoticons, otherwise it will pick a random emoticon from the list provided (ArchiBoT will ignore emotes that it doesn't own)
+It returns a random emoticon from a list. Used with no argument the list used is the entire list of ArchiBoT's available emoticons, otherwise it will pick a random emoticon from the list provided (ArchiBoT will ignore emotes that it doesn't own).
 
 Usage example 1:
 
@@ -209,7 +209,7 @@ Result:
 
 ### ArchiSynBotLateTasksClear
 
-It removes any pending `<Late>` task that was created by the current user. It requires no argument and returns no output.
+It removes any pending `<Late>` task that were created by the current user. It requires no argument and returns no output.
 
 Usage example:
 
@@ -224,8 +224,7 @@ Result:
 
 ### ArchiSynBotUserGet
 
-Given a User ID and User variable name, it returns the value of said variable or null in case of failure.
-Remember that Users are initialized when they first interact with the bot, so using an uninitialized User ID will always result in the Adapter returning null.
+It accepts user's `ID` and variable name and returns the value of said variable for that user, or `null` in case of failure. Remember that Users are initialized when they first interact with the bot, so using an uninitialized user's `ID` will always result in the adapter returning `null`.
 
 The delimiter between the 2 arguments can be any whitespace, although a non-breaking space `&nbsp;` is advised if working with tags in xml.
 
@@ -244,7 +243,7 @@ Result:
 
 ### ArchiTime
 
-It accepts a location as input, for example a city or a country; it returns the current local time in that location.
+It accepts a `Location` as input, for example a city or a country. It returns the current local time in that location.
 
 Usage example 1:
 
@@ -272,7 +271,7 @@ Result:
 
 ### ArchiTranslate
 
-It accepts any input and translates it to English after trying to detect the input's language
+It accepts any input and translates it into English after trying to detect the input's language, or `null` in case of failure.
 
 Usage example:
 
@@ -290,7 +289,7 @@ Result:
 ### ArchiTranslateFrom
 
 It accepts a source 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) followed by whitespace and any message.
-It returns a translation of the message from the source language specified to English, or null in case of failure
+It returns a translation of the message from the source language specified to English, or `null` in case of failure.
 
 Usage example:
 
@@ -308,7 +307,7 @@ Result:
 ### ArchiTranslateFromTo
 
 It accepts a source and a target 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) separated and followed by whitespace and any message.
-It returns a translation of the message from the source language to the target language specified, or null in case of failure
+It returns a translation of the message from the source language to the target language specified, or `null` in case of failure.
 
 Usage example:
 
@@ -326,7 +325,7 @@ Result:
 ### ArchiTranslateTo
 
 It accepts a target 2-letter [ISO 639-1 formatted language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) followed by whitespace and any message.
-After trying to detect the input's language it returns a translation of it in the target language specified, or null in case of failure
+After trying to detect the input's language it returns a translation of it in the target language specified, or `null` in case of failure.
 
 Usage example:
 
@@ -343,7 +342,7 @@ Result:
 
 ### ArchiWeather
 
-It accepts a city as the input and returns information about the weather
+It accepts a `Location` as the input and returns information about the weather. For the best results, a city should be used.
 
 Usage example:
 
