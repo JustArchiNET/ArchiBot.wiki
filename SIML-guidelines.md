@@ -112,7 +112,7 @@ To help prevent this you can set a destination ID before the `<Late>` message in
     <Response>
       <Bind Key="{Message}"><Match /></Bind>
       <Text>I'll send that message to the Touhou Giveaways chat in 2 seconds!</Text>
-      <Late Second="2">steam-110338190878500888 <Text>{Message}</Text></Late>
+      <Late Second="2">steam-412-1124 <Text>{Message}</Text></Late>
     </Response>
   </Model>
 </Concept>
