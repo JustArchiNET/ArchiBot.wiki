@@ -125,7 +125,7 @@ Another, perhaps more complete and practical example would be:
   <Model>
     <Pattern>SEND ME PROPER LATE TASK</Pattern>
     <Response>
-      <Bind Key="{LateSource}"><User Get="SourceID" /></Bind>
+      <Bind Key="{LateSource}"><User Get="ChannelID" /></Bind>
       <Text>I'll send you in 5 seconds a proper late task regardless of your last chat interaction!</Text>
       <Late Second="5"><Text>{LateSource}</Text> I'm proper late task, hooray!</Late>
     </Response>
@@ -133,4 +133,4 @@ Another, perhaps more complete and practical example would be:
 </Concept>
 ```
 
-This will properly set `{LateSource}` to user's `SourceID`, then include that original `{LateSource}` in the response itself.
+This will properly set `{LateSource}` to user's `ChannelID`, then include that original `{LateSource}` in the response itself.
