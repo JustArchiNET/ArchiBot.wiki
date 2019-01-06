@@ -342,26 +342,54 @@ Result:
 
 ### ArchiWeather
 
-It accepts optional `CountryCode` and the `City` as the input and returns information about the weather. In order to avoid ambiguous results, **[ISO 3166](https://en.wikipedia.org/wiki/ISO_3166)** country code should be included (optional, 2 letters).
+It accepts either, optional `CountryCode` and the `City`, or latitude and longitude as the input and returns information about the weather. In order to avoid ambiguous results, **[ISO 3166](https://en.wikipedia.org/wiki/ISO_3166)** country code should be included when asking by a city (optional, 2 letters).
 
 Usage examples:
 
 ```xml
 <Response>
-	<!-- This is ambiguous, there is Warsaw in the US too, who knows what we get -->
+	<!-- This is ambiguous, there is a Warsaw city at least in the PL and US -->
 	<ArchiWeather>Warsaw</ArchiWeather>
 </Response>
 ```
 
 Result:
-> Warsaw, Indiana, United States | 17°C/62°F | Mostly Cloudy
+
+> Warsaw, PL | -7°C/19°F
+> Conditions: Clear (clear sky)
+> Clouds: 0%, Wind: ↓ 9 kph/6 mph
+> Pressure: 1027 hPa, Relative humidity: 85%
+> Sunrise: 15 hours ago, Sunset: 7 hours ago
+> (Calculated 30 minutes ago)
 
 ```xml
 <Response>
-	<!-- This is better, now we're asking about Warsaw in Poland -->
-	<ArchiWeather>PL Warsaw</ArchiWeather>
+	<!-- What if we wanted Warsaw in the US? -->
+	<ArchiWeather>US Warsaw</ArchiWeather>
 </Response>
 ```
 
 Result:
-> Warsaw, Masovian, Poland | 17°C/62°F | Mostly Cloudy
+
+> Warsaw, US | 5°C/41°F
+> Conditions: Clear (clear sky)
+> Clouds: 1%, Wind: ← 9 kph/6 mph
+> Pressure: 1024 hPa, Relative humidity: 79%
+> Sunrise: 8 hours ago, Sunset: in 30 minutes
+> (Calculated 25 minutes ago)
+
+```xml
+<Response>
+	<!-- Or we can use lat/lon and be sure about the response -->
+	<ArchiWeather>54.69 18.67</ArchiWeather>
+</Response>
+```
+
+Result:
+
+> Jastarnia, PL | 1°C/34°F
+> Conditions: Clouds (overcast clouds)
+> Clouds: 88%, Wind: ↑ 12 kph/7 mph
+> Pressure: 1040.65 hPa, Relative humidity: 100%
+> Sunrise: 14 hours ago, Sunset: 6 hours ago
+> (Calculated 181 milliseconds ago)
