@@ -392,10 +392,10 @@ Sunrise: 8 hours ago, Sunset: in 30 minutes
 Result:
 
 ```
-Jastarnia, PL | 1°C/34°F
+Jastarnia, PL | -2°C/28°F
 Conditions: Clouds (overcast clouds)
-Clouds: 88%, Wind: ↑ 12 kph/7 mph
-Pressure: 1040.65 hPa, Relative humidity: 100%
-Sunrise: 14 hours ago, Sunset: 6 hours ago
-(Calculated 181 milliseconds ago)
+Clouds: 90%, Wind: → 11 kph/7 mph
+Pressure: 1027 hPa, Relative humidity: 79%
+Sunrise: 14 hours ago, Sunset: 7 hours ago
+(Calculated 32 minutes ago)
 ```
