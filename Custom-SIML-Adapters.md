@@ -347,7 +347,7 @@ Usage examples:
 
 ```xml
 <Response>
-	<!-- This is ambiguous, there is Warsaw in the US too, we can't be sure what we get -->
+	<!-- This is ambiguous, there is Warsaw in the US too, who knows what we get -->
 	<ArchiWeather>Warsaw</ArchiWeather>
 </Response>
 ```
