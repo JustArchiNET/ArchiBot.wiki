@@ -342,7 +342,8 @@ Result:
 
 ### ArchiWeather
 
-It accepts a `City` as the input and returns information about the weather. In order to avoid ambiguous results, **[ISO 3166](https://en.wikipedia.org/wiki/ISO_3166)** country code should be prepended to the city (optional, 2 letters).
+It accepts optional `CountryCode` and the `City` as the input and returns information about the weather. In order to avoid ambiguous results, **[ISO 3166](https://en.wikipedia.org/wiki/ISO_3166)** country code should be included (optional, 2 letters).
+
 Usage examples:
 
 ```xml
