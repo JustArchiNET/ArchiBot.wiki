@@ -355,12 +355,14 @@ Usage examples:
 
 Result:
 
-> Warsaw, PL | -7°C/19°F
-> Conditions: Clear (clear sky)
-> Clouds: 0%, Wind: ↓ 9 kph/6 mph
-> Pressure: 1027 hPa, Relative humidity: 85%
-> Sunrise: 15 hours ago, Sunset: 7 hours ago
-> (Calculated 30 minutes ago)
+```
+Warsaw, PL | -7°C/19°F
+Conditions: Clear (clear sky)
+Clouds: 0%, Wind: ↓ 9 kph/6 mph
+Pressure: 1027 hPa, Relative humidity: 85%
+Sunrise: 15 hours ago, Sunset: 7 hours ago
+(Calculated 30 minutes ago)
+```
 
 ```xml
 <Response>
@@ -371,12 +373,14 @@ Result:
 
 Result:
 
-> Warsaw, US | 5°C/41°F
-> Conditions: Clear (clear sky)
-> Clouds: 1%, Wind: ← 9 kph/6 mph
-> Pressure: 1024 hPa, Relative humidity: 79%
-> Sunrise: 8 hours ago, Sunset: in 30 minutes
-> (Calculated 25 minutes ago)
+```
+Warsaw, US | 5°C/41°F
+Conditions: Clear (clear sky)
+Clouds: 1%, Wind: ← 9 kph/6 mph
+Pressure: 1024 hPa, Relative humidity: 79%
+Sunrise: 8 hours ago, Sunset: in 30 minutes
+(Calculated 25 minutes ago)
+```
 
 ```xml
 <Response>
@@ -387,9 +391,11 @@ Result:
 
 Result:
 
-> Jastarnia, PL | 1°C/34°F
-> Conditions: Clouds (overcast clouds)
-> Clouds: 88%, Wind: ↑ 12 kph/7 mph
-> Pressure: 1040.65 hPa, Relative humidity: 100%
-> Sunrise: 14 hours ago, Sunset: 6 hours ago
-> (Calculated 181 milliseconds ago)
+```
+Jastarnia, PL | 1°C/34°F
+Conditions: Clouds (overcast clouds)
+Clouds: 88%, Wind: ↑ 12 kph/7 mph
+Pressure: 1040.65 hPa, Relative humidity: 100%
+Sunrise: 14 hours ago, Sunset: 6 hours ago
+(Calculated 181 milliseconds ago)
+```
