@@ -342,13 +342,23 @@ Result:
 
 ### ArchiWeather
 
-It accepts a `Location` as the input and returns information about the weather. For the best results, a city should be used.
-
-Usage example:
+It accepts a `City` as the input and returns information about the weather. In order to avoid ambiguous results, **[ISO 3166](https://en.wikipedia.org/wiki/ISO_3166)** country code should be prepended to the city (optional, 2 letters).
+Usage examples:
 
 ```xml
 <Response>
+	<!-- This is ambiguous, there is Warsaw in the US too, we can't be sure what we get -->
 	<ArchiWeather>Warsaw</ArchiWeather>
+</Response>
+```
+
+Result:
+> Warsaw, Indiana, United States | 17°C/62°F | Mostly Cloudy
+
+```xml
+<Response>
+	<!-- This is better, now we're asking about Warsaw in Poland -->
+	<ArchiWeather>PL Warsaw</ArchiWeather>
 </Response>
 ```
 
