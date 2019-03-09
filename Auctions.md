@@ -8,6 +8,10 @@ auction <Type> <StartingBid> <MinimumIncrement> <MaximumIncrement> <AuctionedIte
 
 The `Type` of the auction must be specified as one of the available types from below. `StartingBid` is specified as 32-bit unsigned integer. `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. `AuctionedItem` is any user-specified string, including whitespace characters.
 
+The auction can be canelled at any moment through `cancel` command sent by the owner of the auction.
+
+---
+
 ## Normal (1)
 
 Normal auction is the situation where **the user** hosting the auction **wants to sell** his `AuctionedItem` to one of the other users. The auction starts with a minimum of `StartingBid` and maximum of `MaximumIncrement` added to it. After the first bid is done, every following bid must be between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive) added to the current value. 
