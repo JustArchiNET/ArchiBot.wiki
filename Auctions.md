@@ -6,7 +6,7 @@ Auctions module is a chat activity that can be started by any user using `auctio
 auction <Type> <StartingBid> <MinimumIncrement> <MaximumIncrement> <AuctionedItem>
 ```
 
-Below you can find currently supported auction types.
+The `Type` of the auction must be specified as one of the available types from below. `StartingBid` is specified as 32-bit unsigned integer. `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. `AuctionedItem` is any user-specified string, including whitespace characters.
 
 ## Normal (1)
 
