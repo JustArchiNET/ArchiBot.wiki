@@ -10,7 +10,7 @@ Below you can find currently supported auction types.
 
 ## Normal
 
-Normal auction is the situation where the user hosting the auction wants to **sell** his `AuctionedItem`. The auction starts with a minimum of `StartingBid` and maximum of `StartingBid + MaximumIncrement`. After the first bid is done, every following bid must be between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive) added to the current value. 
+Normal auction is the situation where **the user** hosting the auction **wants to sell** his `AuctionedItem`. The auction starts with a minimum of `StartingBid` and maximum of `StartingBid + MaximumIncrement`. After the first bid is done, every following bid must be between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive) added to the current value. 
 
 Users bid by posting a single message containing the bid amount, as an integer. A message that can't be parsed into an integer isn't considered as a bid, and will not be taken into account.
 
@@ -20,7 +20,7 @@ The auctioneer will move to the next stage every `15` seconds while no bid is do
 
 ## Reverse
 
-Reverse auction is the situation where the user hosting the auction wants to **buy** `AuctionedItem` from users taking part in the auction. The auction starts with a minimum of `StartingBid` and goes up by a random value between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive).
+Reverse auction is the situation where **the user** hosting the auction **wants to buy** `AuctionedItem` from users taking part in the auction. The auction starts with a minimum of `StartingBid` and goes up by a random value between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive).
 
 Users sell their `AuctionedItem` by posting a single "sold" message, case insensitive. Posting a "sold" message is equal to finishing an auction by selling the item for current bid in the auction. A message that can't be interpreted as "sold" will not be taken into account.
 
