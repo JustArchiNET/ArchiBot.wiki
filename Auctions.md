@@ -28,4 +28,4 @@ Reverse auction is the situation where **the user** hosting the auction **wants 
 
 Users sell their `AuctionedItem` by posting a single "sold" message, case insensitive. Posting a "sold" message is equal to finishing an auction by selling the item for current bid in the auction. A message that can't be interpreted as "sold" will not be taken into account.
 
-The auctioneer will increase the bid every `5` seconds until one of the users decide to sell the item, or the auction is cancelled (by reaching actions limit).
+The auctioneer will increase the bid every `5` seconds until one of the users decide to sell the item, or the auction is cancelled (either by the owner, or because of actions limit).
