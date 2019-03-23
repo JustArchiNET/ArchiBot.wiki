@@ -10,7 +10,7 @@ Example: `auction normal 1000 500 10000 The Witcher® 3: Wild Hunt`
 
 The `Type` of the auction must be specified as one of the available types from below (either as a string, or a number). `StartingBid` is specified as 32-bit unsigned integer. `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. `AuctionedItem` is any user-specified string, can include whitespace characters.
 
-The auction can be canelled at any moment through `cancel` command sent by the owner of the auction, or appropriate moderators for the channel. In addition to that, the auction will be automatically cancelled if the total number of actions exceeds `255`. Action is interpreted as any kind of game progress, either executed by the user, or by the auctioneer.
+The auction can be canelled at any moment through `cancel` command sent by the creator of the auction, or appropriate moderators for the channel. In addition to that, the auction will be automatically cancelled if the total number of actions exceeds `255`. Action is interpreted as any kind of game progress, either executed by the user, or by the auctioneer.
 
 ---
 
