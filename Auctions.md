@@ -20,7 +20,7 @@ Normal auction is the situation where the user hosting the auction **wants to se
 
 Users bid by posting a single message containing the bid amount, as an integer. A message that can't be parsed into an integer isn't considered as a bid, and will not be taken into account.
 
-The auctioneer will move to the next stage every `15` seconds while no valid bid is done, `GoingOnce`, `GoingTwice` and `Gone`, in order. Creating a valid bid resets the stage back to `Bidding`. Once `Gone` stage is reached, the auction is closed and the `AuctionedItem` is sold (if there was at least one bid), or the auction is cancelled (otherwise).
+The auctioneer will move to the next stage every `15` seconds while no valid bid is done, `GoingOnce`, `GoingTwice` and `Gone`, in order. Creating a valid bid resets the stage back to `Bidding`. Once `Gone` stage is reached, the auction is closed and the `AuctionedItem` is sold (if there was at least one valid bid), or the auction is cancelled (otherwise).
 
 ---
 
