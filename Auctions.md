@@ -14,7 +14,7 @@ The auction can be canelled at any moment through `cancel` command sent by the c
 
 ---
 
-## Normal (1)
+## Normal (0)
 
 Normal auction is the situation where the user hosting the auction **wants to sell** his `AuctionedItem` to one of the other users. The auction starts with a minimum of `StartingBid` and maximum of `MaximumIncrement` added to it. After the first bid is done, every following bid must be between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive) added to the current value. 
 
@@ -24,7 +24,7 @@ The auctioneer will move to the next stage every `15` seconds while no valid bid
 
 ---
 
-## Reverse (2)
+## Reverse (1)
 
 Reverse auction is the situation where the user hosting the auction **wants to buy** `AuctionedItem` from one of the other users. The auction starts with a minimum of `StartingBid` and goes up by a random value between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive). It's possible to set both to the same value in order to avoid random increment.
 
