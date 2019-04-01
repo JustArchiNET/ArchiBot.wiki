@@ -77,7 +77,7 @@ To help prevent this you can set a destination ID before the `<Late>` message in
 ```xml
 <Concept Name="_2hulate">
   <Model>
-    <Pattern>SEND ME PROPER LATE TASK</Pattern>
+    <Pattern>SEND ME A PROPER LATE TASK</Pattern>
     <Response>
       <Bind Key="{LateSource}"><User Get="ChannelID" /></Bind>
       <Text>I'll send you in 5 seconds a proper late task regardless of your last chat interaction!</Text>
