@@ -98,7 +98,7 @@ Result:
 
 It accepts `EPriority`, `ESeverity`, summary (string) and description (string), all separated from each other with fixed tab (`\t`) character. This allows summary to include spaces or other whitespace characters (as description would use out-of-bound concatenation anyway).
 
-After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBoT project, AI category. Returns `null` on failure and `IssueID` (`ushort`) on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
+After passing correct arguments, creates new issue on our **[tracker](https://mantis.justarchi.net)** in ArchiBot project, AI category. Returns `null` on failure and `IssueID` (`ushort`) on success, which could be used for redirection (e.g. `https://mantis.justarchi.net/view.php?id=29`)
 
 Usage example:
 
@@ -183,7 +183,7 @@ Result:
 
 ### ArchiSteamRandomEmoticon
 
-It returns a random emoticon from a list. Used with no argument the list used is the entire list of ArchiBoT's available emoticons, otherwise it will pick a random emoticon from the list provided (ArchiBoT will ignore emotes that it doesn't own).
+It returns a random emoticon from a list. Used with no argument the list used is the entire list of ArchiBot's available emoticons, otherwise it will pick a random emoticon from the list provided (ArchiBot will ignore emotes that it doesn't own).
 
 Usage example 1:
 
