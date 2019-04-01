@@ -1,6 +1,6 @@
 # Custom SIML Adapters
 
-This is a list of the custom SIML adapters available for use. A default delimiter for arguments in all available adapters is any **[whitespace character](https://en.wikipedia.org/wiki/Whitespace_character)**, such as a space, tab, or newline. In some specific adapters the default delimiter was limited to smaller subset of characters in order to allow wider choice of characters supplied as arguments. Extra out-of-bound arguments will be concatenated with last eligible argument, allowing you to use full range of whitespace characters in it.
+This page describes custom SIML adapters available for use in ArchiBot AI. A default delimiter for arguments in all available adapters is any **[whitespace character](https://en.wikipedia.org/wiki/Whitespace_character)**, such as a space, tab, or newline. In some specific adapters the default delimiter was limited to smaller subset of characters in order to allow wider choice of characters supplied as arguments. Extra out-of-bound arguments will be concatenated with last eligible argument, allowing you to use full range of whitespace characters in it.
 
 ---
 
