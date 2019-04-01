@@ -77,21 +77,6 @@ To help prevent this you can set a destination ID before the `<Late>` message in
 ```xml
 <Concept Name="_2hulate">
   <Model>
-    <Pattern>^2HUTARGET _</Pattern>
-    <Response>
-      <Bind Key="{Message}"><Match /></Bind>
-      <Text>I'll send that message to the Touhou Giveaways chat in 2 seconds!</Text>
-      <Late Second="2">steam-412-1124 <Text>{Message}</Text></Late>
-    </Response>
-  </Model>
-</Concept>
-```
-
-Another, perhaps more complete and practical example would be:
-
-```xml
-<Concept Name="_2hulate">
-  <Model>
     <Pattern>SEND ME PROPER LATE TASK</Pattern>
     <Response>
       <Bind Key="{LateSource}"><User Get="ChannelID" /></Bind>
