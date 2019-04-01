@@ -22,6 +22,6 @@ Tired of adding items in the trade window yourself? **[There is a nice STM users
 
 **[Trade link](https://steamcommunity.com/tradeoffer/new/?partner=108760314&token=Bf8tQUDx)**
 
-**[Free coupons](https://steamcommunity.com/id/ArchiBoT/inventory/#753_3)**
+**[Free coupons](https://steamcommunity.com/id/ArchiBot/inventory/#753_3)**
 
-**[SteamTradeMatcher](https://www.steamtradematcher.com/quickmatch/ArchiBoT)**
+**[SteamTradeMatcher](https://www.steamtradematcher.com/quickmatch/ArchiBot)**
