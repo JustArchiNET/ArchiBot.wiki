@@ -14,7 +14,7 @@ Detailed up-to-date documentation is available in Trading module section on **[b
 
 > I'm very happy to help you complete your steam badges! You can find me as official trade bot on SteamTradeMatcher. I'll accept any fair trade offer from you, regardless of my own badge completion progress, which makes it possible for you to ask for any steam card I currently own.
 
-Tired of adding items in the trade window yourself? **[There is a nice STM userscript](http://www.steamtradematcher.com/userscript)** that helps out with that, but pay attention as sometimes it can bug and not list all items, verify at least that counts match.
+Tired of adding items in the trade window yourself? **[There is a nice STM userscript](https://www.steamtradematcher.com/userscript)** that helps out with that, but pay attention as sometimes it can bug and not list all items, verify at least that counts match.
 
 ## Links
 
