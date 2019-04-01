@@ -1,6 +1,8 @@
-# Not everything is up-to-date here
+# Commands
 
-## Chat Commands
+The commands below need to be updated for latest features and changes, TODO.
+
+## Universal
 
 | Command | Description | Restrictions |
 | ------- | ----------- | --- |
@@ -57,7 +59,7 @@
 | `!version` | Shows current ArchiBoT version | |
 | `!weather <location>` | Shows weather on given location. If the location is set on the steam profile, ArchiBoT can read that and doesn't require an argument, except some cases (bloody umlauts). | |
 
-# Touhou Giveaway Commands
+## Touhou Giveaways
 
 | Command | Description | Restrictions |
 | ------- | ----------- | --- |
