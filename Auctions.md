@@ -1,6 +1,6 @@
 # Auctions
 
-Auctions module is a chat activity that can be started by any user using `auction` command. The actual syntax is:
+Auctions module is a chat game that can be started by any user using `auction` command. The actual syntax is:
 
 ```
 auction <Type> <StartingBid> <MinimumIncrement> <MaximumIncrement> <AuctionedItem>
