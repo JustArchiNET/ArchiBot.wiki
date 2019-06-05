@@ -1,0 +1,29 @@
+# Discord
+
+This page lists ArchiBot features that are exclusive to **[Discord](https://discordapp.com)** platform. Features that are generic and available on all platforms will not be listed here.
+
+---
+
+## Permissions
+
+ArchiBot considers given user as a `Moderator` when he has at least one assigned role with "Manage messages" (`8192`, `0x2000`) permission. ArchiBot considers given user as an `Administrator` when he has at least one assigned role with "Administrator" (`8`, `0x8`) permission, or he's the owner of the server.
+
+---
+
+## Commands
+
+---
+
+### `boobs`
+
+### `butts`
+
+### `nsfw` `<query>`
+
+Those commands will work exactly the same as their generic variants, except ArchiBot will take into account `NSFW` setting of the channel and will ignore those commands sent to channels that are not declared as such. Private chat is considered NSFW by default.
+
+---
+
+### `role` `<targetRole>`
+
+This command is used for adding/removing user that executed the command to/from `<targetRole>` group. Users without a special permission can ask only for those roles that end with a `+` character, which indicates that given role is considered public. Moderators (and above) can execute this command with any role on the server. For convenience, `+` sign in public roles can be omitted when declaring `<targetRole>`.
