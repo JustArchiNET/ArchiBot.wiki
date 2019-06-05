@@ -26,4 +26,4 @@ Those commands will work exactly the same as their generic variants, except Arch
 
 ### `role` `<targetRole>`
 
-This command is used for adding/removing user that executed the command to/from `<targetRole>` group. Users without a special permission can ask only for those roles that end with a `+` character, which indicates that given role is considered public. Moderators (and above) can execute this command with any role on the server. For convenience, `+` sign in public roles can be omitted when declaring `<targetRole>`.
+This command is used for adding/removing user that executed the command to/from `<targetRole>` group. Users without a special permission can ask only for those roles that end with a `+` character, which indicates that given role is considered public. Moderators (and above) can execute this command with any role on the server. For convenience, `+` sign of public roles can be omitted when declaring `<targetRole>`.
