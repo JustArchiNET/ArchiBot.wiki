@@ -12,8 +12,6 @@ ArchiBot considers given user as a `Moderator` when he has at least one assigned
 
 ## Commands
 
----
-
 ### `boobs`
 
 ### `butts`
