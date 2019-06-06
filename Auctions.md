@@ -3,10 +3,10 @@
 Auctions module is a chat game that can be started by any user using `auction` command. The actual syntax is:
 
 ```
-auction <Type> <StartingBid> <MinimumIncrement> <MaximumIncrement> <AuctionedItem>
+auction <Type> <Copies> <StartingBid> <MinimumIncrement> <MaximumIncrement> <AuctionedItem>
 ```
 
-Example: `auction normal 1000 500 10000 The Witcher® 3: Wild Hunt`
+Example: `auction normal 1 1000 500 10000 The Witcher® 3: Wild Hunt`
 
 The `Type` of the auction must be specified as one of the available types from below (either as a string, or a number). `StartingBid` is specified as 32-bit unsigned integer. `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. `AuctionedItem` is any user-specified string, can include special and whitespace characters, as well as platform-specific formatting.
 
