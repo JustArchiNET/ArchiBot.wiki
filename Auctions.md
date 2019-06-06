@@ -34,4 +34,4 @@ Users sell their `AuctionedItem` by posting a single "sold" message, case insens
 
 The auctioneer will increase the bid every `5` seconds until one of the users decide to sell the item, or the auction is cancelled (by the owner/moderator, or due to actions limit).
 
-The auction ends when all `Copies` will be sold. Afterwards, all users that managed to sell the item obtain the amount equal to the **highest** value that the item was sold for.
+The auction ends when all `Copies` are sold. Afterwards, all users that managed to sell the item obtain the amount equal to the **highest** value that the item was sold for.
