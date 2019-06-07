@@ -4,6 +4,7 @@ ArchiBot wiki is incomplete and misses a lot of important information, features,
 
 Currently, those pages are up-to-date:
 - Archi's Touhou Radio
+- Auctions
 - Custom SIML Adapters
 - Discord
 - SIML guidelines
