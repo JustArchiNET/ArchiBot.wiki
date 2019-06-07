@@ -6,7 +6,7 @@ Poker module is a chat game that can be started by any user using `poker` comman
 
 ## Rules
 
-The game is based on **The Witcher's Dice poker](https://witcher.fandom.com/wiki/The_Witcher_dice_poker)**, with required improvements to turn it into a chat game.
+The game is based on **[The Witcher's Dice poker](https://witcher.fandom.com/wiki/The_Witcher_dice_poker)**, with required improvements to turn it into a chat game.
 
 At the start, every player rolls 5 dice, using `r` command. Afterwards, the player can decide which dice he wants to roll/keep, using `r <dice>` and `k <dice>` commands, accordingly. Both actions are the opposite of each other, which means that `r 2 3` is the same as `k 1 4 5`. The player can also decide to keep/reroll all the dice, through `k` and `r` command (without arguments), accordingly.
 
@@ -28,7 +28,7 @@ In addition to that, each combination has additional **power**, which is based o
 
 ## Elimination
 
-After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated.
+After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. After the elimination takes place, the game continues from the beginning until there is only one player left.
 
 ---
 
