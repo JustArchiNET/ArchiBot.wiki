@@ -1,6 +1,6 @@
 # Poker
 
-Poker module is a chat game that can be started by any user using `poker` command. During the next `30` seconds, all interested people can join using `join` command. The game starts if at least one player (apart from the host) joins it during that period.
+Poker module is a chat game that can be started by any user using `poker` command. During the next `30` seconds, all interested people can join using `join` command. The game starts if at least one player (apart from the host) has joined it during that period.
 
 ---
 
