@@ -18,7 +18,7 @@ The objective of the game is to obtain the strongest possible combination of dic
 - `ThreeOfAKind`, three dice showing the same value.
 - `FiveHighStraight`, dice showing values from 1 through 5, inclusive.
 - `SixHighStraight`, dice showing values from 2 through 6, inclusive.
-- `FullHouse`, `Pair`of one value and `ThreeOfAKind` of another.
+- `FullHouse`, `Pair` of one value and `ThreeOfAKind` of another.
 - `FourOfAKind`, four dice showing the same value.
 - `FiveOfAKind`, all five dice showing the same value.
 
