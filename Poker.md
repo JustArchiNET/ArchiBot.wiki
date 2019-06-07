@@ -12,15 +12,15 @@ At the start, every player rolls 5 dice, using `r` command. Afterwards, the play
 
 The objective of the game is to obtain the strongest possible combination of dice. Starting from the weakest to the strongest, those are:
 
-- None, five mismatched dice forming no sequence longer than four.
-- Pair, two dice showing the same value.
-- TwoPairs, two pairs of dice, each showing the same value.
-- ThreeOfAKind, three dice showing the same value.
-- FiveHighStraight, dice showing values from 1 through 5, inclusive.
-- SixHighStraight, dice showing values from 2 through 6, inclusive.
-- FullHouse, `Pair`of one value and `ThreeOfAKind` of another.
-- FourOfAKind, four dice showing the same value.
-- FiveOfAKind, all five dice showing the same value.
+- `None`, five mismatched dice forming no sequence longer than four.
+- `Pair`, two dice showing the same value.
+- `TwoPairs`, two pairs of dice, each showing the same value.
+- `ThreeOfAKind`, three dice showing the same value.
+- `FiveHighStraight`, dice showing values from 1 through 5, inclusive.
+- `SixHighStraight`, dice showing values from 2 through 6, inclusive.
+- `FullHouse`, `Pair`of one value and `ThreeOfAKind` of another.
+- `FourOfAKind`, four dice showing the same value.
+- `FiveOfAKind`, all five dice showing the same value.
 
 In addition to that, each combination has additional **power**, which is based on the value of matching dice. For example, `FiveOfAKind` of 6s is stronger than `FiveOfAKind` of 1s.
 
