@@ -1,6 +1,6 @@
 # Poker
 
-Poker module is a chat game that can be started by any user using `poker` command. During the next `30` seconds, all interested people can join using `join` command. The game starts if at least one player (apart from host) has joined it.
+Poker module is a chat game that can be started by any user using `poker` command. During the next `30` seconds, all interested people can join using `join` command. The game starts if at least one player (apart from the host) joins it during that period.
 
 ---
 
@@ -23,6 +23,12 @@ The objective of the game is to obtain the strongest possible combination of dic
 - FiveOfAKind, all five dice showing the same value.
 
 In addition to that, each combination has additional **power**, which is based on the value of matching dice. For example, `FiveOfAKind` of 6s is stronger than `FiveOfAKind` of 1s.
+
+---
+
+## Timeout
+
+Each player is given standard `30` seconds for reaction. If player doesn't make one during that period, ArchiBot will decide in the name of the player, aiming for the best optimal decision given the circumstances.
 
 ---
 
