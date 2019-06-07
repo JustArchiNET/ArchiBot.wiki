@@ -26,15 +26,15 @@ In addition to that, each combination has additional **power**, which is based o
 
 ---
 
-## Timeout
-
-Each player is given standard `30` seconds for reaction. If player doesn't make one during that period, ArchiBot will decide in the name of the player, aiming for the best optimal decision given the circumstances.
-
----
-
 ## Elimination
 
 After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. After the elimination takes place, the game continues from the beginning until there is only one player left.
+
+---
+
+## Timeout
+
+Each player is given standard `30` seconds for reaction. If player doesn't make one during that period, ArchiBot will decide in the name of the player, aiming for the best optimal decision given the circumstances.
 
 ---
 
