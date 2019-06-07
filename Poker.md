@@ -22,7 +22,7 @@ The objective of the game is to obtain the strongest possible combination of dic
 - `FourOfAKind`, four dice showing the same value.
 - `FiveOfAKind`, all five dice showing the same value.
 
-In addition to that, each combination has additional **power**, which is based on the value of matching dice. The power of the combination is taken into account when comparing the same combinations (but potentially made out of different values). For example, `FiveOfAKind` of 6s is stronger than `FiveOfAKind` of 1s.
+In addition to that, each combination has additional **power**, which is based on the value of matching dice. The power of the combination is taken into account when comparing the same combinations across different dice values. For example, `FiveOfAKind` of 6s is stronger than `FiveOfAKind` of 1s.
 
 ---
 
