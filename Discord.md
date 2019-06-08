@@ -12,8 +12,12 @@ This page lists ArchiBot features that are exclusive to **[Discord](https://disc
 
 Currently ArchiBot makes use of following permissions:
 
+### Administration
+
 - Manage Roles (`268435456`, `0x10000000`), used for **[`role`](#role-targetrole)** command.
 - Manage Channels (`16`, `0x10`), used during chat games for modifying topic of the channel.
+
+### General
 
 - Read Messages (`1024`, `0x400`), general for listening to chat commands.
 
