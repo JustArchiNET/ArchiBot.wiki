@@ -26,6 +26,6 @@ Those commands work exactly the same as their generic variants, except ArchiBot 
 
 ### `role` `<targetRole>`
 
-This command is used for adding/removing user that executed the command to/from `<targetRole>` group. Users without a `Moderator` permission can ask only for those roles that end with a `+` character, which indicates that given role is considered public. Moderators (and above) can execute this command with any role on the server. In addition to that, ArchiBot will refuse to grant user a role that includes more permissions that he currently has, unless the user executing the command is `Administrator`.
+This command is used for adding/removing user that executed the command to/from `<targetRole>` group. Users without a `Moderator` permission can ask only for those roles that end with a `+` character, which indicates that given role is considered public. Moderators can execute this command with any role on the server. In addition to that, ArchiBot will refuse to grant user a role that includes more permissions that he currently has, unless the user executing the command is `Administrator`.
 
 For convenience, `+` sign of public roles can be omitted when declaring `<targetRole>`.
