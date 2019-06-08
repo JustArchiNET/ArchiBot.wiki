@@ -14,16 +14,20 @@ Currently ArchiBot makes use of following permissions:
 
 ### Administration
 
-- Manage Roles (`268435456`, `0x10000000`), used for **[`role`](#role-targetrole)** command.
-- Manage Channels (`16`, `0x10`), used during chat games for modifying topic of the channel.
+- Manage Roles (`268435456`, `0x10000000`), optional, used for **[`role`](#role-targetrole)** command.
+- Manage Channels (`16`, `0x10`), optional, used during chat games for modifying topic of the channel.
 
 ### General
 
-- Read Messages (`1024`, `0x400`), general for listening to chat commands.
+- Read Messages (`1024`, `0x400`), general, for listening to chat commands.
+- Send Messages (`2048`, `0x800`), general, for answering to chat commands.
+- Embed Links (`16384`, `0x4000`), optional if you want to allow the bot to embed links (when appropriate).
 
 ### Special
 
 - Manage Messages (`8192`, `0x2000`), currently used on ASF server only, for moderation.
+
+---
 
 ## Access
 
