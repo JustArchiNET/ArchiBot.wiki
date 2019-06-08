@@ -18,7 +18,7 @@ ArchiBot considers given user as a `Moderator` when he has at least one assigned
 
 ### `nsfw` `<query>`
 
-Those commands will work exactly the same as their generic variants, except ArchiBot will take into account `NSFW` setting of the channel and will ignore those commands sent to channels that are not declared as such. Private chat is considered NSFW by default.
+Those commands work exactly the same as their generic variants, except ArchiBot will take into account `NSFW` setting of the channel and will ignore those commands sent to channels that are not declared as such. Private chat is considered NSFW by default.
 
 ---
 
