@@ -21,7 +21,7 @@ Currently ArchiBot makes use of following permissions:
 
 - Read Messages (`1024`, `0x400`), general, for listening to chat commands.
 - Send Messages (`2048`, `0x800`), general, for answering to chat commands.
-- Embed Links (`16384`, `0x4000`), optional if you want to allow the bot to embed links (when appropriate).
+- Embed Links (`16384`, `0x4000`), optional, if you want to allow the bot to embed links (when appropriate).
 
 ### Special
 
