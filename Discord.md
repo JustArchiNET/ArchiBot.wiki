@@ -12,7 +12,7 @@ This page lists ArchiBot features that are exclusive to **[Discord](https://disc
 
 Currently ArchiBot makes use of following permissions:
 
-- Manage Roles (`268435456`, `0x10000000`), used for `role` command.
+- Manage Roles (`268435456`, `0x10000000`), used for **[`role`](#role-targetrole)** command.
 
 ## Access
 
