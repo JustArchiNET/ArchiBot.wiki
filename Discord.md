@@ -4,7 +4,17 @@ This page lists ArchiBot features that are exclusive to **[Discord](https://disc
 
 ---
 
+## Invite
+
+---
+
 ## Permissions
+
+Currently ArchiBot makes use of following permissions:
+
+- Manage Roles (`268435456`, `0x10000000`), used for `role` command.
+
+## Access
 
 ArchiBot considers given user as a `Moderator` when he has at least one assigned role with "Manage messages" (`8192`, `0x2000`) permission. ArchiBot considers given user as an `Administrator` when he has at least one assigned role with "Administrator" (`8`, `0x8`) permission, or he's the owner of the server.
 
