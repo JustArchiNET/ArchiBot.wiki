@@ -6,6 +6,8 @@ This page lists ArchiBot features that are exclusive to **[Discord](https://disc
 
 ## Invite
 
+ArchiBot is a private Discord bot dedicated to selected online communities that we've decided to support. It's not possible to invite ArchiBot to your server through normal means and we do not intend to change it. If you're interested in utilizing ArchiBot on your server, it's offered as part of $5 tier on my **[Patreon](https://www.patreon.com/JustArchi)**, where you can reach me through a private message with appropriate request.
+
 ---
 
 ## Permissions
