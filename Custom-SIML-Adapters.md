@@ -164,6 +164,24 @@ Result:
 
 ---
 
+### ArchiRedditRandomPost
+
+It accepts a subreddit name and returns the random post out of it, in form of `title`, newline and `body`.
+
+Usage example:
+
+```xml
+<Response>
+	<ArchiRedditRandomPost>copypasta</ArchiRedditRandomPost>
+</Response>
+```
+
+Result:
+> Navy Seal
+> What the f*** did you just say(...)
+
+---
+
 ### ArchiSteamGroupRandomUserNickname
 
 It accepts a Steam group ID and returns a random user from the group. Group refresh is done automatically if needed.
