@@ -178,6 +178,7 @@ Usage example:
 
 Result:
 > Navy Seal
+> 
 > What the f*** did you just say(...)
 
 ---
