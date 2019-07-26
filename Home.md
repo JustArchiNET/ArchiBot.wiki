@@ -7,6 +7,7 @@ Currently, those pages are up-to-date:
 - Auctions
 - Custom SIML Adapters
 - Discord
+- Poker
 - SIML guidelines
 
 TODO for writing:
