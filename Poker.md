@@ -34,7 +34,7 @@ After the end of the round, which happens once all the players get a chance to r
 
 ## Timeout
 
-Each player is given standard `30` seconds for reaction. If player doesn't make one during that period, ArchiBot will decide in the name of the player, aiming for the best optimal decision given the circumstances.
+Each player is given standard `30` seconds for reaction. If player doesn't make one during that period, ArchiBot will decide in the name of the player, aiming for the best optimal decision given the circumstances (both internal, such as rolled dice, as well as external, such as rolls made by other players).
 
 ---
 
