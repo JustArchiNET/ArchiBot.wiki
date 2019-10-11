@@ -22,13 +22,13 @@ The objective of the game is to obtain the strongest possible combination of dic
 - `FourOfAKind`, four dice showing the same value.
 - `FiveOfAKind`, all five dice showing the same value.
 
-In addition to that, each combination has additional **power**, which is based on the value of matching dice. The power of the combination is taken into account when comparing the same combination across different dice values. For example, `FiveOfAKind` of 6s is the strongest `FiveOfAKind` combination, while `FiveOfAKind` of 1s is the weakest one (but still stronger than any other combination).
+In addition to that, each combination has additional **power**, which is based on the value of matching dice. The power of the combination is taken into account when comparing the same combination across different players, and is defined as a sum of matching dice that take part in the combination. For example, `FiveOfAKind` of 6s is the strongest `FiveOfAKind` combination (5 × 6 = 30), while `FiveOfAKind` of 1s is the weakest one (5 × 1 = 5), but still stronger than any other combination.
 
 ---
 
 ## Elimination
 
-After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. After the elimination takes place, the game continues from the beginning until there is only one player left.
+After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. The weakest player is defined as a player who ends up with the weakest combination, or, in case of a tie, the weakest combination and the weakest score across combinations of the same type. After the elimination takes place, the game continues from the beginning until there is only one player left.
 
 ---
 
@@ -40,4 +40,4 @@ Each player is given standard `30` seconds for reaction. If player doesn't make 
 
 ## TODO
 
-I need to decide upon logic for ties during elimination, right now ArchiBot just picks a random player to eliminate from the weakest ones.
+Right now in case of a tie on both combinations and the power, ArchiBot just picks a random player to eliminate from the weakest ones. I need to decide whether to stick with this or organize some kind of play-off between tied players.
