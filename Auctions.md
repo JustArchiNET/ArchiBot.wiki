@@ -3,12 +3,12 @@
 Auctions module offers a chat game that can be started by any user using `auction` command. The actual syntax is:
 
 ```
-auction <Type> <Copies> <StartingBid> <MinimumIncrement> <MaximumIncrement> <AuctionedItem>
+auction <Type> <Copies> <StartingBid> <MinimumIncrement> <MaximumIncrement> <Timeout> <AuctionedItem>
 ```
 
-Example: `auction normal 1 1000 500 10000 The Witcher® 3: Wild Hunt`
+Example: `auction normal 1 1000 500 10000 0 The Witcher® 3: Wild Hunt`
 
-The `Type` of the auction must be specified as one of the available types from below (either as a string, or a number). `Copies` are specified as 8-bit unsigned integer. `StartingBid` is specified as 32-bit unsigned integer. `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. `AuctionedItem` is any user-specified string, can include special and whitespace characters, as well as platform-specific formatting.
+The `Type` of the auction must be specified as one of the available types from below (either as a string, or a number). `Copies` are specified as 8-bit unsigned integer. `StartingBid` is specified as 32-bit unsigned integer. `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. `Timeout` is maximum amount of time defined in seconds during which the auction can be running, with `0` specifying no timeout. `AuctionedItem` is any user-specified string, can include special and whitespace characters, as well as platform-specific formatting.
 
 The auction can be cancelled at any moment through `cancel` command sent by the creator of the auction, or appropriate moderators of the channel. In addition to that, the auction will be automatically cancelled if the total number of actions reaches `255`. Action is interpreted as any kind of game progress, either executed by the user, or by the auctioneer.
 
