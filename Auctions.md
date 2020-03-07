@@ -8,7 +8,17 @@ auction <Type> <Copies> <StartingBid> <MinimumIncrement> <MaximumIncrement> <Tim
 
 Example: `auction normal 1 1000 500 10000 0 The Witcher® 3: Wild Hunt`
 
-The `Type` of the auction must be specified as one of the available types from below (either as a string, or a number). `Copies` are specified as 8-bit unsigned integer. `StartingBid` is specified as 32-bit unsigned integer. `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. `Timeout` is maximum amount of time defined in seconds during which the auction can be running, specified as 16-bit unsigned integer, with `0` specifying no timeout. `AuctionedItem` is any user-specified string, can include special and whitespace characters, as well as platform-specific formatting.
+The `Type` of the auction must be specified as one of the available types from below (either as a string, or a number). It affects how the auction will be organized.
+
+`Copies` are specified as 8-bit unsigned integer. It affects how many people will be able to win/sell their game.
+
+`StartingBid` is specified as 32-bit unsigned integer. This is the price the item will be announced with initially, and the minimum possible for winning/selling.
+
+`MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. They affect how high the bids can go during a single window.
+
+`Timeout` is maximum amount of time defined in seconds during which the auction can be running, specified as 16-bit unsigned integer, with `0` specifying no timeout. When timeout is specified, the game will take a maximum of `Timeout` seconds, and will end (successfully, as if no more bids were done) when the time runs out.
+
+`AuctionedItem` is any user-specified string, can include special and whitespace characters, as well as platform-specific formatting.
 
 The auction can be cancelled at any moment through `cancel` command sent by the creator of the auction, or appropriate moderators of the channel. In addition to that, the auction will be automatically cancelled if the total number of actions reaches `255`. Action is interpreted as any kind of game progress, either executed by the user, or by the auctioneer.
 
