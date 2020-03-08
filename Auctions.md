@@ -16,7 +16,7 @@ The `Type` of the auction must be specified as one of the available types from b
 
 `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsigned integers. They affect how high the bids can go during a single window.
 
-`Timeout` is maximum amount of time defined in seconds during which the auction can be running, specified as 16-bit unsigned integer, with `0` specifying no timeout. When timeout is specified, the game will take a maximum of `Timeout` seconds, and will end (successfully, as if no more bids were done) when the time runs out.
+`Timeout` is maximum amount of time defined in seconds during which the auction can be running, specified as 16-bit unsigned integer, with `0` specifying no timeout. When timeout is specified, the game will take a maximum of `Timeout` seconds, and will end (successfully, as if no more bids were done) when the time runs out. In addition to specifying timeout, it's possible to append `!` character at the end of it, which will disable normal game progress and use timeout exclusively.
 
 `AuctionedItem` is any user-specified string, can include special and whitespace characters, as well as platform-specific formatting.
 
@@ -30,7 +30,7 @@ Normal auction is the situation where the user hosting the auction **wants to se
 
 Users bid by posting a single message containing the bid amount, as an integer. A message that can't be parsed into an integer isn't considered as a bid, and will not be taken into account.
 
-The auctioneer will move to the next stage every `15` seconds while no valid bid is done, `GoingOnce`, `GoingTwice` and `Gone`, in order. Creating a valid bid resets the stage back to `Bidding`.
+Normal game progress includes the auctioneer moving to the next stage every `15` seconds while no valid bid is done, `GoingOnce`, `GoingTwice` and `Gone`, in order. Creating a valid bid resets the stage back to `Bidding`.
 
 Once auction is `Gone`, top bidders equal to `Copies` count will win the game for the real price of the **lowest** of their (latest) bids.
 
@@ -42,6 +42,6 @@ Reverse auction is the situation where the user hosting the auction **wants to b
 
 Users sell their `AuctionedItem` by posting a single "sold" message, case insensitive. Posting a "sold" message is equal to finishing an auction by selling the item for current bid in the auction. A message that can't be interpreted as "sold" will not be taken into account.
 
-The auctioneer will increase the bid every `5` seconds until one of the users decide to sell the item, or the auction is cancelled (by the owner/moderator, or due to actions limit).
+Normal game progress includes the auctioneer increasing the bid every `5` seconds until one of the users decide to sell the item, or the auction is cancelled (by the owner/moderator, or due to actions limit).
 
 The auction ends when the users sell specified number of `Copies`. Afterwards, all users that managed to sell the item obtain the amount equal to the **highest** value that the item was sold for.
