@@ -8,7 +8,7 @@ auction <Type> <Copies> <StartingBid> <MinimumIncrement> <MaximumIncrement> <Tim
 
 Example: `auction normal 1 1000 500 10000 0 The Witcher® 3: Wild Hunt`
 
-The `Type` of the auction must be specified as one of the available types from below (either as a string, or a number). It affects how the auction will be organized.
+The `Type` of the auction must be specified as one of the available types from below (either as case-insensitive string, or a number). It affects how the auction will be organized.
 
 `Copies` are specified as 8-bit unsigned integer. It affects how many people will be able to win/sell their game.
 
