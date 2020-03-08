@@ -14,7 +14,7 @@ The `Type` of the auction must be specified as one of the available types from b
 
 `StartingBid` is specified as 32-bit unsigned integer. This is the price the item will be announced with initially, and the minimum possible for winning/selling.
 
-`MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsinged integers. They affect how high the bids can go during a single window.
+`MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsigned integers. They affect how high the bids can go during a single window.
 
 `Timeout` is maximum amount of time defined in seconds during which the auction can be running, specified as 16-bit unsigned integer, with `0` specifying no timeout. When timeout is specified, the game will take a maximum of `Timeout` seconds, and will end (successfully, as if no more bids were done) when the time runs out.
 
