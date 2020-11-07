@@ -28,7 +28,7 @@ In addition to that, each combination has additional **power**, which is based o
 
 ## Elimination
 
-After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. The weakest player is defined as a player who ends up with the weakest combination, or, in case of a tie, the weakest combination and the weakest score across combinations of the same type. After the elimination takes place, the game continues from the beginning until there is only one player left.
+After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. The weakest player is defined as a player who ends up with the weakest combination, or, in case of a tie, the weakest combination and the weakest power across combinations of the same type. After the elimination takes place, the game continues from the beginning until there is only one player left.
 
 ---
 
