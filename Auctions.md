@@ -16,7 +16,7 @@ The `Type` of the auction must be specified as one of the available types from b
 
 `MinimumIncrement` and `MaximumIncrement` are specified as 16-bit unsigned integers. They affect how high the bids can go during a single window.
 
-`Timeout` is maximum amount of time defined in seconds during which the auction can be running, specified as 16-bit unsigned integer, with `0` specifying no timeout. When timeout is specified, the game will take a maximum of `Timeout` seconds, and will end (successfully, as if no more bids were done) when the time runs out. In addition to specifying timeout, it's possible to append `!` character at the end of it, which will disable normal game progress and use timeout exclusively.
+`Timeout` is maximum amount of time defined in seconds during which the auction can be running, specified as 16-bit unsigned integer, with `0` specifying no timeout. When timeout is specified, the game will take a maximum of `Timeout` seconds, and will end (successfully, as if no more bids were done) when the time runs out. In addition to specifying timeout, it's possible to append a special character character at the end of it, which will modify the timeout behaviour. Exclamation mark `!` will disable normal game progress and use timeout exclusively, while question mark `?` will cause the timer to be extended to `10` seconds if the bid was done in the last `10` seconds timeout window, in order to prevent sniping and make it possible to counter-react to the last bid.
 
 `AuctionedItem` is any user-specified string, can include special and whitespace characters, as well as platform-specific formatting.
 
