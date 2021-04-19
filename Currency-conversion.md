@@ -45,7 +45,7 @@ The multiplier in regards to the `World` ecosystem is equal to the lowest listin
 | Symbol | Description |
 |--------|-------------|
 | `CSGO` | Alias for `CSGO_0`
-| `CSGO_<n>` | The `n`-th most popular out of the **[CS:GO keys](https://steamcommunity.com/market/search?appid=730&category_730_Type%5B%5D=tag_CSGO_Tool_WeaponCase_KeyTag)** currently available, starting from `0`. Popularity is determined by the number of active sell listings.  For example, `CSGO_2` will be 3rd most popular key
+| `CSGO_<n>` | The `n`-th most popular out of the **[CS:GO keys](https://steamcommunity.com/market/search?appid=730&category_730_Type%5B%5D=tag_CSGO_Tool_WeaponCase_KeyTag#p1_quantity_desc)** currently available, starting from `0`. Popularity is determined by the number of active sell listings.  For example, `CSGO_2` will be 3rd most popular key
 | `GEM` | `SACKS` divided by `1000`
 | `GEMS` | Alias for `GEM`
 | `SACK` | **[Sack of gems](https://steamcommunity.com/market/listings/753/753-Sack%20of%20Gems)**
