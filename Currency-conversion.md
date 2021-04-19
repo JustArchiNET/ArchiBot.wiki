@@ -18,7 +18,9 @@ convert 1000 S-GEMS W-USD
 
 ## Supported platforms
 
-Platform is defined as independent ecosystem with its own rules and assets. Every ecosystem has a multiplier that relates the relationship with the default, `World` ecosystem. Some ecosystems convert to `World` at 1:1 rate (e.g. `Xtb`), others do not (e.g. `Steam`). Conversions within the given ecosystem (e.g. `World` to `World` or `Steam` to `Steam`) are not affected by the multiplier.
+Platform is defined as independent ecosystem with its own rules and assets. Every ecosystem has a multiplier that relates the relationship with the default, `World` ecosystem. Some ecosystems convert to `World` at 1:1 rate (e.g. `XTB`), others do not (e.g. `Steam`). Conversions within the given ecosystem (e.g. `World` to `World` or `Steam` to `Steam`) are not affected by the multiplier. Each platform is assigned a short alias, which can be used instead of a full name.
+
+---
 
 ### `W` / `World`
 
@@ -29,6 +31,8 @@ Platform is defined as independent ecosystem with its own rules and assets. Ever
 ArchiBot supports three independent sources of currencies, namely **[XTB](https://www.xtb.com)**, **[ECB](https://www.ecb.europa.eu)** and **[Currency Converter API](https://www.currencyconverterapi.com)**, and will attempt to use them in this order, provided the third-party service is online and supports given currency.
 
 Example: `convert 1 W-EUR W-USD`
+
+---
 
 ### `S` / `Steam`
 
@@ -47,6 +51,8 @@ The multiplier in regards to the `World` ecosystem is equal to the lowest listin
 | `TF2` | **[Mann Co. Supply Crate Key](https://steamcommunity.com/market/listings/440/Mann%20Co.%20Supply%20Crate%20Key)**
 
 Example: `convert 1 S-TF2 W-USD`
+
+---
 
 ### `X` / `XTB`
 
