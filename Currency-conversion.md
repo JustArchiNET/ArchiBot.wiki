@@ -32,7 +32,11 @@ Platform is defined as independent ecosystem with its own rules and assets. Ever
 
 ArchiBot supports three independent sources of currencies, namely **[XTB](https://www.xtb.com)**, **[ECB](https://www.ecb.europa.eu)** and **[Currency Converter API](https://www.currencyconverterapi.com)**, and will attempt to use them in this order, provided the third-party service is online and supports given currency.
 
-Example: `convert 1 W-EUR W-USD`
+Example:
+
+```
+convert 1 W-EUR W-USD
+```
 
 ---
 
@@ -54,7 +58,11 @@ The multiplier in regards to the `World` ecosystem is equal to the lowest listin
 | `SACKS` | Alias for `SACK`
 | `TF2` | **[Mann Co. Supply Crate Key](https://steamcommunity.com/market/listings/440/Mann%20Co.%20Supply%20Crate%20Key)**
 
-Example: `convert 1 S-TF2 W-USD`
+Example:
+
+```
+convert 1 S-TF2 W-USD
+```
 
 ---
 
@@ -66,4 +74,8 @@ The multiplier is equal to `1`, as `XTB` directly converts to `World` ecosystem.
 
 `Symbol` can be any symbol currently supported on XTB platform. Stocks and ETFs are usually available under name of the asset and stock market it's listed on, for example `GME.US`. Country-agnostic assets do not carry the second, for example `GOLD` or `BITCOIN`.
 
-Example: `convert 1 X-GOLD W-USD`
+Example:
+
+```
+convert 1 X-GOLD W-USD
+```
