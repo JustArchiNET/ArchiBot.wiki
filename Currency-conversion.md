@@ -80,7 +80,7 @@ convert 1 S-TF2 W-USD
 
 ### `XTB` (`X`)
 
-`XTB` is ecosystem provided by **[XTB](https://www.xtb.com)** which offers access to stock exchange. It presents selected exchanged assets on the stock market, including forex, indexes, commodities, cryptocurrencies, stocks, as well as ETFs.
+`XTB` is ecosystem provided by **[XTB](https://www.xtb.com)** which offers access to stock exchange. It presents selected exchanged assets on the stock market, including forex, indices, commodities, cryptocurrencies, stocks, as well as ETFs.
 
 The multiplier is equal to `1`, as `XTB` directly converts to `World` ecosystem.
 
