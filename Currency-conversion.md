@@ -38,7 +38,7 @@ Platform is defined as independent ecosystem with its own rules and assets. Ever
 
 ### `World` (`W`)
 
-`World` is the default ecosystem used when omitted from the command. It presents **[Fiat money](https://en.wikipedia.org/wiki/Fiat_money)** in form of various supported currencies that can be compared across.
+`World` is the default ecosystem used when omitted from the command. It presents **[fiat money](https://en.wikipedia.org/wiki/Fiat_money)** in form of various supported currencies that can be compared across.
 
 `Symbol` is declared as 3-letter **[ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)** currency code.
 
