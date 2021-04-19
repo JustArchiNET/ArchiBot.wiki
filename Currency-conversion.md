@@ -40,7 +40,7 @@ Platform is defined as independent ecosystem with its own rules and assets. Ever
 
 `World` is the default ecosystem used when omitted from the command. It presents **[fiat money](https://en.wikipedia.org/wiki/Fiat_money)** in form of various supported currencies that can be compared across.
 
-`Symbol` is declared as 3-letter **[ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)** currency code.
+`Symbol` is declared as 3-letter **[ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)** currency code. Majority of currencies are supported, albeit not all.
 
 ArchiBot supports three independent sources of currencies, namely **[XTB](https://www.xtb.com)**, **[ECB](https://www.ecb.europa.eu)** and **[Currency Converter API](https://www.currencyconverterapi.com)**, and will attempt to use them in this order, provided the third-party service is online and supports given currency.
 
