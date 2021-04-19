@@ -84,7 +84,7 @@ convert 1 S-TF2 W-USD
 
 The multiplier is equal to `1`, as `XTB` directly converts to `World` ecosystem.
 
-`Symbol` can be any symbol currently supported on XTB platform. Stocks and ETFs are usually available under name of the asset and stock market it's listed on, for example `GME.US`. Country-agnostic assets do not carry the second, for example `GOLD` or `BITCOIN`.
+`Symbol` can be any symbol currently supported on XTB platform. Stocks and ETFs are usually available under name of the asset and stock market they're listed on, for example `GME.US`. Country-agnostic assets do not carry the second, for example `GOLD` or `BITCOIN`.
 
 Example:
 
