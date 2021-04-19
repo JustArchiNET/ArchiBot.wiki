@@ -22,7 +22,7 @@ Platform is defined as independent ecosystem with its own rules and assets. Ever
 
 ---
 
-### `W` / `World`
+### `World` (`W`)
 
 `World` is the default ecosystem used when omitted from the command. It presents **[Fiat money](https://en.wikipedia.org/wiki/Fiat_money)** in form of various supported currencies that can be compared across.
 
@@ -34,7 +34,7 @@ Example: `convert 1 W-EUR W-USD`
 
 ---
 
-### `S` / `Steam`
+### `Steam` (`S`)
 
 `Steam` is ecosystem made by Valve available officially through **[Steam Market](https://steamcommunity.com/market)**, and unofficially through various third-party services (e.g. **[BitSkins](https://bitskins.com)**). It presents selected choice of items available on the platform, as well as a Steam wallet funds in given currency corresponding to the `World` currencies.
 
@@ -54,7 +54,7 @@ Example: `convert 1 S-TF2 W-USD`
 
 ---
 
-### `X` / `XTB`
+### `XTB` (`X`)
 
 `XTB` is ecosystem provided by **[XTB](https://www.xtb.com)** which offers access to stock exchange. It presents selected exchanged assets on the stock market, including forex, indexes, commodities, cryptocurrencies, stocks, as well as ETFs.
 
