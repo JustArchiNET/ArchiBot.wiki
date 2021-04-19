@@ -8,6 +8,18 @@ The actual syntax is:
 convert [Amount] [FromPlatform-]<FromSymbol> [ToPlatform-]<ToSymbol> 
 ```
 
+Where:
+
+`Amount` - the amount of an asset defined by `FromSymbol`. Defaults to `1` when not supplied.
+
+`FromPlatform` - the platform of an asset defined by `FromSymbol`. Defaults to `World` when not supplied.
+
+`FromSymbol` - the symbol of an asset on given `FromPlatform`.
+
+`ToPlatform` - the platform of an asset defined by `ToSymbol`. Defaults to `World` when not supplied.
+
+`ToSymbol` - the symbol of an asset on given `ToPlatform`.
+
 Examples:
 
 ```
