@@ -1,6 +1,6 @@
 # Currency conversion
 
-ArchiBot supports. The actual syntax is:
+ArchiBot offers quite advanced `convert` command which allows to convert between different currencies, as well as whole ecosystems. The actual syntax is:
 
 ```
 convert [Amount] [FromPlatform-]<FromSymbol> [ToPlatform-]<ToSymbol> 
