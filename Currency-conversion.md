@@ -32,7 +32,7 @@ convert 1000 S-GEMS W-USD
 
 ## Supported platforms
 
-Platform is defined as independent ecosystem with its own rules and assets. Every ecosystem has a multiplier that relates the relationship with the default, `World` ecosystem. Some ecosystems convert to `World` at 1:1 rate (e.g. `XTB`), others do not (e.g. `Steam`). Conversions within the given ecosystem (e.g. `World` to `World` or `Steam` to `Steam`) are not affected by the multiplier. Each platform is assigned a short alias, which can be used instead of a full name.
+Platform is defined as independent ecosystem with its own rules and assets. Every ecosystem has a multiplier that specifies the relationship with the default, `World` ecosystem. Some ecosystems convert to `World` at 1:1 rate (e.g. `XTB`), others do not (e.g. `Steam`). Conversions within the given ecosystem (e.g. `World` to `World` or `Steam` to `Steam`) are not affected by the multiplier. Each platform is assigned a short alias, which can be used instead of a full name.
 
 ---
 
