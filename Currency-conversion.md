@@ -24,8 +24,8 @@ Examples:
 
 ```
 convert 1 USD PLN
-convert X-BITCOIN X-ETHEREUM
-convert 1000 S-GEMS W-USD
+convert XTB-BITCOIN XTB-ETHEREUM
+convert 1000 STEAM-GEMS WORLD-USD
 ```
 
 ---
