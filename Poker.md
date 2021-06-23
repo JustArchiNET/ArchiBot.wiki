@@ -30,7 +30,7 @@ In addition to that, each combination has additional **power**, which is based o
 
 After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. The weakest player is defined as a player who ends up with the weakest combination, or, in case of a tie, the weakest combination and the weakest power across combinations of the same type. After the elimination takes place, the game continues from the beginning until there is only one player left.
 
-In very unlikely case when 2 or more players get exactly the same (weakest) combination and power, ArchiBot will choose the player to be eliminated from them at random.
+In the very unlikely case when 2 or more players get exactly the same (weakest) combination and power, ArchiBot will choose the player to be eliminated from them at random.
 
 ---
 
