@@ -30,14 +30,10 @@ In addition to that, each combination has additional **power**, which is based o
 
 After the end of the round, which happens once all the players get a chance to reroll dice of their choice, the weakest player is eliminated. The weakest player is defined as a player who ends up with the weakest combination, or, in case of a tie, the weakest combination and the weakest power across combinations of the same type. After the elimination takes place, the game continues from the beginning until there is only one player left.
 
+In very unlikely case when 2 or more players get exactly the same (weakest) combination and power, ArchiBot will choose the player to be eliminated from them at random.
+
 ---
 
 ## Timeout
 
 Each player is given standard `30` seconds for reaction. If player doesn't make one during that period, ArchiBot will decide in the name of the player, aiming for the optimal decision given the circumstances (both internal, such as rolled dice, as well as external, such as rolls made by other players).
-
----
-
-## TODO
-
-Right now in case of a tie on both combinations and the power, ArchiBot just picks a random player to eliminate from the weakest ones. I need to decide whether to stick with this or organize some kind of play-off between tied players.
