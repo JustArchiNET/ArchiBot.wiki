@@ -10,30 +10,45 @@ ArchiBot is a private Discord bot dedicated to selected online communities that 
 
 ---
 
+## Moderation events
+
+If there is a channel on your server named `staff` or `mods`, then ArchiBot will automatically repost all kick, ban and unban events to that channel for informational purposes.
+
+For additional information, this functionality requires "view audit log" (`128`) permission.
+
+---
+
+## Automatic publish
+
+ArchiBot automatically publishes all announcements, which allows other servers to receive announcements immediately once they're posted. This feature works for all kind of announcements, especially those posted by webhooks.
+
+This functionality requires "read messages" (`1024`), "send messages" (`2048`) and "manage messages" (`8192`) permission on all announcement channels where you expect ArchiBot to automatically publish all post messages.
+
+Please be advised that the channel must be of type "announcements" to enable tracking and messages publishing.
+
+---
+
 ## Permissions
 
-Currently ArchiBot makes use of following permissions:
+Apart from above, ArchiBot can make use of the following (global) permissions:
 
 ### Administration
 
-- Manage Channels (`16`, `0x10`), optional, used during chat games for modifying topic of the channel.
-- Manage Roles (`268435456`, `0x10000000`), optional, used for **[`role`](#role-targetrole)** command.
+- Ban Members (`4`), optional, used for **[`nuke`](#nuke-pattern)** command.
+- Manage Messages (`8192`, `0x2000`), optional, used for automatic messages publishing.
+- Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command.
 
 ### General
 
-- Read Messages (`1024`, `0x400`), general, for listening to chat commands.
-- Send Messages (`2048`, `0x800`), general, for answering to chat commands.
-- Embed Links (`16384`, `0x4000`), optional, if you want to allow the bot to embed links (when appropriate).
-
-### Special
-
-- Manage Messages (`8192`, `0x2000`), currently used on ASF server only, for moderation.
+- Read Messages (`1024`), general, for listening to chat commands and automatic messages publishing.
+- Send Messages (`2048`), general, for answering to chat commands and automatic messages publishing.
+- Embed Links (`16384`), optional, if you want to allow the bot to embed links (when appropriate).
 
 ---
 
 ## Access
 
-ArchiBot considers given user as a `Moderator` when he has at least one assigned role with "Manage messages" (`8192`, `0x2000`) permission. ArchiBot considers given user as an `Administrator` when he has at least one assigned role with "Administrator" (`8`, `0x8`) permission, or if he's the owner of the server.
+ArchiBot considers given user as a `Moderator` when he has at least one assigned role with "Manage messages" (`8192`) permission. ArchiBot considers given user as an `Administrator` when he has at least one assigned role with "Administrator" (`8`) permission, or if he's the owner of the server.
 
 `Administrator` has the `Moderator` permission by definition.
 
@@ -48,6 +63,16 @@ ArchiBot considers given user as a `Moderator` when he has at least one assigned
 ### `nsfw` `<query>`
 
 Those commands work exactly the same as their generic variants, except ArchiBot will take into account `NSFW` setting of the channel and will ignore those commands sent to channels that are not declared as such. Private chat is considered NSFW by default.
+
+---
+
+### `nuke` `<pattern>`
+
+This command is used for issuing massive automatic bans for all users with names matching `<pattern>` substring on the server, case-insensitive. Can be used as a tool against wave of bots following the similar name to automatically ban all of them. `<pattern>` can contain special characters, as well as whitespaces.
+
+Caution should be used when issuing this command, as wrong `<pattern>` may cause unwanted results such as purging of innocent users from the server.
+
+Requires `Moderator` permission.
 
 ---
 
