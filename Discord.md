@@ -14,7 +14,7 @@ ArchiBot is a private Discord bot dedicated to selected online communities that 
 
 If there is a channel on your server named `staff` or `mods`, then ArchiBot will automatically repost all kick, ban and unban events to that channel for informational purposes.
 
-For additional information, this functionality requires "view audit log" (`128`) permission.
+For additional information, this functionality requires "View Audit Log" (`128`) permission.
 
 ---
 
@@ -22,7 +22,7 @@ For additional information, this functionality requires "view audit log" (`128`)
 
 ArchiBot automatically publishes all announcements, which allows other servers to receive announcements immediately once they're posted. This feature works for all kind of announcements, especially those posted by webhooks.
 
-This functionality requires "read messages" (`1024`), "send messages" (`2048`) and "manage messages" (`8192`) permission on all announcement channels where you expect ArchiBot to automatically publish all post messages.
+This functionality requires "Read Messages" (`1024`), "Send Messages" (`2048`) and "Manage Messages" (`8192`) permission on all announcement channels where you expect ArchiBot to automatically publish all post messages.
 
 Please be advised that the channel must be of type "announcements" to enable tracking and messages publishing.
 
