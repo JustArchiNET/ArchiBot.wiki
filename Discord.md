@@ -70,7 +70,7 @@ Those commands work exactly the same as their generic variants, except ArchiBot 
 
 This command is used for issuing massive automatic bans for all users with names matching `<pattern>` substring on the server, case-insensitive. Can be used as a tool against wave of bots following the similar name to automatically ban all of them. `<pattern>` can contain special characters, as well as whitespaces.
 
-Caution should be used when issuing this command, as wrong `<pattern>` may cause unwanted results such as purging of innocent users from the server.
+Caution should be used when issuing this command, as wrong `<pattern>` may cause unwanted results such as a purge of innocent users from the server.
 
 Requires `Moderator` permission.
 
