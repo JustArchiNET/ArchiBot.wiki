@@ -20,7 +20,7 @@ For additional information, this functionality requires "View Audit Log" (`128`)
 
 ## Automatic publish
 
-ArchiBot automatically publishes all announcements, which allows other servers to receive announcements immediately once they're posted. This feature works for all kind of announcements, especially those posted by webhooks.
+ArchiBot automatically publishes all announcements, which allows other servers to receive them immediately once they're posted. This feature works for all kind of announcements, especially those posted by webhooks.
 
 This functionality requires "Read Messages" (`1024`), "Send Messages" (`2048`) and "Manage Messages" (`8192`) permission on all announcement channels where you expect ArchiBot to automatically publish all post messages.
 
