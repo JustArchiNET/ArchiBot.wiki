@@ -24,7 +24,7 @@ ArchiBot automatically publishes all announcements, which allows other servers t
 
 This functionality requires "Read Messages" (`1024`), "Send Messages" (`2048`) and "Manage Messages" (`8192`) permission on all announcement channels where you expect ArchiBot to automatically publish all post messages.
 
-Please be advised that the channel must be of type "announcements" to enable tracking and messages publishing.
+Please be advised that the channel must be of type "announcements" to enable tracking and messages publishing. Also keep in mind that Discord has internal rate-limiting that allows no more than 10 announcements per hour for given channel, so ArchiBot might fail to publish automatically excessive amount of messages.
 
 ---
 
