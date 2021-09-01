@@ -23,7 +23,7 @@ ArchiBot makes use of the following (global) permissions. All of them are option
 
 ### General
 
-- Read Messages (`1024`), optional, for listening to chat commands and automatic messages publishing.
+- Read Messages (`1024`), optional, for listening to chat commands, automatic moderation and automatic messages publishing.
 - Send Messages (`2048`), optional, for answering to chat commands and automatic messages publishing.
 - Embed Links (`16384`), optional, if you want to allow the bot to embed links (when appropriate).
 
@@ -40,6 +40,8 @@ For full compatibility, this functionality requires "View Audit Log" (`128`) per
 ## Automatic moderation
 
 If ArchiBot is granted with "Ban Members" (`4`) permission, then it'll use its original message-scanning system for determining unwanted messages (especially phishing links) and automatically ban members for posting such. Together with moderation events explained above, you can get notified when this happens on staff channel.
+
+Remember that ArchiBot also requires "Read Messages" (`1024`) on all channels you intend to moderate.
 
 ---
 
