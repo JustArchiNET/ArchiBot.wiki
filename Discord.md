@@ -14,7 +14,7 @@ ArchiBot is a private Discord bot dedicated to selected online communities that 
 
 If there is a channel on your server named `staff` or `mods`, then ArchiBot will automatically repost all kick, ban and unban events to that channel for informational purposes.
 
-For additional information, this functionality requires "View Audit Log" (`128`) permission.
+For full compatibility, this functionality requires "View Audit Log" (`128`) permission. Without such ArchiBot can't post kick events, neither provide reasons from the audit log.
 
 ---
 
