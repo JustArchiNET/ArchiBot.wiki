@@ -12,7 +12,7 @@ ArchiBot is a private Discord bot dedicated to selected online communities that 
 
 ## Permissions
 
-ArchiBot can make use of the following (global) permissions:
+ArchiBot makes use of the following (global) permissions. All of them are optional, although without the most basic ones like reading/writing messages, the bot will be useless on its own.
 
 ### Administration
 
@@ -23,8 +23,8 @@ ArchiBot can make use of the following (global) permissions:
 ### General
 
 - View Audit Log (`128`), optional, for moderation events.
-- Read Messages (`1024`), general, for listening to chat commands and automatic messages publishing.
-- Send Messages (`2048`), general, for answering to chat commands and automatic messages publishing.
+- Read Messages (`1024`), optional, for listening to chat commands and automatic messages publishing.
+- Send Messages (`2048`), optional, for answering to chat commands and automatic messages publishing.
 - Embed Links (`16384`), optional, if you want to allow the bot to embed links (when appropriate).
 
 ---
