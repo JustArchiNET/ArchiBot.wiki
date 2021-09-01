@@ -17,12 +17,12 @@ ArchiBot makes use of the following (global) permissions. All of them are option
 ### Administration
 
 - Ban Members (`4`), optional, used for automatic moderation and **[`nuke`](#nuke-pattern)** command.
+- View Audit Log (`128`), optional, for moderation events.
 - Manage Messages (`8192`, `0x2000`), optional, used for automatic messages publishing.
 - Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command.
 
 ### General
 
-- View Audit Log (`128`), optional, for moderation events.
 - Read Messages (`1024`), optional, for listening to chat commands and automatic messages publishing.
 - Send Messages (`2048`), optional, for answering to chat commands and automatic messages publishing.
 - Embed Links (`16384`), optional, if you want to allow the bot to embed links (when appropriate).
