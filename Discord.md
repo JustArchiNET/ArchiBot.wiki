@@ -18,6 +18,12 @@ For additional information, this functionality requires "View Audit Log" (`128`)
 
 ---
 
+## Automatic moderation
+
+If ArchiBot is granted with "Ban Members" (`4`) permission, then it'll use its original message-scanning system for determining unwanted messages (especially phishing links) and automatically ban members for posting such. Together with moderation events explained above, you can get notified when this happens on staff channel.
+
+---
+
 ## Automatic publish
 
 ArchiBot automatically publishes all announcements, which allows other servers to receive them immediately once they're posted. This feature works for all kind of announcements, especially those posted by webhooks.
@@ -34,7 +40,7 @@ Apart from above, ArchiBot can make use of the following (global) permissions:
 
 ### Administration
 
-- Ban Members (`4`), optional, used for **[`nuke`](#nuke-pattern)** command.
+- Ban Members (`4`), optional, used for automatic moderation and **[`nuke`](#nuke-pattern)** command.
 - Manage Messages (`8192`, `0x2000`), optional, used for automatic messages publishing.
 - Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command.
 
