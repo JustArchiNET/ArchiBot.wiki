@@ -10,6 +10,25 @@ ArchiBot is a private Discord bot dedicated to selected online communities that 
 
 ---
 
+## Permissions
+
+ArchiBot can make use of the following (global) permissions:
+
+### Administration
+
+- Ban Members (`4`), optional, used for automatic moderation and **[`nuke`](#nuke-pattern)** command.
+- Manage Messages (`8192`, `0x2000`), optional, used for automatic messages publishing.
+- Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command.
+
+### General
+
+- View Audit Log (`128`), optional, for moderation events.
+- Read Messages (`1024`), general, for listening to chat commands and automatic messages publishing.
+- Send Messages (`2048`), general, for answering to chat commands and automatic messages publishing.
+- Embed Links (`16384`), optional, if you want to allow the bot to embed links (when appropriate).
+
+---
+
 ## Moderation events
 
 If there is a channel on your server named `staff` or `mods`, then ArchiBot will automatically repost all kick, ban and unban events to that channel for informational purposes.
@@ -31,24 +50,6 @@ ArchiBot automatically publishes all announcements, which allows other servers t
 This functionality requires "Read Messages" (`1024`), "Send Messages" (`2048`) and "Manage Messages" (`8192`) permission on all announcement channels where you expect ArchiBot to automatically publish all post messages.
 
 Please be advised that the channel must be of type "announcements" to enable tracking and messages publishing. Also keep in mind that Discord has internal rate-limiting that allows no more than 10 announcements per hour for given channel, so ArchiBot might fail to publish automatically in case of excessive amount of messages.
-
----
-
-## Permissions
-
-Apart from above, ArchiBot can make use of the following (global) permissions:
-
-### Administration
-
-- Ban Members (`4`), optional, used for automatic moderation and **[`nuke`](#nuke-pattern)** command.
-- Manage Messages (`8192`, `0x2000`), optional, used for automatic messages publishing.
-- Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command.
-
-### General
-
-- Read Messages (`1024`), general, for listening to chat commands and automatic messages publishing.
-- Send Messages (`2048`), general, for answering to chat commands and automatic messages publishing.
-- Embed Links (`16384`), optional, if you want to allow the bot to embed links (when appropriate).
 
 ---
 
