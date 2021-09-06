@@ -19,7 +19,7 @@ ArchiBot makes use of the following (global) permissions. All of them are option
 - Ban Members (`4`), optional, used for automatic moderation and **[`nuke`](#nuke-pattern)** command.
 - View Audit Log (`128`), optional, used for moderation events.
 - Manage Messages (`8192`, `0x2000`), optional, used for automatic messages publishing.
-- Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command.
+- Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command, as well as `addReactionToRole` mechanism.
 
 ### General
 
@@ -65,6 +65,12 @@ ArchiBot considers given user as a `Moderator` when he has at least one assigned
 
 ## Commands
 
+### `addReactionToRole` `<channelID>` `<messageID>` `<emote>` `<roleID>`
+
+Enables mechanism that will add/remove `<roleID>` from the user reacting with `<emote>` to `<messageID>` on given `<channelID>`. Multiple emotes can be added to the same message granting different (or even the same) role.
+
+---
+
 ### `boobs`
 
 ### `butts`
@@ -72,6 +78,12 @@ ArchiBot considers given user as a `Moderator` when he has at least one assigned
 ### `nsfw` `<query>`
 
 Those commands work exactly the same as their generic variants, except ArchiBot will take into account `NSFW` setting of the channel and will ignore those commands sent to channels that are not declared as such. Private chat is considered NSFW by default.
+
+---
+
+### `clearReactionToRole` `<channelID>` `<messageID>`
+
+Removes all assigned emotes-to-roles for given `messageID` on the `channelID` added with `addReactionToRole` command. Alternatively, the original message can simply be deleted which will do the same.
 
 ---
 
