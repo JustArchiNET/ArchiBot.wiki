@@ -67,7 +67,7 @@ ArchiBot considers given user as a `Moderator` when he has at least one assigned
 
 ### `addReactionToRole` `<channelID>` `<messageID>` `<emote>` `<roleID>`
 
-Enables mechanism that will add/remove `<roleID>` from the user reacting with `<emote>` to `<messageID>` on given `<channelID>`. Multiple emotes can be added to the same message granting different (or even the same) role.
+Enables mechanism that will add/remove `roleID` from the user reacting with `emote` to `messageID` on given `channelID`. Multiple emotes can be added to the same message granting different (or even the same) role.
 
 ---
 
