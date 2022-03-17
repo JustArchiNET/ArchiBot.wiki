@@ -160,7 +160,7 @@ Usage example:
 ```
 
 Result:
-> $57 per month
+> 57 USD per month
 
 ---
 
