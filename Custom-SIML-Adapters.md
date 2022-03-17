@@ -145,7 +145,7 @@ internal enum ESeverity : byte {
 
 ### ArchiPatreonCampaignPledge
 
-It accepts a campaign ID and returns the amount of dollars currently pledged to it by its patrons, as well as the campaign's type (monthly or per-creation).
+It accepts a campaign ID and returns the amount of money currently pledged to it by its patrons, together with currency, as well as the campaign's type (monthly or per-creation).
 
 To find the campaign ID you can check the project main page's source and look for it, for example by searching for `"pledge_url"`
 
