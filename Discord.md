@@ -16,7 +16,7 @@ ArchiBot makes use of the following (global) permissions. All of them are option
 
 ### Administration
 
-- Ban Members (`4`), optional, used for automatic moderation and **[`nuke`](#nuke-pattern)** command.
+- Ban Members (`4`), optional, used for automatic moderation.
 - View Audit Log (`128`), optional, used for moderation events.
 - Manage Messages (`8192`, `0x2000`), optional, used for automatic messages publishing.
 - Manage Roles (`268435456`), optional, used for **[`role`](#role-targetrole)** command, as well as `addReactionToRole` mechanism.
@@ -84,16 +84,6 @@ Those commands work exactly the same as their generic variants, except ArchiBot 
 ### `clearReactionToRole` `<channelID>` `<messageID>`
 
 Removes all assigned emotes-to-roles for given `messageID` on the `channelID` added with `addReactionToRole` command. Alternatively, the original message can simply be deleted which will do the same.
-
----
-
-### `nuke` `<pattern>`
-
-This command is used for issuing massive automatic bans for all users with names matching `<pattern>` substring on the server, case-insensitive. Every user having given `<pattern>` in the name will be the target of the command. Can be used as a tool against wave of bots following the similar name to automatically ban all of them. `<pattern>` can contain special characters, as well as whitespaces.
-
-Caution should be used when issuing this command, as wrong `<pattern>` may cause unwanted results such as a purge of innocent users from the server.
-
-Requires `Moderator` permission.
 
 ---
 
