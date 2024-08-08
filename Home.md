@@ -3,7 +3,6 @@
 ArchiBot wiki is incomplete and misses a lot of important information, features, changes and everything that is happening in the project.
 
 Currently, those pages are up-to-date:
-- Archi's Touhou Radio
 - Auctions
 - Currency conversion
 - Custom SIML Adapters
