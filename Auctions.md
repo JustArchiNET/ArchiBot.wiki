@@ -28,7 +28,7 @@ The auction can be cancelled at any moment through `cancel` command sent by the 
 
 ## Normal (0)
 
-Normal auction is the situation where the user hosting the auction **wants to sell** his `AuctionedItem` to one of the other users. The auction starts with a minimum of `StartingBid` and maximum of `MaximumIncrement` added to it. After the first bid is done, every following bid must be between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive) added to the current value. 
+Normal auction is the situation where the user hosting the auction **wants to sell** their `AuctionedItem` to one of the other users. The auction starts with a minimum of `StartingBid` and maximum of `MaximumIncrement` added to it. After the first bid is done, every following bid must be between `MinimumIncrement` (inclusive) and `MaximumIncrement` (inclusive) added to the current value. 
 
 Users bid by posting a single message containing the bid amount, as an integer. A message that can't be parsed into an integer isn't considered as a bid, and will not be taken into account.
 
