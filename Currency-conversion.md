@@ -24,7 +24,6 @@ Examples:
 
 ```
 convert 1 USD PLN
-convert XTB-BITCOIN XTB-ETHEREUM
 convert 1000 STEAM-GEMS WORLD-USD
 ```
 
@@ -32,7 +31,7 @@ convert 1000 STEAM-GEMS WORLD-USD
 
 ## Supported platforms
 
-Platform is defined as independent ecosystem with its own rules and assets. Every ecosystem has a multiplier that specifies the relationship with the default, `World` ecosystem. Some ecosystems convert to `World` at 1:1 rate (e.g. `XTB`), others do not (e.g. `Steam`). Conversions within the given ecosystem (e.g. `World` to `World` or `Steam` to `Steam`) are not affected by the multiplier. Each platform is assigned a short alias, which can be used instead of a full name.
+Platform is defined as independent ecosystem with its own rules and assets. Every ecosystem has a multiplier that specifies the relationship with the default, `World` ecosystem. Some ecosystems convert to `World` at 1:1 rate, other do not (e.g. `Steam`). Conversions within the given ecosystem (e.g. `World` to `World` or `Steam` to `Steam`) are not affected by the multiplier. Each platform is assigned a short alias, which can be used instead of a full name.
 
 ---
 
@@ -42,7 +41,7 @@ Platform is defined as independent ecosystem with its own rules and assets. Ever
 
 `Symbol` is declared as 3-letter **[ISO 4217](https://en.wikipedia.org/wiki/ISO_4217)** currency code. Majority of currencies are supported, albeit not all.
 
-ArchiBot supports three independent sources of currencies, namely **[XTB](https://www.xtb.com)**, **[ECB](https://www.ecb.europa.eu)** and **[Currency Converter API](https://www.currencyconverterapi.com)**, and will attempt to use them in this order, provided the third-party service is online and supports given currency.
+ArchiBot supports three independent sources of currencies, namely **[ECB](https://www.ecb.europa.eu)** and **[Currency Converter API](https://www.currencyconverterapi.com)**, and will attempt to use them in this order, provided the third-party service is online and supports given currency.
 
 Example:
 
@@ -74,20 +73,4 @@ Example:
 
 ```
 convert 1 S-TF2 W-USD
-```
-
----
-
-### `XTB` (`X`)
-
-`XTB` is ecosystem provided by **[XTB](https://www.xtb.com)** which offers access to stock exchange. It presents selected exchanged assets on the stock market, including forex, indices, commodities, cryptocurrencies, stocks, as well as ETFs.
-
-The multiplier is equal to `1`, as `XTB` directly converts to `World` ecosystem.
-
-`Symbol` can be any symbol currently **[supported](https://www.xtb.com/en/trading-services/account-information/market-specification)** on XTB platform. Stocks and ETFs are usually available under name of the asset and stock market they're listed on, for example `GME.US`. Country-agnostic assets do not carry the second, for example `GOLD` or `BITCOIN`.
-
-Example:
-
-```
-convert 1 X-GOLD W-USD
 ```
