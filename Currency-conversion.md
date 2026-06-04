@@ -72,5 +72,6 @@ The multiplier in regards to the `World` ecosystem is equal to the lowest listin
 Example:
 
 ```
+convert 1 S-TF2 S-USD
 convert 1 S-TF2 W-USD
 ```
