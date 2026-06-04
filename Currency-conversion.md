@@ -56,7 +56,7 @@ convert 1 W-EUR W-USD
 
 `Steam` is ecosystem made by Valve available officially through **[Steam Market](https://steamcommunity.com/market)**, and unofficially through various third-party services (e.g. **[DMarket](https://dmarket.com)**). It presents selected choice of items available on the platform, as well as a Steam wallet funds in given currency corresponding to the `World` currencies.
 
-The multiplier in regards to the `World` ecosystem is equal to the lowest listing of TF2 key on **[DMarket](https://dmarket.com/ingame-items/item-list/tf2-skins?title=%20Mann%20Co.%20Supply%20Crate%20Key)** divided by the lowest listing of TF2 key on **[Steam Market](https://steamcommunity.com/market/listings/440/Mann%20Co.%20Supply%20Crate%20Key)**, cached up to a maximum of an hour. Usually the value fluctuates between `0.7` and `0.8`. The rate can always be checked by issuing appropriate `convert` command, e.g. `convert S-USD W-USD` or `convert W-USD S-USD`, depending on the direction of the conversion.
+The multiplier in regards to the `World` ecosystem is equal to the lowest listing of TF2 key on **[DMarket](https://dmarket.com/ingame-items/item-list/tf2-skins?title=%20Mann%20Co.%20Supply%20Crate%20Key)** divided by the lowest listing of TF2 key on **[Steam Market](https://steamcommunity.com/market/listings/440/Mann%20Co.%20Supply%20Crate%20Key)**, cached up to a maximum of an hour. Usually the value fluctuates between `0.65` and `0.75`. The rate can always be checked by issuing appropriate `convert` command, e.g. `convert S-USD W-USD` or `convert W-USD S-USD`, depending on the direction of the conversion.
 
 `Symbol` can be either any valid `World` currency, or selected Steam items available below:
 
