@@ -43,7 +43,7 @@ Platform is defined as independent ecosystem with its own rules and assets. Ever
 
 ArchiBot supports three independent sources of currencies, namely **[ECB](https://www.ecb.europa.eu)** and **[Currency Converter API](https://www.currencyconverterapi.com)**, and will attempt to use them in this order, provided the third-party service is online and supports given currency.
 
-Example:
+Examples:
 
 ```
 convert 1 W-EUR W-USD
@@ -69,7 +69,7 @@ The multiplier in regards to the `World` ecosystem is equal to the lowest listin
 | `SACKS` | Alias for `SACK`
 | `TF2` | **[Mann Co. Supply Crate Key](https://steamcommunity.com/market/listings/440/Mann%20Co.%20Supply%20Crate%20Key)**
 
-Example:
+Examples:
 
 ```
 convert 1 S-TF2 S-USD
